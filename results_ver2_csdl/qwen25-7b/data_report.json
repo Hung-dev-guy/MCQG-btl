@@ -1,0 +1,33 @@
+{
+  "experiment": "Experiment01",
+  "seed": 3407,
+  "source_sha256": {
+    "dpo_csdl_v1.json": "0d910f7f974fac4b3f0fafa01b8530ca50ae73a204b366b63d5b0db970169877"
+  },
+  "invalid_rows": [
+    {
+      "subject": "csdl",
+      "source_file": "dpo_csdl_v1.json",
+      "source_index": 257,
+      "error": "'context'"
+    }
+  ],
+  "valid_rows": 448,
+  "unique_contexts": 447,
+  "counts": {
+    "train": {
+      "csdl": 314
+    },
+    "val": {
+      "csdl": 45
+    },
+    "test": {
+      "csdl": 89
+    }
+  },
+  "unique_context_counts": {
+    "train": 313,
+    "val": 45,
+    "test": 89
+  }
+}

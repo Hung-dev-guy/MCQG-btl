@@ -1,0 +1,216 @@
+{
+  "pooled": {
+    "base_zero_shot": {
+      "n": 80,
+      "valid_json_rate": 0.0,
+      "referential_phrase_rate": 0.025
+    },
+    "base_few_shot": {
+      "n": 80,
+      "valid_json_rate": 0.8875,
+      "referential_phrase_rate": 0.0
+    },
+    "sft_zero_shot": {
+      "n": 80,
+      "valid_json_rate": 0.9125,
+      "referential_phrase_rate": 0.0
+    },
+    "dpo_zero_shot": {
+      "n": 80,
+      "valid_json_rate": 0.9375,
+      "referential_phrase_rate": 0.0
+    },
+    "base_constrained_json": {
+      "n": 80,
+      "valid_json_rate": 0.9125,
+      "referential_phrase_rate": 0.0875
+    },
+    "sft_constrained_json": {
+      "n": 80,
+      "valid_json_rate": 0.8875,
+      "referential_phrase_rate": 0.0
+    },
+    "dpo_constrained_json": {
+      "n": 80,
+      "valid_json_rate": 0.8375,
+      "referential_phrase_rate": 0.0
+    },
+    "base_filter_first": {
+      "n": 80,
+      "valid_json_rate": 0.0,
+      "referential_phrase_rate": 0.025
+    },
+    "base_filter_final": {
+      "n": 80,
+      "valid_json_rate": 0.0,
+      "referential_phrase_rate": 0.0
+    },
+    "sft_filter_first": {
+      "n": 80,
+      "valid_json_rate": 0.9125,
+      "referential_phrase_rate": 0.0
+    },
+    "sft_filter_final": {
+      "n": 80,
+      "valid_json_rate": 0.9125,
+      "referential_phrase_rate": 0.0
+    },
+    "dpo_filter_first": {
+      "n": 80,
+      "valid_json_rate": 0.9375,
+      "referential_phrase_rate": 0.0
+    },
+    "dpo_filter_final": {
+      "n": 80,
+      "valid_json_rate": 0.9375,
+      "referential_phrase_rate": 0.0
+    },
+    "base_filter": {
+      "flagged_before_regeneration_rate": 0.025,
+      "valid_json_after_regeneration_rate": 0.0
+    },
+    "sft_filter": {
+      "flagged_before_regeneration_rate": 0.0,
+      "valid_json_after_regeneration_rate": 0.9125
+    },
+    "dpo_filter": {
+      "flagged_before_regeneration_rate": 0.0,
+      "valid_json_after_regeneration_rate": 0.9375
+    }
+  },
+  "by_subject": {
+    "csdl": {
+      "base_zero_shot": {
+        "n": 80,
+        "valid_json_rate": 0.0,
+        "referential_phrase_rate": 0.025
+      },
+      "base_few_shot": {
+        "n": 80,
+        "valid_json_rate": 0.8875,
+        "referential_phrase_rate": 0.0
+      },
+      "sft_zero_shot": {
+        "n": 80,
+        "valid_json_rate": 0.9125,
+        "referential_phrase_rate": 0.0
+      },
+      "dpo_zero_shot": {
+        "n": 80,
+        "valid_json_rate": 0.9375,
+        "referential_phrase_rate": 0.0
+      },
+      "base_constrained_json": {
+        "n": 80,
+        "valid_json_rate": 0.9125,
+        "referential_phrase_rate": 0.0875
+      },
+      "sft_constrained_json": {
+        "n": 80,
+        "valid_json_rate": 0.8875,
+        "referential_phrase_rate": 0.0
+      },
+      "dpo_constrained_json": {
+        "n": 80,
+        "valid_json_rate": 0.8375,
+        "referential_phrase_rate": 0.0
+      },
+      "base_filter_first": {
+        "n": 80,
+        "valid_json_rate": 0.0,
+        "referential_phrase_rate": 0.025
+      },
+      "base_filter_final": {
+        "n": 80,
+        "valid_json_rate": 0.0,
+        "referential_phrase_rate": 0.0
+      },
+      "sft_filter_first": {
+        "n": 80,
+        "valid_json_rate": 0.9125,
+        "referential_phrase_rate": 0.0
+      },
+      "sft_filter_final": {
+        "n": 80,
+        "valid_json_rate": 0.9125,
+        "referential_phrase_rate": 0.0
+      },
+      "dpo_filter_first": {
+        "n": 80,
+        "valid_json_rate": 0.9375,
+        "referential_phrase_rate": 0.0
+      },
+      "dpo_filter_final": {
+        "n": 80,
+        "valid_json_rate": 0.9375,
+        "referential_phrase_rate": 0.0
+      },
+      "base_filter": {
+        "flagged_before_regeneration_rate": 0.025,
+        "valid_json_after_regeneration_rate": 0.0
+      },
+      "sft_filter": {
+        "flagged_before_regeneration_rate": 0.0,
+        "valid_json_after_regeneration_rate": 0.9125
+      },
+      "dpo_filter": {
+        "flagged_before_regeneration_rate": 0.0,
+        "valid_json_after_regeneration_rate": 0.9375
+      }
+    }
+  },
+  "macro_subject": {
+    "base_zero_shot": {
+      "valid_json_rate": 0.0,
+      "referential_phrase_rate": 0.025
+    },
+    "base_few_shot": {
+      "valid_json_rate": 0.8875,
+      "referential_phrase_rate": 0.0
+    },
+    "sft_zero_shot": {
+      "valid_json_rate": 0.9125,
+      "referential_phrase_rate": 0.0
+    },
+    "dpo_zero_shot": {
+      "valid_json_rate": 0.9375,
+      "referential_phrase_rate": 0.0
+    },
+    "base_constrained_json": {
+      "valid_json_rate": 0.9125,
+      "referential_phrase_rate": 0.0875
+    },
+    "sft_constrained_json": {
+      "valid_json_rate": 0.8875,
+      "referential_phrase_rate": 0.0
+    },
+    "dpo_constrained_json": {
+      "valid_json_rate": 0.8375,
+      "referential_phrase_rate": 0.0
+    },
+    "base_filter_first": {
+      "valid_json_rate": 0.0,
+      "referential_phrase_rate": 0.025
+    },
+    "base_filter_final": {
+      "valid_json_rate": 0.0,
+      "referential_phrase_rate": 0.0
+    },
+    "sft_filter_first": {
+      "valid_json_rate": 0.9125,
+      "referential_phrase_rate": 0.0
+    },
+    "sft_filter_final": {
+      "valid_json_rate": 0.9125,
+      "referential_phrase_rate": 0.0
+    },
+    "dpo_filter_first": {
+      "valid_json_rate": 0.9375,
+      "referential_phrase_rate": 0.0
+    },
+    "dpo_filter_final": {
+      "valid_json_rate": 0.9375,
+      "referential_phrase_rate": 0.0
+    }
+  }
+}

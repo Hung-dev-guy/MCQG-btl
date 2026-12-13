@@ -1,0 +1,41 @@
+{
+  "experiment": "Experiment01",
+  "seed": 3407,
+  "source_sha256": {
+    "dpo_csdl_v1.json": "0d910f7f974fac4b3f0fafa01b8530ca50ae73a204b366b63d5b0db970169877",
+    "dpo_hdh_v1.json": "a955c9dc9704377cd03477a93fd3d8574ca890aa6977bd5d863246e08a837ff3",
+    "dpo_mmt_v1.json": "30f0f057f9cf8ad8ad5909e99d92a140f5ba804123c2f946387e91b4c04d411a"
+  },
+  "invalid_rows": [
+    {
+      "subject": "csdl",
+      "source_file": "dpo_csdl_v1.json",
+      "source_index": 257,
+      "error": "'context'"
+    }
+  ],
+  "valid_rows": 1083,
+  "unique_contexts": 1082,
+  "counts": {
+    "train": {
+      "mmt": 339,
+      "csdl": 314,
+      "hdh": 106
+    },
+    "val": {
+      "csdl": 45,
+      "mmt": 48,
+      "hdh": 15
+    },
+    "test": {
+      "mmt": 97,
+      "csdl": 89,
+      "hdh": 30
+    }
+  },
+  "unique_context_counts": {
+    "train": 758,
+    "val": 108,
+    "test": 216
+  }
+}

@@ -1,0 +1,2569 @@
+i[
+  {
+    "context": "Chương trình ứng dụng là lớp trên của hệ thống máy tính, là phần mà người dùng xây dựng và tương tác để giải quyết các nhiệm vụ cụ thể. Các ví dụ về chương trình ứng dụng bao gồm phần mềm soạn thảo văn bản, trò chơi, hệ quản trị cơ sở dữ liệu và trình duyệt web.",
+    "chosen": {
+      "question": "Trong hệ thống máy tính, chương trình ứng dụng được định nghĩa là gì?",
+      "correct_answer": "Là lớp trên của hệ thống máy tính, là phần mà người dùng xây dựng và tương tác để giải quyết các nhiệm vụ cụ thể",
+      "distractor_1": "Là lớp dưới của hệ thống máy tính dùng để điều phối phần cứng",
+      "distractor_2": "Là các thành phần vật lý cấu tạo nên hệ thống máy tính",
+      "distractor_3": "Là hệ thống quản lý nguồn điện cho toàn bộ máy tính"
+    },
+    "rejected": {
+      "question": "Theo nội dung văn bản, lớp trên của hệ thống máy tính được gọi là gì?",
+      "correct_answer": "Chương trình ứng dụng",
+      "distractor_1": "Lớp dưới của hệ thống máy tính",
+      "distractor_2": "Thành phần vật lý",
+      "distractor_3": "Hệ thống nguồn điện"
+    }
+  },
+  {
+    "context": "Hệ điều hành là phần mềm đóng vai trò trung gian giữa phần cứng máy tính và người sử dụng cùng các chương trình ứng dụng. Nhiệm vụ của hệ điều hành là làm cho việc sử dụng máy tính trở nên tiện lợi và quản lý tài nguyên phần cứng một cách tối ưu.",
+    "chosen": {
+      "question": "Hệ điều hành đóng vai trò là phần mềm trung gian giữa những thành phần nào?",
+      "correct_answer": "Phần cứng máy tính, người sử dụng và các chương trình ứng dụng",
+      "distractor_1": "Phần mềm ứng dụng và các thiết bị lưu trữ",
+      "distractor_2": "Mạng máy tính và người sử dụng",
+      "distractor_3": "Bộ vi xử lý và bộ nhớ máy tính"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn trích, thực thể nào đóng vai trò trung gian trong hệ thống?",
+      "correct_answer": "Hệ điều hành",
+      "distractor_1": "Phần cứng máy tính",
+      "distractor_2": "Người sử dụng",
+      "distractor_3": "Chương trình ứng dụng"
+    }
+  },
+  {
+    "context": "Ngoài hệ điều hành và chương trình ứng dụng, hệ thống máy tính còn có các chương trình hệ thống và chương trình tiện ích. Những chương trình này giúp thực hiện các thao tác thường xuyên trong hệ thống hoặc hỗ trợ người dùng thực hiện công việc dễ dàng hơn.",
+    "chosen": {
+      "question": "Ngoài hệ điều hành và chương trình ứng dụng, hệ thống máy tính còn có những loại chương trình nào?",
+      "correct_answer": "Chương trình hệ thống và chương trình tiện ích",
+      "distractor_1": "Chương trình điều khiển và chương trình quản lý",
+      "distractor_2": "Phần cứng và phần mềm",
+      "distractor_3": "Trình duyệt web và ứng dụng văn phòng"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn, các loại chương trình còn lại của hệ thống máy tính có chức năng gì?",
+      "correct_answer": "Giúp thực hiện các thao tác thường xuyên hoặc hỗ trợ người dùng",
+      "distractor_1": "Điều khiển phần cứng trực tiếp",
+      "distractor_2": "Thay thế hoàn toàn hệ điều hành",
+      "distractor_3": "Kết nối các máy tính với nhau"
+    }
+  },
+  {
+    "context": "Khối xử lý trung tâm (CPU) là thành phần quan trọng nhất của máy tính, bao gồm khối ALU thực hiện phép toán và khối điều khiển thực hiện giải mã lệnh. CPU còn có các thanh ghi dùng để lưu trữ dữ liệu tạm thời và thông tin trạng thái của toàn hệ thống.",
+    "chosen": {
+      "question": "Trong khối xử lý trung tâm (CPU), khối ALU có chức năng gì?",
+      "correct_answer": "Thực hiện phép toán",
+      "distractor_1": "Giải mã lệnh",
+      "distractor_2": "Lưu trữ dữ liệu tạm thời",
+      "distractor_3": "Lưu trữ thông tin trạng thái của toàn hệ thống"
+    },
+    "rejected": {
+      "question": "Trong đoạn văn trên, khối nào của CPU thực hiện các phép toán?",
+      "correct_answer": "Khối ALU",
+      "distractor_1": "Khối điều khiển",
+      "distractor_2": "Thanh ghi",
+      "distractor_3": "Bộ nhớ chính"
+    }
+  },
+  {
+    "context": "Nhiệm vụ chủ yếu của CPU là thực hiện các chương trình, vốn là tập hợp các lệnh chỉ thị cho máy tính. Khi một chương trình được thực hiện, các lệnh của nó sẽ được đọc từ bộ nhớ chính vào CPU để xử lý lần lượt theo trình tự.",
+    "chosen": {
+      "question": "Nhiệm vụ chủ yếu của CPU là gì?",
+      "correct_answer": "Thực hiện các chương trình",
+      "distractor_1": "Lưu trữ tập hợp các lệnh chỉ thị",
+      "distractor_2": "Đọc các lệnh từ CPU vào bộ nhớ chính",
+      "distractor_3": "Tạo ra các lệnh chỉ thị cho máy tính"
+    },
+    "rejected": {
+      "question": "Theo thông tin được cung cấp, quy trình xử lý lệnh của CPU diễn ra như thế nào?",
+      "correct_answer": "Lệnh được đọc từ bộ nhớ chính vào CPU để xử lý lần lượt",
+      "distractor_1": "Lệnh được tạo ra ngay trong CPU rồi lưu vào bộ nhớ",
+      "distractor_2": "CPU lưu trữ vĩnh viễn các chương trình",
+      "distractor_3": "Các lệnh được thực hiện đồng thời không theo trình tự"
+    }
+  },
+  {
+    "context": "Cơ chế ngắt (interrupt) cho phép hệ thống máy tính xử lý kịp thời các sự kiện xẩy ra từ thiết bị phần cứng hoặc phần mềm. Khi có ngắt, CPU sẽ tạm dừng công việc hiện tại để thực hiện hàm xử lý ngắt, sau đó quay lại tiếp tục chương trình bị gián đoạn.",
+    "chosen": {
+      "question": "Khi có ngắt (interrupt), CPU sẽ thực hiện hành động nào?",
+      "correct_answer": "Tạm dừng công việc hiện tại để thực hiện hàm xử lý ngắt, sau đó quay lại tiếp tục chương trình bị gián đoạn",
+      "distractor_1": "Ngừng hoàn toàn công việc hiện tại và yêu cầu khởi động lại hệ thống",
+      "distractor_2": "Tiếp tục thực hiện công việc hiện tại cho đến khi hoàn thành rồi mới xử lý ngắt",
+      "distractor_3": "Xóa bỏ chương trình bị gián đoạn để ưu tiên thực hiện hàm xử lý ngắt"
+    },
+    "rejected": {
+      "question": "Căn cứ vào đoạn văn, CPU sẽ làm gì khi nhận được tín hiệu ngắt?",
+      "correct_answer": "Tạm dừng công việc hiện tại để thực hiện hàm xử lý ngắt",
+      "distractor_1": "Khởi động lại máy tính",
+      "distractor_2": "Bỏ qua ngắt và chạy tiếp",
+      "distractor_3": "Xóa dữ liệu đang xử lý"
+    }
+  },
+  {
+    "context": "Trong các hệ điều hành đa chương trình, bộ định thời (timer) được sử dụng để sinh ra ngắt sau một khoảng thời gian nhất định. Ngắt này giúp hệ điều hành thu hồi quyền điều khiển CPU từ một chương trình để phân phối cho chương trình khác, đảm bảo tính công bằng.",
+    "chosen": {
+      "question": "Trong các hệ điều hành đa chương trình, bộ định thời (timer) được sử dụng với mục đích gì?",
+      "correct_answer": "Sinh ra ngắt sau một khoảng thời gian nhất định để hệ điều hành thu hồi quyền điều khiển CPU từ một chương trình và phân phối cho chương trình khác nhằm đảm bảo tính công bằng",
+      "distractor_1": "Tự động tăng tốc độ xử lý của CPU để giúp các chương trình kết thúc nhanh hơn",
+      "distractor_2": "Ngăn chặn việc chạy nhiều chương trình cùng lúc để tránh gây xung đột hệ thống",
+      "distractor_3": "Giải phóng toàn bộ bộ nhớ RAM của một chương trình để phân phối cho chương trình khác"
+    },
+    "rejected": {
+      "question": "Dựa trên ngữ cảnh, bộ định thời giúp ích gì cho hệ điều hành đa chương trình?",
+      "correct_answer": "Thu hồi và phân phối lại quyền điều khiển CPU",
+      "distractor_1": "Tăng tốc CPU",
+      "distractor_2": "Chống xung đột phần mềm",
+      "distractor_3": "Giải phóng bộ nhớ RAM"
+    }
+  },
+  {
+    "context": "Bộ nhớ chính (RAM) là nơi chứa các chương trình và dữ liệu đang được thực hiện, cho phép đọc và ghi thông tin theo thứ tự bất kỳ. RAM là loại bộ nhớ dễ mất dữ liệu, nghĩa là thông tin sẽ bị xóa sạch khi máy tính bị tắt nguồn hoặc mất điện.",
+    "chosen": {
+      "question": "Đặc điểm 'dễ mất dữ liệu' của bộ nhớ chính (RAM) có nghĩa là gì?",
+      "correct_answer": "Thông tin sẽ bị xóa sạch khi máy tính bị tắt nguồn hoặc mất điện",
+      "distractor_1": "Thông tin được lưu trữ vĩnh viễn kể cả khi máy tính mất điện",
+      "distractor_2": "Thông tin chỉ có thể đọc được mà không thể ghi được",
+      "distractor_3": "Thông tin chỉ có thể đọc và ghi theo một thứ tự cố định"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, tại sao RAM được gọi là bộ nhớ dễ mất dữ liệu?",
+      "correct_answer": "Vì thông tin bị xóa khi mất điện",
+      "distractor_1": "Vì nó chỉ cho phép đọc dữ liệu",
+      "distractor_2": "Vì nó chỉ cho phép ghi dữ liệu",
+      "distractor_3": "Vì tốc độ truy cập quá nhanh"
+    }
+  },
+  {
+    "context": "Hệ thống bộ nhớ máy tính được tổ chức theo cấu trúc phân cấp hình tháp để cân bằng giữa dung lượng, tốc độ và giá thành. Các mức cao như thanh ghi có tốc độ rất nhanh nhưng dung lượng nhỏ, trong khi các mức thấp như đĩa cứng có dung lượng lớn nhưng tốc độ chậm.",
+    "chosen": {
+      "question": "Mục đích của việc tổ chức hệ thống bộ nhớ máy tính theo cấu trúc phân cấp hình tháp là gì?",
+      "correct_answer": "Để cân bằng giữa dung lượng, tốc độ và giá thành",
+      "distractor_1": "Để tăng tối đa dung lượng cho các mức cao như thanh ghi",
+      "distractor_2": "Để biến đĩa cứng thành thành phần có tốc độ nhanh nhất",
+      "distractor_3": "Để loại bỏ sự khác biệt về tốc độ giữa các mức bộ nhớ"
+    },
+    "rejected": {
+      "question": "Theo thông tin trong bài, cấu trúc hình tháp của bộ nhớ nhằm mục đích gì?",
+      "correct_answer": "Cân bằng dung lượng, tốc độ và giá thành",
+      "distractor_1": "Tăng dung lượng thanh ghi",
+      "distractor_2": "Tăng tốc độ đĩa cứng",
+      "distractor_3": "Đồng bộ tốc độ mọi mức bộ nhớ"
+    }
+  },
+  {
+    "context": "Bộ nhớ SSD là loại thiết bị nhớ sử dụng công nghệ flash, có tốc độ nhanh hơn đĩa từ truyền thống và có khả năng lưu trữ dữ liệu bền vững ngay cả khi không có điện. SSD ngày càng phổ biến trong các máy tính hiện đại để lưu trữ dữ liệu cần truy cập nhanh.",
+    "chosen": {
+      "question": "Bộ nhớ SSD có đặc điểm nào sau đây?",
+      "correct_answer": "Có tốc độ nhanh hơn đĩa từ truyền thống",
+      "distractor_1": "Có tốc độ chậm hơn đĩa từ truyền thống",
+      "distractor_2": "Không thể lưu trữ dữ liệu khi không có điện",
+      "distractor_3": "Không có khả năng lưu trữ dữ liệu bền vững"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, SSD sử dụng công nghệ gì và có ưu điểm gì so với đĩa từ?",
+      "correct_answer": "Sử dụng công nghệ flash và tốc độ nhanh hơn",
+      "distractor_1": "Sử dụng công nghệ từ và tốc độ chậm hơn",
+      "distractor_2": "Sử dụng công nghệ quang và tốc độ chậm hơn",
+      "distractor_3": "Sử dụng công nghệ điện toán đám mây"
+    }
+  },
+  {
+    "context": "Quá trình vào/ra dữ liệu (I/O) là sự trao đổi thông tin giữa CPU hoặc bộ nhớ chính với các thiết bị ngoại vi như bàn phím, màn hình hay máy in. Mỗi thiết bị vào/ra thường được điều khiển bởi một bộ điều khiển thiết bị (device controller) riêng biệt.",
+    "chosen": {
+      "question": "Quá trình vào/ra dữ liệu (I/O) là sự trao đổi thông tin giữa CPU hoặc bộ nhớ chính với đối tượng nào?",
+      "correct_answer": "Các thiết bị ngoại vi",
+      "distractor_1": "Các bộ điều khiển thiết bị (device controller)",
+      "distractor_2": "CPU",
+      "distractor_3": "Bộ nhớ chính"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, quá trình I/O được định nghĩa như thế nào?",
+      "correct_answer": "Sự trao đổi thông tin với các thiết bị ngoại vi",
+      "distractor_1": "Sự trao đổi thông tin chỉ giữa CPU và RAM",
+      "distractor_2": "Sự điều khiển của bộ điều khiển thiết bị",
+      "distractor_3": "Sự kết nối giữa bàn phím và màn hình"
+    }
+  },
+  {
+    "context": "Truy cập trực tiếp bộ nhớ (DMA) là cơ chế cho phép trao đổi lượng dữ liệu lớn giữa thiết bị vào/ra và bộ nhớ chính mà không cần sự tham gia liên tục của CPU. CPU chỉ tham gia xác lập thông tin ban đầu, sau đó bộ điều khiển thiết bị sẽ tự thực hiện việc truyền dữ liệu.",
+    "chosen": {
+      "question": "Trong cơ chế Truy cập trực tiếp bộ nhớ (DMA), CPU tham gia vào quá trình truyền dữ liệu như thế nào?",
+      "correct_answer": "Chỉ tham gia xác lập thông tin ban đầu",
+      "distractor_1": "Tham gia liên tục trong suốt quá trình truyền dữ liệu",
+      "distractor_2": "Trực tiếp thực hiện việc truyền dữ liệu giữa thiết bị vào/ra và bộ nhớ chính",
+      "distractor_3": "Không tham gia vào bất kỳ giai đoạn nào của quá trình truyền"
+    },
+    "rejected": {
+      "question": "Theo thông tin về cơ chế DMA ở trên, vai trò của CPU là gì?",
+      "correct_answer": "Xác lập thông tin ban đầu",
+      "distractor_1": "Truyền dữ liệu trực tiếp",
+      "distractor_2": "Điều khiển bộ nhớ liên tục",
+      "distractor_3": "Ngắt kết nối với bộ điều khiển"
+    }
+  },
+  {
+    "context": "Máy ảo là các máy lôgic do hệ điều hành tạo ra với những tài nguyên ảo có tính chất dễ sử dụng và lập trình hơn tài nguyên thực. Tài nguyên ảo như CPU ảo hay bộ nhớ ảo là bản mô phỏng bằng phần mềm, giúp tăng số lượng tài nguyên khả dụng cho các ứng dụng.",
+    "chosen": {
+      "question": "Máy ảo là các máy lôgic do thành phần nào tạo ra với những tài nguyên ảo dễ sử dụng và lập trình hơn tài nguyên thực?",
+      "correct_answer": "Hệ điều hành",
+      "distractor_1": "Phần cứng máy tính",
+      "distractor_2": "Phần mềm ứng dụng",
+      "distractor_3": "Bộ nhớ ảo"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin trên, máy ảo và tài nguyên ảo có đặc điểm gì?",
+      "correct_answer": "Là máy lôgic/mô phỏng phần mềm, dễ sử dụng hơn tài nguyên thực",
+      "distractor_1": "Là thiết bị vật lý có hiệu năng cao hơn tài nguyên thực",
+      "distractor_2": "Là các chương trình ứng dụng tự chạy không cần hệ điều hành",
+      "distractor_3": "Là hệ thống phần cứng chuyên dụng để tăng bộ nhớ"
+    }
+  },
+  {
+    "context": "Hệ điều hành cung cấp dịch vụ tải và chạy chương trình, giúp đưa chương trình từ đĩa vào bộ nhớ và trao quyền thực hiện lệnh. Khi chương trình kết thúc, hệ điều hành sẽ tự động giải phóng bộ nhớ và các tài nguyên mà chương trình đó đã chiếm giữ.",
+    "chosen": {
+      "question": "Khi một chương trình kết thúc, hệ điều hành sẽ thực hiện hành động nào sau đây?",
+      "correct_answer": "Tự động giải phóng bộ nhớ và các tài nguyên mà chương trình đó đã chiếm giữ",
+      "distractor_1": "Đưa chương trình từ đĩa vào bộ nhớ",
+      "distractor_2": "Trao quyền thực hiện lệnh cho chương trình",
+      "distractor_3": "Tự động tải chương trình từ bộ nhớ vào đĩa"
+    },
+    "rejected": {
+      "question": "Theo nội dung đoạn văn, hệ điều hành làm gì để bắt đầu chạy một chương trình?",
+      "correct_answer": "Đưa chương trình từ đĩa vào bộ nhớ và trao quyền thực hiện lệnh",
+      "distractor_1": "Giải phóng bộ nhớ và tài nguyên",
+      "distractor_2": "Xóa chương trình khỏi đĩa",
+      "distractor_3": "Tắt nguồn hệ thống"
+    }
+  },
+  {
+    "context": "Giao diện dòng lệnh (command-line) và giao diện đồ họa (GUI) là hai phương thức phổ biến để người dùng tương tác với hệ điều hành. Giao diện dòng lệnh sử dụng văn bản để ra lệnh, trong khi GUI sử dụng cửa sổ, thực đơn và chuột để tạo sự trực quan.",
+    "chosen": {
+      "question": "Giao diện dòng lệnh (command-line) sử dụng thành phần nào để ra lệnh khi tương tác với hệ điều hành?",
+      "correct_answer": "Văn bản",
+      "distractor_1": "Cửa sổ",
+      "distractor_2": "Thực đơn",
+      "distractor_3": "Chuột"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, sự khác biệt giữa giao diện dòng lệnh và GUI là gì?",
+      "correct_answer": "Dòng lệnh dùng văn bản, GUI dùng cửa sổ và chuột",
+      "distractor_1": "Dòng lệnh trực quan hơn GUI",
+      "distractor_2": "GUI chỉ dùng văn bản để ra lệnh",
+      "distractor_3": "Cả hai đều không dùng chuột"
+    }
+  },
+  {
+    "context": "Dịch vụ an ninh và bảo mật của hệ điều hành đảm bảo thông tin của người dùng không bị truy cập trái phép. Hệ thống kiểm soát quyền truy cập tới các tài nguyên như bộ nhớ hay file bằng cách kiểm tra định danh người dùng thông qua quá trình đăng nhập.",
+    "chosen": {
+      "question": "Hệ thống kiểm soát quyền truy cập tới các tài nguyên như bộ nhớ hay file của hệ điều hành được thực hiện bằng cách nào?",
+      "correct_answer": "Kiểm tra định danh người dùng thông qua quá trình đăng nhập",
+      "distractor_1": "Tự động mã hóa toàn bộ dữ liệu trong bộ nhớ và file",
+      "distractor_2": "Hạn chế thời gian truy cập tài nguyên của mỗi người dùng",
+      "distractor_3": "Quét toàn bộ hệ thống để tìm các truy cập trái phép"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, mục đích của việc kiểm tra định danh người dùng là gì?",
+      "correct_answer": "Kiểm soát quyền truy cập tới các tài nguyên",
+      "distractor_1": "Mã hóa dữ liệu người dùng",
+      "distractor_2": "Tăng tốc độ đăng nhập",
+      "distractor_3": "Xóa các file không sử dụng"
+    }
+  },
+  {
+    "context": "Booting là quá trình khởi động máy tính, trong đó hệ điều hành tự tải chính mình từ bộ nhớ ngoài vào bộ nhớ trong. Một chương trình mồi (boot loader) nằm ở vị trí xác định trên đĩa chịu trách nhiệm tải các thành phần cốt lõi của hệ điều hành vào bộ nhớ.",
+    "chosen": {
+      "question": "Trong quá trình khởi động máy tính, thành phần nào nằm ở vị trí xác định trên đĩa và chịu trách nhiệm tải các thành phần cốt lõi của hệ điều hành vào bộ nhớ?",
+      "correct_answer": "Chương trình mồi (boot loader)",
+      "distractor_1": "Hệ điều hành",
+      "distractor_2": "Bộ nhớ trong",
+      "distractor_3": "Bộ nhớ ngoài"
+    },
+    "rejected": {
+      "question": "Dựa theo đoạn văn về quá trình Booting, hệ điều hành được tải từ đâu vào đâu?",
+      "correct_answer": "Từ bộ nhớ ngoài vào bộ nhớ trong",
+      "distractor_1": "Từ bộ nhớ trong vào bộ nhớ ngoài",
+      "distractor_2": "Từ CPU vào RAM",
+      "distractor_3": "Từ đĩa cứng vào màn hình"
+    }
+  },
+  {
+    "context": "Lời gọi hệ thống (system call) là giao diện lập trình mà hệ điều hành cung cấp để các chương trình ứng dụng yêu cầu các dịch vụ cụ thể. Thông qua lời gọi hệ thống, chương trình có thể thực hiện các thao tác như đọc ghi file hay tạo tiến trình mới.",
+    "chosen": {
+      "question": "Lời gọi hệ thống (system call) là gì?",
+      "correct_answer": "Giao diện lập trình mà hệ điều hành cung cấp để các chương trình ứng dụng yêu cầu các dịch vụ cụ thể",
+      "distractor_1": "Một chương trình ứng dụng dùng để đọc ghi file và tạo tiến trình mới",
+      "distractor_2": "Một giao diện dành cho người dùng cuối để điều khiển hệ điều hành",
+      "distractor_3": "Một dịch vụ cụ thể mà hệ điều hành tự động thực hiện mà không cần yêu cầu từ chương trình"
+    },
+    "rejected": {
+      "question": "Dựa trên định nghĩa trong bài, chương trình ứng dụng dùng phương thức nào để yêu cầu dịch vụ?",
+      "correct_answer": "Lời gọi hệ thống (system call)",
+      "distractor_1": "Giao diện người dùng",
+      "distractor_2": "Phần cứng máy tính",
+      "distractor_3": "Bộ nhớ ngoài"
+    }
+  },
+  {
+    "context": "Giao diện lập trình ứng dụng (API) như Win32 API hay POSIX giúp lập trình viên gọi các dịch vụ của hệ điều hành một cách dễ dàng và hiệu quả hơn. Việc sử dụng API giúp chương trình có tính di động cao và dễ dàng nâng cấp khi hệ điều hành thay đổi.",
+    "chosen": {
+      "question": "Giao diện lập trình ứng dụng (API) như Win32 API hay POSIX có tác dụng gì đối với lập trình viên?",
+      "correct_answer": "Giúp gọi các dịch vụ của hệ điều hành một cách dễ dàng và hiệu quả hơn",
+      "distractor_1": "Giúp thay thế hoàn toàn các dịch vụ của hệ điều hành",
+      "distractor_2": "Giúp lập trình viên tự thiết kế lại cấu trúc của hệ điều hành",
+      "distractor_3": "Giúp loại bỏ hoàn toàn sự phụ thuộc vào các dịch vụ của hệ điều hành"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn, tại sao việc sử dụng API lại giúp chương trình có tính di động cao?",
+      "correct_answer": "Vì nó giúp dễ dàng nâng cấp khi hệ điều hành thay đổi",
+      "distractor_1": "Vì nó thay thế hệ điều hành",
+      "distractor_2": "Vì nó chạy không cần phần cứng",
+      "distractor_3": "Vì nó xóa bỏ mã nguồn cũ"
+    }
+  },
+  {
+    "context": "Kỹ thuật đa chương trình (multiprogramming) cho phép hệ thống chứa đồng thời nhiều chương trình trong bộ nhớ. Khi một chương trình tạm dừng để chờ vào/ra dữ liệu, hệ điều hành sẽ chuyển CPU sang thực hiện chương trình khác để tăng hiệu suất sử dụng máy.",
+    "chosen": {
+      "question": "Trong kỹ thuật đa chương trình (multiprogramming), khi một chương trình tạm dừng để chờ vào/ra dữ liệu, hệ điều hành sẽ làm gì để tăng hiệu suất sử dụng máy?",
+      "correct_answer": "Chuyển CPU sang thực hiện chương trình khác",
+      "distractor_1": "Xóa chương trình đang tạm dừng ra khỏi bộ nhớ",
+      "distractor_2": "Dừng hoạt động của CPU cho đến khi quá trình vào/ra hoàn tất",
+      "distractor_3": "Yêu cầu hệ thống nạp thêm nhiều chương trình mới vào bộ nhớ"
+    },
+    "rejected": {
+      "question": "Theo nội dung bài viết, mục đích chính của kỹ thuật đa chương trình là gì?",
+      "correct_answer": "Tăng hiệu suất sử dụng máy",
+      "distractor_1": "Giảm dung lượng bộ nhớ",
+      "distractor_2": "Chỉ chạy một chương trình duy nhất",
+      "distractor_3": "Tăng tốc độ thiết bị ngoại vi"
+    }
+  },
+  {
+    "context": "Hệ thống chia sẻ thời gian (time-sharing) là một dạng đa chương trình cải tiến, trong đó CPU lần lượt thực hiện các nhiệm vụ trong những khoảng thời gian ngắn. Điều này tạo cảm giác máy tính phản hồi tức thì và phục vụ đồng thời nhiều người dùng tương tác trực tiếp.",
+    "chosen": {
+      "question": "Hệ thống chia sẻ thời gian (time-sharing) được định nghĩa là gì?",
+      "correct_answer": "Một dạng đa chương trình cải tiến, trong đó CPU lần lượt thực hiện các nhiệm vụ trong những khoảng thời gian ngắn",
+      "distractor_1": "Một hệ thống chỉ cho phép một người dùng duy nhất tương tác trực tiếp với CPU tại một thời điểm",
+      "distractor_2": "Một dạng đa chương trình thực hiện các nhiệm vụ trong những khoảng thời gian dài để tối ưu CPU",
+      "distractor_3": "Một hệ thống không cho phép CPU thực hiện nhiều nhiệm vụ đồng thời"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, hệ thống chia sẻ thời gian mang lại cảm giác gì cho người dùng?",
+      "correct_answer": "Phản hồi tức thì",
+      "distractor_1": "Chờ đợi lâu",
+      "distractor_2": "Không có tương tác",
+      "distractor_3": "Máy tính chạy chậm"
+    }
+  },
+  {
+    "context": "Tính toán di động trên các thiết bị như điện thoại thông minh và máy tính bảng đòi hỏi hệ điều hành phải tối ưu hóa giao diện cảm ứng và quản lý năng lượng. Các hệ điều hành di động phổ biến hiện nay bao gồm Android của Google và iOS của Apple.",
+    "chosen": {
+      "question": "Việc tính toán di động trên các thiết bị như điện thoại thông minh và máy tính bảng đòi hỏi hệ điều hành phải tối ưu hóa những yếu tố nào?",
+      "correct_answer": "Giao diện cảm ứng và quản lý năng lượng",
+      "distractor_1": "Giao diện bàn phím và tốc độ xử lý",
+      "distractor_2": "Quản lý bộ nhớ và kết nối mạng",
+      "distractor_3": "Độ phân giải màn hình và bảo mật"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, Android và iOS được xếp vào loại hệ điều hành nào?",
+      "correct_answer": "Hệ điều hành di động",
+      "distractor_1": "Hệ điều hành máy tính bàn",
+      "distractor_2": "Hệ điều hành máy chủ",
+      "distractor_3": "Hệ điều hành nhúng"
+    }
+  },
+  {
+    "context": "Ảo hóa (virtualization) là kỹ thuật cho phép chạy đồng thời nhiều hệ điều hành trên cùng một máy tính vật lý thông qua các máy ảo. Một phần mềm quản lý máy ảo (hypervisor) sẽ điều phối tài nguyên phần cứng giữa hệ điều hành chủ và các hệ điều hành khách.",
+    "chosen": {
+      "question": "Trong kỹ thuật ảo hóa, phần mềm quản lý máy ảo (hypervisor) thực hiện chức năng gì?",
+      "correct_answer": "Điều phối tài nguyên phần cứng giữa hệ điều hành chủ và các hệ điều hành khách",
+      "distractor_1": "Cho phép chạy duy nhất một hệ điều hành trên máy tính vật lý",
+      "distractor_2": "Thay thế toàn bộ tài nguyên phần cứng của máy tính vật lý",
+      "distractor_3": "Xóa bỏ sự phân chia giữa hệ điều hành chủ và hệ điều hành khách"
+    },
+    "rejected": {
+      "question": "Căn cứ vào bài viết, ảo hóa cho phép điều gì xảy ra trên máy tính vật lý?",
+      "correct_answer": "Chạy đồng thời nhiều hệ điều hành",
+      "distractor_1": "Chỉ chạy một hệ điều hành khách",
+      "distractor_2": "Tăng dung lượng phần cứng vật lý",
+      "distractor_3": "Thay đổi hoàn toàn CPU"
+    }
+  },
+  {
+    "context": "Điện toán đám mây cung cấp các tài nguyên tính toán và lưu trữ dữ liệu dưới dạng dịch vụ qua mạng Internet. Ba mô hình dịch vụ chính của điện toán đám mây bao gồm: Phần mềm như một dịch vụ (SaaS), Nền tảng như một dịch vụ (PaaS) và Hạ tầng như một dịch vụ (IaaS).",
+    "chosen": {
+      "question": "Ba mô hình dịch vụ chính của điện toán đám mây bao gồm những gì?",
+      "correct_answer": "Phần mềm như một dịch vụ (SaaS), Nền tảng như một dịch vụ (PaaS) và Hạ tầng như một dịch vụ (IaaS)",
+      "distractor_1": "Phần cứng như một dịch vụ, Hệ điều hành như một dịch vụ và Mạng như một dịch vụ",
+      "distractor_2": "Lưu trữ dữ liệu, Tài nguyên tính toán và Mạng Internet",
+      "distractor_3": "Phần mềm như một dịch vụ (SaaS), Cơ sở dữ liệu như một dịch vụ (DBaaS) và Mạng như một dịch vụ (NaaS)"
+    },
+    "rejected": {
+      "question": "Dựa theo văn bản, điện toán đám mây cung cấp tài nguyên thông qua phương thức nào?",
+      "correct_answer": "Dưới dạng dịch vụ qua mạng Internet",
+      "distractor_1": "Dưới dạng phần cứng lắp đặt tại chỗ",
+      "distractor_2": "Thông qua đĩa CD cài đặt",
+      "distractor_3": "Chỉ qua mạng nội bộ"
+    }
+  },
+  {
+    "context": "Quản lý tiến trình trong hệ điều hành bao gồm các công việc như tạo, xóa, tạm dừng, khôi phục và lập lịch thực hiện cho các tiến trình. Hệ điều hành cũng phải đảm bảo cơ chế liên lạc và đồng bộ hóa để tránh xung đột tài nguyên giữa các tiến trình.",
+    "chosen": {
+      "question": "Trong hệ điều hành, việc đảm bảo cơ chế liên lạc và đồng bộ hóa giữa các tiến trình nhằm mục đích gì?",
+      "correct_answer": "Tránh xung đột tài nguyên giữa các tiến trình",
+      "distractor_1": "Tăng tốc độ thực thi của các tiến trình",
+      "distractor_2": "Tự động tạo và xóa các tiến trình không cần thiết",
+      "distractor_3": "Giảm thiểu dung lượng bộ nhớ mà tiến trình sử dụng"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, các công việc quản lý tiến trình bao gồm những gì?",
+      "correct_answer": "Tạo, xóa, tạm dừng, khôi phục và lập lịch",
+      "distractor_1": "Chỉ bao gồm việc tạo tiến trình",
+      "distractor_2": "Chỉ bao gồm việc đồng bộ hóa",
+      "distractor_3": "Quản lý bộ nhớ ngoài"
+    }
+  },
+  {
+    "context": "Thành phần quản lý bộ nhớ của hệ điều hành thực hiện cấp phát và giải phóng vùng nhớ cho các tiến trình đang hoạt động. Hệ điều hành còn tạo ra bộ nhớ ảo và ánh xạ địa chỉ bộ nhớ ảo vào địa chỉ vật lý để bảo vệ vùng nhớ của từng tiến trình riêng biệt.",
+    "chosen": {
+      "question": "Mục đích của việc hệ điều hành ánh xạ địa chỉ bộ nhớ ảo vào địa chỉ vật lý là gì?",
+      "correct_answer": "Bảo vệ vùng nhớ của từng tiến trình riêng biệt",
+      "distractor_1": "Cấp phát vùng nhớ cho các tiến trình đang hoạt động",
+      "distractor_2": "Giải phóng vùng nhớ cho các tiến trình đang hoạt động",
+      "distractor_3": "Tạo ra các tiến trình mới trong hệ điều hành"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin trên, thành phần quản lý bộ nhớ có nhiệm vụ gì đối với các tiến trình đang hoạt động?",
+      "correct_answer": "Cấp phát và giải phóng vùng nhớ",
+      "distractor_1": "Xóa vĩnh viễn dữ liệu trên đĩa",
+      "distractor_2": "Tăng tốc độ CPU",
+      "distractor_3": "Kết nối mạng cho tiến trình"
+    }
+  },
+  {
+    "context": "Hệ thống quản lý file và thư mục giúp người dùng lưu trữ và tìm kiếm thông tin trên bộ nhớ ngoài một cách lôgic. Các chức năng chính bao gồm tạo, xóa, đọc, ghi file và ánh xạ các cấu trúc dữ liệu này lên các thiết bị lưu trữ vật lý như đĩa cứng.",
+    "chosen": {
+      "question": "Hệ thống quản lý file và thư mục có chức năng chính là gì?",
+      "correct_answer": "Tạo, xóa, đọc, ghi file và ánh xạ các cấu trúc dữ liệu lên các thiết bị lưu trữ vật lý như đĩa cứng",
+      "distractor_1": "Quản lý việc cấp phát bộ nhớ RAM cho các ứng dụng đang chạy",
+      "distractor_2": "Điều phối hoạt động của bộ vi xử lý trung tâm (CPU) để tăng tốc độ xử lý",
+      "distractor_3": "Thiết lập kết nối mạng và quản lý giao tiếp giữa các máy tính"
+    },
+    "rejected": {
+      "question": "Theo văn bản, việc quản lý file giúp người dùng thực hiện điều gì trên bộ nhớ ngoài?",
+      "correct_answer": "Lưu trữ và tìm kiếm thông tin một cách lôgic",
+      "distractor_1": "Tăng dung lượng đĩa cứng vật lý",
+      "distractor_2": "Mã hóa dữ liệu RAM",
+      "distractor_3": "Điều khiển chuột và bàn phím"
+    }
+  },
+  {
+    "context": "Chế độ nhân (kernel mode) là chế độ đặc quyền cho phép chương trình có toàn quyền truy cập và điều khiển phần cứng máy tính. Ngược lại, chế độ người dùng (user mode) hạn chế quyền truy cập phần cứng để bảo vệ hệ thống khỏi các lỗi vô ý hoặc cố ý từ ứng dụng.",
+    "chosen": {
+      "question": "Chế độ nào là chế độ đặc quyền cho phép chương trình có toàn quyền truy cập và điều khiển phần cứng máy tính?",
+      "correct_answer": "Chế độ nhân (kernel mode)",
+      "distractor_1": "Chế độ người dùng (user mode)",
+      "distractor_2": "Chế độ hạn chế quyền truy cập phần cứng",
+      "distractor_3": "Chế độ bảo vệ hệ thống khỏi lỗi ứng dụng"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin trên, chế độ nào hạn chế quyền truy cập phần cứng?",
+      "correct_answer": "Chế độ người dùng (user mode)",
+      "distractor_1": "Chế độ nhân (kernel mode)",
+      "distractor_2": "Chế độ đặc quyền",
+      "distractor_3": "Chế độ điều khiển phần cứng"
+    }
+  },
+  {
+    "context": "Cấu trúc nguyên khối (monolithic) là kiểu tổ chức hệ điều hành trong đó toàn bộ các thành phần và dữ liệu có chung một không gian nhớ. Ưu điểm lớn nhất của cấu trúc này là tốc độ thực hiện cao do việc gọi các chương trình con diễn ra rất nhanh chóng.",
+    "chosen": {
+      "question": "Ưu điểm lớn nhất của cấu trúc nguyên khối (monolithic) trong tổ chức hệ điều hành là gì?",
+      "correct_answer": "Tốc độ thực hiện cao do việc gọi các chương trình con diễn ra rất nhanh chóng",
+      "distractor_1": "Khả năng bảo mật cao nhờ chia tách không gian nhớ cho từng thành phần",
+      "distractor_2": "Dễ dàng nâng cấp hoặc thay thế các thành phần mà không ảnh hưởng toàn hệ thống",
+      "distractor_3": "Các thành phần và dữ liệu được tổ chức trong các không gian nhớ riêng biệt"
+    },
+    "rejected": {
+      "question": "Cấu trúc hệ điều hành được mô tả trong đoạn văn có ưu điểm gì?",
+      "correct_answer": "Tốc độ thực hiện cao",
+      "distractor_1": "Bảo mật tuyệt đối",
+      "distractor_2": "Tiết kiệm bộ nhớ",
+      "distractor_3": "Dễ dàng nâng cấp"
+    }
+  },
+  {
+    "context": "Cấu trúc vi nhân (microkernel) tối giản hóa nhân hệ điều hành, chỉ giữ lại các chức năng thiết yếu nhất như quản lý tiến trình và liên lạc. Các dịch vụ khác được tổ chức thành các mô đun riêng chạy trong chế độ người dùng, giúp tăng tính mềm dẻo và độ tin cậy.",
+    "chosen": {
+      "question": "Đặc điểm nào sau đây là đúng về cấu trúc vi nhân (microkernel)?",
+      "correct_answer": "Chỉ giữ lại các chức năng thiết yếu như quản lý tiến trình và liên lạc trong nhân hệ điều hành.",
+      "distractor_1": "Tất cả các dịch vụ hệ điều hành đều được tích hợp và chạy trực tiếp trong nhân.",
+      "distractor_2": "Các dịch vụ không thiết yếu được tổ chức thành mô đun chạy trong chế độ đặc quyền.",
+      "distractor_3": "Việc tổ chức các dịch vụ thành các mô đun riêng làm giảm tính mềm dẻo và độ tin cậy."
+    },
+    "rejected": {
+      "question": "Trong cấu trúc vi nhân đề cập ở trên, các dịch vụ không thiết yếu chạy ở chế độ nào?",
+      "correct_answer": "Chế độ người dùng",
+      "distractor_1": "Chế độ nhân",
+      "distractor_2": "Chế độ đặc quyền",
+      "distractor_3": "Chế độ hệ thống"
+    }
+  },
+  {
+    "context": "Tiến trình là một thực thể động, đại diện cho một chương trình đang trong quá trình thực hiện với các tài nguyên riêng biệt. Khác với chương trình là thực thể tĩnh chứa trong file, tiến trình thay đổi theo thời gian và sở hữu các thành phần như ngăn xếp và heap.",
+    "chosen": {
+      "question": "Sự khác biệt giữa tiến trình và chương trình là gì?",
+      "correct_answer": "Tiến trình là thực thể động thay đổi theo thời gian, còn chương trình là thực thể tĩnh chứa trong file.",
+      "distractor_1": "Tiến trình là thực thể tĩnh chứa trong file, còn chương trình là thực thể động.",
+      "distractor_2": "Cả tiến trình và chương trình đều là những thực thể tĩnh không thay đổi theo thời gian.",
+      "distractor_3": "Tiến trình và chương trình đều là những thực thể động đại diện cho một chương trình đang thực hiện."
+    },
+    "rejected": {
+      "question": "Theo ngữ cảnh trên, thực thể nào được coi là tĩnh?",
+      "correct_answer": "Chương trình",
+      "distractor_1": "Tiến trình",
+      "distractor_2": "Ngăn xếp",
+      "distractor_3": "Heap"
+    }
+  },
+  {
+    "context": "Một tiến trình tiêu biểu bao gồm các lệnh điều khiển CPU, phần dữ liệu chứa biến toàn cục, và ngăn xếp (stack) chứa dữ liệu tạm thời của hàm. Ngoài ra, tiến trình còn có vùng heap dành cho việc cấp phát bộ nhớ động trong quá trình chạy.",
+    "chosen": {
+      "question": "Trong một tiến trình tiêu biểu, vùng heap được dùng để làm gì?",
+      "correct_answer": "Cấp phát bộ nhớ động trong quá trình chạy",
+      "distractor_1": "Chứa các lệnh điều khiển CPU",
+      "distractor_2": "Chứa các biến toàn cục",
+      "distractor_3": "Chứa dữ liệu tạm thời của hàm"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, thành phần nào của tiến trình chứa các biến toàn cục?",
+      "correct_answer": "Phần dữ liệu",
+      "distractor_1": "Ngăn xếp",
+      "distractor_2": "Vùng heap",
+      "distractor_3": "Lệnh điều khiển CPU"
+    }
+  },
+  {
+    "context": "Hệ điều hành phân biệt năm trạng thái cơ bản của tiến trình: mới khởi tạo, sẵn sàng, chạy, chờ đợi và kết thúc. Trạng thái 'sẵn sàng' là khi tiến trình đã sẵn lòng nhưng đang chờ CPU, còn trạng thái 'chờ đợi' là khi tiến trình chờ một sự kiện I/O.",
+    "chosen": {
+      "question": "Trong hệ điều hành, trạng thái 'sẵn sàng' của một tiến trình được hiểu là gì?",
+      "correct_answer": "Tiến trình đã sẵn lòng nhưng đang chờ CPU",
+      "distractor_1": "Tiến trình chờ một sự kiện I/O",
+      "distractor_2": "Tiến trình mới khởi tạo",
+      "distractor_3": "Tiến trình đã kết thúc"
+    },
+    "rejected": {
+      "question": "Theo thông tin trên, sự khác biệt giữa trạng thái sẵn sàng và chờ đợi là gì?",
+      "correct_answer": "Sẵn sàng là chờ CPU, chờ đợi là chờ sự kiện I/O",
+      "distractor_1": "Sẵn sàng là chờ I/O, chờ đợi là chờ CPU",
+      "distractor_2": "Sẵn sàng là mới khởi tạo, chờ đợi là kết thúc",
+      "distractor_3": "Cả hai trạng thái đều giống nhau"
+    }
+  },
+  {
+    "context": "Khối quản lý tiến trình (PCB) là cấu trúc dữ liệu dùng để lưu trữ toàn bộ thông tin cần thiết để hệ điều hành quản lý một tiến trình cụ thể. PCB chứa số định danh tiến trình (PID), trạng thái hiện tại, nội dung các thanh ghi CPU và thông tin cấp phát bộ nhớ.",
+    "chosen": {
+      "question": "Khối quản lý tiến trình (PCB) lưu trữ những thông tin nào sau đây?",
+      "correct_answer": "Số định danh tiến trình (PID), trạng thái hiện tại, nội dung các thanh ghi CPU và thông tin cấp phát bộ nhớ",
+      "distractor_1": "Tên người dùng, mật khẩu đăng nhập và lịch sử thao tác của hệ điều hành",
+      "distractor_2": "Địa chỉ IP, cấu hình mạng và danh sách các thiết bị ngoại vi kết nối",
+      "distractor_3": "Dung lượng tổng của ổ cứng, tốc độ bus và phiên bản BIOS"
+    },
+    "rejected": {
+      "question": "Theo văn bản, PCB là viết tắt của khối nào và nó chứa gì?",
+      "correct_answer": "Khối quản lý tiến trình, chứa PID và các thanh ghi",
+      "distractor_1": "Khối điều khiển bộ nhớ, chứa dữ liệu RAM",
+      "distractor_2": "Khối xử lý trung tâm, chứa lệnh CPU",
+      "distractor_3": "Khối quản lý mạng, chứa địa chỉ IP"
+    }
+  },
+  {
+    "context": "Khi chuyển đổi ngữ cảnh (context switch), hệ điều hành sẽ lưu trạng thái của tiến trình hiện tại vào PCB và khôi phục trạng thái của tiến trình mới từ PCB của nó. Quá trình này đòi hỏi thời gian và tài nguyên hệ thống nên cần được thực hiện hiệu quả.",
+    "chosen": {
+      "question": "Trong quá trình chuyển đổi ngữ cảnh (context switch), hệ điều hành thực hiện thao tác nào sau đây?",
+      "correct_answer": "Lưu trạng thái của tiến trình hiện tại vào PCB và khôi phục trạng thái của tiến trình mới từ PCB của nó",
+      "distractor_1": "Xóa bỏ trạng thái của tiến trình hiện tại để giải phóng tài nguyên cho tiến trình mới",
+      "distractor_2": "Chỉ khôi phục trạng thái của tiến trình mới từ PCB mà không lưu trạng thái của tiến trình hiện tại",
+      "distractor_3": "Sao chép toàn bộ dữ liệu từ PCB của tiến trình hiện tại sang PCB của tiến trình mới"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, tại sao quá trình chuyển đổi ngữ cảnh cần được thực hiện hiệu quả?",
+      "correct_answer": "Vì nó đòi hỏi thời gian và tài nguyên hệ thống",
+      "distractor_1": "Vì nó làm tăng dung lượng RAM",
+      "distractor_2": "Vì nó xóa sạch dữ liệu tiến trình",
+      "distractor_3": "Vì nó thay đổi PID của tiến trình"
+    }
+  },
+  {
+    "context": "Luồng thực hiện (thread) là một đơn vị thực hiện độc lập trong phạm vi một tiến trình, cho phép một ứng dụng thực hiện nhiều công việc cùng lúc. Các luồng trong cùng một tiến trình chia sẻ chung không gian nhớ và tài nguyên nhưng có ngăn xếp và con trỏ lệnh riêng.",
+    "chosen": {
+      "question": "Trong cùng một tiến trình, các luồng thực hiện (thread) chia sẻ chung những thành phần nào?",
+      "correct_answer": "Không gian nhớ và tài nguyên",
+      "distractor_1": "Ngăn xếp và con trỏ lệnh",
+      "distractor_2": "Ngăn xếp và không gian nhớ",
+      "distractor_3": "Con trỏ lệnh và tài nguyên"
+    },
+    "rejected": {
+      "question": "Theo nội dung trên, điểm khác biệt về tài nguyên giữa các luồng trong cùng một tiến trình là gì?",
+      "correct_answer": "Chúng có ngăn xếp và con trỏ lệnh riêng",
+      "distractor_1": "Chúng có không gian nhớ riêng",
+      "distractor_2": "Chúng có PID riêng",
+      "distractor_3": "Chúng không chia sẻ bất cứ tài nguyên nào"
+    }
+  },
+  {
+    "context": "Mô hình đa luồng mang lại nhiều ưu điểm như tiết kiệm thời gian tạo mới và chuyển đổi so với tiến trình, đồng thời tăng tính đáp ứng cho ứng dụng. Trong hệ thống nhiều CPU, các luồng có thể chạy song song trên các nhân khác nhau để tăng tốc độ xử lý.",
+    "chosen": {
+      "question": "Một trong những ưu điểm của mô hình đa luồng so với tiến trình là gì?",
+      "correct_answer": "Tiết kiệm thời gian tạo mới và chuyển đổi",
+      "distractor_1": "Tăng thời gian tạo mới và chuyển đổi",
+      "distractor_2": "Giảm tính đáp ứng cho ứng dụng",
+      "distractor_3": "Làm chậm tốc độ xử lý trong hệ thống nhiều CPU"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, trong hệ thống nhiều CPU, các luồng hoạt động như thế nào?",
+      "correct_answer": "Có thể chạy song song trên các nhân khác nhau",
+      "distractor_1": "Chạy lần lượt trên cùng một nhân",
+      "distractor_2": "Chỉ có thể chạy trên một CPU duy nhất",
+      "distractor_3": "Tự động gộp thành một tiến trình duy nhất"
+    }
+  },
+  {
+    "context": "Luồng mức người dùng được quản lý bởi các thư viện lập trình mà không cần sự hỗ trợ trực tiếp từ nhân hệ điều hành. Ngược lại, luồng mức nhân được hệ điều hành tạo ra và quản lý trực tiếp, cho phép tận dụng tốt hơn kiến trúc phần cứng đa xử lý.",
+    "chosen": {
+      "question": "Đặc điểm nào sau đây là của luồng mức nhân?",
+      "correct_answer": "Được hệ điều hành tạo ra và quản lý trực tiếp, cho phép tận dụng tốt hơn kiến trúc phần cứng đa xử lý",
+      "distractor_1": "Được quản lý bởi các thư viện lập trình mà không cần sự hỗ trợ trực tiếp từ nhân hệ điều hành",
+      "distractor_2": "Được quản lý bởi các thư viện lập trình để tận dụng kiến trúc phần cứng đa xử lý",
+      "distractor_3": "Được quản lý trực tiếp bởi hệ điều hành nhưng không tận dụng được kiến trúc phần cứng đa xử lý"
+    },
+    "rejected": {
+      "question": "Theo ngữ cảnh trên, luồng mức người dùng khác luồng mức nhân ở điểm nào?",
+      "correct_answer": "Không cần sự hỗ trợ trực tiếp từ nhân hệ điều hành",
+      "distractor_1": "Được quản lý bởi hệ điều hành",
+      "distractor_2": "Tận dụng tốt hơn kiến trúc đa xử lý",
+      "distractor_3": "Chạy chậm hơn luồng mức nhân"
+    }
+  },
+  {
+    "context": "Điều độ tiến trình (scheduling) là việc hệ điều hành quyết định thứ tự và thời gian sử dụng CPU của các tiến trình trong hàng đợi sẵn sàng. Mục tiêu của điều độ là sử dụng tối ưu CPU, tăng số lượng tiến trình hoàn thành và giảm thời gian chờ đợi của người dùng.",
+    "chosen": {
+      "question": "Mục tiêu của điều độ tiến trình (scheduling) trong hệ điều hành là gì?",
+      "correct_answer": "Sử dụng tối ưu CPU, tăng số lượng tiến trình hoàn thành và giảm thời gian chờ đợi của người dùng",
+      "distractor_1": "Sử dụng tối thiểu CPU, giảm số lượng tiến trình hoàn thành và tăng thời gian chờ đợi của người dùng",
+      "distractor_2": "Tăng thời gian chờ đợi của người dùng để tối ưu hóa việc phân phối CPU",
+      "distractor_3": "Giảm số lượng tiến trình hoàn thành để tập trung toàn bộ CPU cho một tiến trình duy nhất"
+    },
+    "rejected": {
+      "question": "Hệ điều hành thực hiện điều độ tiến trình dựa trên tiêu chí nào trong đoạn văn?",
+      "correct_answer": "Thứ tự và thời gian sử dụng CPU",
+      "distractor_1": "Dung lượng bộ nhớ tiến trình",
+      "distractor_2": "Mức độ ưu tiên của người dùng",
+      "distractor_3": "Thời điểm khởi động máy tính"
+    }
+  },
+  {
+    "context": "Điều độ có phân phối lại (preemptive) cho phép hệ điều hành thu hồi CPU từ một tiến trình đang chạy để cấp cho tiến trình khác ưu tiên hơn. Kiểu điều độ này đảm bảo tính tương tác cao và chia sẻ thời gian hiệu quả trong các hệ điều hành hiện đại.",
+    "chosen": {
+      "question": "Điều độ có phân phối lại (preemptive) cho phép hệ điều hành thực hiện hành động nào sau đây?",
+      "correct_answer": "Thu hồi CPU từ một tiến trình đang chạy để cấp cho tiến trình khác ưu tiên hơn",
+      "distractor_1": "Chỉ cho phép một tiến trình chạy cho đến khi kết thúc mà không thể bị ngắt",
+      "distractor_2": "Tự động xóa bỏ vĩnh viễn các tiến trình có mức ưu tiên thấp",
+      "distractor_3": "Ngừng tất cả các tiến trình hiện có để giải phóng toàn bộ bộ nhớ"
+    },
+    "rejected": {
+      "question": "Dựa trên bài đọc, ưu điểm của điều độ preemptive là gì?",
+      "correct_answer": "Đảm bảo tính tương tác cao và chia sẻ thời gian hiệu quả",
+      "distractor_1": "Giảm bớt gánh nặng cho CPU",
+      "distractor_2": "Tăng tốc độ đọc dữ liệu từ ổ cứng",
+      "distractor_3": "Giúp máy tính chạy mát hơn"
+    }
+  },
+  {
+    "context": "Thuật toán Round Robin (RR) thực hiện điều độ bằng cách cấp phát cho mỗi tiến trình một khoảng thời gian ngắn gọi là lượng tử thời gian (time quantum). Các tiến trình sẽ lần lượt được chạy theo vòng tròn, giúp cải thiện thời gian đáp ứng cho người dùng tương tác.",
+    "chosen": {
+      "question": "Trong thuật toán điều độ Round Robin (RR), khoảng thời gian ngắn được cấp phát cho mỗi tiến trình được gọi là gì?",
+      "correct_answer": "Lượng tử thời gian (time quantum)",
+      "distractor_1": "Thời gian đáp ứng",
+      "distractor_2": "Chu kỳ điều độ",
+      "distractor_3": "Thời gian chờ"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, thuật toán Round Robin giúp cải thiện điều gì?",
+      "correct_answer": "Thời gian đáp ứng cho người dùng tương tác",
+      "distractor_1": "Tốc độ xử lý của CPU",
+      "distractor_2": "Dung lượng bộ nhớ RAM",
+      "distractor_3": "Số lượng CPU trong hệ thống"
+    }
+  },
+  {
+    "context": "Thuật toán 'Tiến trình ngắn nhất trước' (Shortest Process First - SPF) ưu tiên cấp CPU cho tiến trình có chu kỳ sử dụng CPU dự kiến ngắn nhất. Phương pháp này giúp giảm thiểu thời gian chờ đợi trung bình của toàn bộ các tiến trình trong hệ thống.",
+    "chosen": {
+      "question": "Thuật toán 'Tiến trình ngắn nhất trước' (Shortest Process First - SPF) ưu tiên cấp CPU cho loại tiến trình nào?",
+      "correct_answer": "Tiến trình có chu kỳ sử dụng CPU dự kiến ngắn nhất",
+      "distractor_1": "Tiến trình có chu kỳ sử dụng CPU dự kiến dài nhất",
+      "distractor_2": "Tiến trình có thời gian chờ đợi trung bình dài nhất",
+      "distractor_3": "Tiến trình có chu kỳ sử dụng CPU dự kiến trung bình"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin cung cấp, thuật toán SPF giúp ích gì cho hệ thống?",
+      "correct_answer": "Giảm thiểu thời gian chờ đợi trung bình",
+      "distractor_1": "Tăng tốc độ thực hiện lệnh của CPU",
+      "distractor_2": "Tiết kiệm dung lượng lưu trữ đĩa",
+      "distractor_3": "Tăng số lượng CPU được sử dụng"
+    }
+  },
+  {
+    "context": "Trong hệ điều hành Windows, mỗi luồng được gán một mức ưu tiên từ 0 đến 31 để phục vụ việc lập lịch. Windows sẽ ưu tiên phân phối CPU cho các hàng đợi có mức ưu tiên cao nhất trước khi xem xét đến các luồng ở mức ưu tiên thấp hơn.",
+    "chosen": {
+      "question": "Trong hệ điều hành Windows, mỗi luồng được gán mức ưu tiên trong khoảng nào để phục vụ việc lập lịch?",
+      "correct_answer": "Từ 0 đến 31",
+      "distractor_1": "Từ 1 đến 32",
+      "distractor_2": "Từ 0 đến 64",
+      "distractor_3": "Từ 1 đến 10"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn, Windows ưu tiên phân phối CPU cho hàng đợi nào?",
+      "correct_answer": "Hàng đợi có mức ưu tiên cao nhất",
+      "distractor_1": "Hàng đợi có mức ưu tiên thấp nhất",
+      "distractor_2": "Hàng đợi ở mức trung bình",
+      "distractor_3": "Hàng đợi ngẫu nhiên"
+    }
+  },
+  {
+    "context": "Tiến trình đồng thời (concurrent processes) là những tiến trình cùng tồn tại và thực hiện trong hệ thống, có thể dẫn đến việc cạnh tranh hoặc chia sẻ tài nguyên. Việc quản lý tương tranh là vấn đề quan trọng để tránh xung đột và đảm bảo tính nhất quán của dữ liệu.",
+    "chosen": {
+      "question": "Tại sao việc quản lý tương tranh lại là vấn đề quan trọng đối với các tiến trình đồng thời trong hệ thống?",
+      "correct_answer": "Để tránh xung đột và đảm bảo tính nhất quán của dữ liệu",
+      "distractor_1": "Để loại bỏ hoàn toàn việc chia sẻ tài nguyên giữa các tiến trình",
+      "distractor_2": "Để ngăn chặn việc các tiến trình cùng tồn tại và thực hiện trong hệ thống",
+      "distractor_3": "Để tăng tốc độ thực thi của từng tiến trình riêng lẻ"
+    },
+    "rejected": {
+      "question": "Theo văn bản, các tiến trình đồng thời có thể dẫn đến tình trạng gì?",
+      "correct_answer": "Cạnh tranh hoặc chia sẻ tài nguyên",
+      "distractor_1": "Máy tính bị treo ngay lập tức",
+      "distractor_2": "Xóa toàn bộ dữ liệu trên đĩa",
+      "distractor_3": "Tự động ngắt kết nối mạng"
+    }
+  },
+  {
+    "context": "Đoạn nguy hiểm (critical section) là phần mã nguồn của tiến trình có chứa các thao tác truy cập vào tài nguyên dùng chung mà tại mỗi thời điểm chỉ được phép một tiến trình thực hiện. Để giải quyết vấn đề này, cần sử dụng cơ chế loại trừ tương hỗ (mutual exclusion).",
+    "chosen": {
+      "question": "Để giải quyết vấn đề của đoạn nguy hiểm (critical section) – phần mã nguồn chứa các thao tác truy cập vào tài nguyên dùng chung mà tại mỗi thời điểm chỉ được phép một tiến trình thực hiện – cần sử dụng cơ chế nào?",
+      "correct_answer": "Cơ chế loại trừ tương hỗ (mutual exclusion)",
+      "distractor_1": "Cơ chế truy cập song song",
+      "distractor_2": "Cơ chế chia sẻ tài nguyên tự do",
+      "distractor_3": "Cơ chế thực thi đa tiến trình"
+    },
+    "rejected": {
+      "question": "Trong đoạn văn trên, đoạn nguy hiểm được định nghĩa là gì?",
+      "correct_answer": "Phần mã truy cập tài nguyên chung giới hạn một tiến trình tại một thời điểm",
+      "distractor_1": "Phần mã có thể gây hỏng phần cứng",
+      "distractor_2": "Phần mã chứa virus",
+      "distractor_3": "Phần mã thực hiện các phép toán phức tạp"
+    }
+  },
+  {
+    "context": "Điều kiện chạy đua (race condition) xảy ra khi kết quả cuối cùng của việc xử lý dữ liệu phụ thuộc vào thứ tự thực hiện ngẫu nhiên của các tiến trình đồng thời. Để tránh tình trạng này, các thao tác truy cập dữ liệu chung cần được bảo vệ trong đoạn nguy hiểm.",
+    "chosen": {
+      "question": "Điều kiện chạy đua (race condition) xảy ra trong trường hợp nào?",
+      "correct_answer": "Khi kết quả cuối cùng của việc xử lý dữ liệu phụ thuộc vào thứ tự thực hiện ngẫu nhiên của các tiến trình đồng thời",
+      "distractor_1": "Khi các thao tác truy cập dữ liệu chung được bảo vệ trong đoạn nguy hiểm",
+      "distractor_2": "Khi thứ tự thực hiện của các tiến trình đồng thời được xác định cố định",
+      "distractor_3": "Khi dữ liệu chung không bị truy cập bởi các tiến trình đồng thời"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, làm thế nào để tránh tình trạng chạy đua?",
+      "correct_answer": "Bảo vệ các thao tác truy cập dữ liệu chung trong đoạn nguy hiểm",
+      "distractor_1": "Tăng tốc độ của CPU",
+      "distractor_2": "Chạy các tiến trình lần lượt thay vì đồng thời",
+      "distractor_3": "Xóa bỏ các dữ liệu dùng chung"
+    }
+  },
+  {
+    "context": "Giải thuật Peterson là một giải pháp phần mềm cho vấn đề đoạn nguy hiểm giữa hai tiến trình, sử dụng các biến cờ và lượt đi để đảm bảo loại trừ tương hỗ. Tuy nhiên, giải thuật này đòi hỏi tiến trình phải chờ đợi tích cực, gây lãng phí thời gian CPU.",
+    "chosen": {
+      "question": "Nhược điểm của giải thuật Peterson khi giải quyết vấn đề đoạn nguy hiểm giữa hai tiến trình là gì?",
+      "correct_answer": "Đòi hỏi tiến trình phải chờ đợi tích cực, gây lãng phí thời gian CPU",
+      "distractor_1": "Không đảm bảo được tính loại trừ tương hỗ",
+      "distractor_2": "Chỉ áp dụng được cho một tiến trình duy nhất",
+      "distractor_3": "Không sử dụng các biến cờ và lượt đi để điều phối"
+    },
+    "rejected": {
+      "question": "Căn cứ vào văn bản, giải thuật Peterson sử dụng các thành phần nào để đảm bảo loại trừ tương hỗ?",
+      "correct_answer": "Các biến cờ và lượt đi",
+      "distractor_1": "Các thanh ghi CPU",
+      "distractor_2": "Các hàm đệ quy",
+      "distractor_3": "Địa chỉ bộ nhớ vật lý"
+    }
+  },
+  {
+    "context": "Cờ hiệu (semaphore) là một công cụ đồng bộ hóa mạnh mẽ do Dijkstra đề xuất, sử dụng biến nguyên và hai thao tác nguyên tử là Wait và Signal. Semaphore giúp quản lý việc truy cập tài nguyên hữu hạn mà không yêu cầu tiến trình phải chờ đợi tích cực.",
+    "chosen": {
+      "question": "Hai thao tác nguyên tử được sử dụng trong công cụ đồng bộ hóa cờ hiệu (semaphore) là gì?",
+      "correct_answer": "Wait và Signal",
+      "distractor_1": "Read và Write",
+      "distractor_2": "Lock và Unlock",
+      "distractor_3": "Push và Pop"
+    },
+    "rejected": {
+      "question": "Theo thông tin trên, ưu điểm của Semaphore so với giải thuật Peterson là gì?",
+      "correct_answer": "Không yêu cầu tiến trình chờ đợi tích cực",
+      "distractor_1": "Dễ lập trình hơn",
+      "distractor_2": "Sử dụng ít bộ nhớ hơn",
+      "distractor_3": "Có tốc độ xử lý nhanh hơn"
+    }
+  },
+  {
+    "context": "Monitor là một kiểu dữ liệu trừu tượng cung cấp cơ chế đồng bộ hóa an toàn hơn semaphore bằng cách tự động đảm bảo loại trừ tương hỗ. Trong monitor, các tiến trình chỉ có thể truy cập dữ liệu thông qua các hàm được định nghĩa sẵn, giúp giảm thiểu sai sót lập trình.",
+    "chosen": {
+      "question": "Trong kiểu dữ liệu trừu tượng Monitor, các tiến trình truy cập dữ liệu thông qua thành phần nào để giúp giảm thiểu sai sót lập trình?",
+      "correct_answer": "Các hàm được định nghĩa sẵn",
+      "distractor_1": "Cơ chế semaphore",
+      "distractor_2": "Truy cập dữ liệu trực tiếp",
+      "distractor_3": "Loại trừ tương hỗ tự động"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, tại sao Monitor được coi là an toàn hơn Semaphore?",
+      "correct_answer": "Vì nó tự động đảm bảo loại trừ tương hỗ",
+      "distractor_1": "Vì nó sử dụng nhiều biến cờ hơn",
+      "distractor_2": "Vì nó chạy ở chế độ nhân",
+      "distractor_3": "Vì nó không cần dùng hàm"
+    }
+  },
+  {
+    "context": "Bế tắc (deadlock) là tình trạng một nhóm tiến trình bị phong tỏa vô hạn do chờ đợi lẫn nhau giải phóng tài nguyên. Một bế tắc chỉ xẩy ra khi bốn điều kiện: loại trừ tương hỗ, giữ và chờ, không phân phối lại và chờ đợi vòng tròn cùng đồng thời thỏa mãn.",
+    "chosen": {
+      "question": "Tình trạng một nhóm tiến trình bị phong tỏa vô hạn do chờ đợi lẫn nhau giải phóng tài nguyên được gọi là gì?",
+      "correct_answer": "Bế tắc (deadlock)",
+      "distractor_1": "Loại trừ tương hỗ",
+      "distractor_2": "Giữ và chờ",
+      "distractor_3": "Chờ đợi vòng tròn"
+    },
+    "rejected": {
+      "question": "Để bế tắc xảy ra, cần thỏa mãn bao nhiêu điều kiện theo nội dung bài viết?",
+      "correct_answer": "Bốn điều kiện",
+      "distractor_1": "Ba điều kiện",
+      "distractor_2": "Hai điều kiện",
+      "distractor_3": "Năm điều kiện"
+    }
+  },
+  {
+    "context": "Để xử lý bế tắc, hệ điều hành có thể sử dụng các chiến lược như ngăn ngừa, phòng tránh hoặc phát hiện và khôi phục. Thuật toán người cho vay (Banker's algorithm) là một ví dụ về phương pháp phòng tránh bế tắc bằng cách kiểm tra tính an toàn trước khi cấp phát.",
+    "chosen": {
+      "question": "Thuật toán người cho vay (Banker's algorithm) là một ví dụ về phương pháp nào để xử lý bế tắc trong hệ điều hành?",
+      "correct_answer": "Phòng tránh bế tắc",
+      "distractor_1": "Ngăn ngừa bế tắc",
+      "distractor_2": "Phát hiện và khôi phục bế tắc",
+      "distractor_3": "Kiểm tra tính an toàn"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, thuật toán Banker's thực hiện kiểm tra điều gì trước khi cấp phát tài nguyên?",
+      "correct_answer": "Tính an toàn",
+      "distractor_1": "Tính khả dụng",
+      "distractor_2": "Dung lượng bộ nhớ",
+      "distractor_3": "Mức ưu tiên tiến trình"
+    }
+  },
+  {
+    "context": "Trong quản lý bộ nhớ, cần phân biệt địa chỉ lôgic (do CPU sinh ra) và địa chỉ vật lý (địa chỉ thực trong RAM). Khối quản lý bộ nhớ (MMU) là cơ chế phần cứng thực hiện ánh xạ từ địa chỉ lôgic sang địa chỉ vật lý trong quá trình thực hiện tiến trình.",
+    "chosen": {
+      "question": "Trong quản lý bộ nhớ, khối quản lý bộ nhớ (MMU) có chức năng gì?",
+      "correct_answer": "Thực hiện ánh xạ từ địa chỉ lôgic sang địa chỉ vật lý trong quá trình thực hiện tiến trình",
+      "distractor_1": "Sinh ra địa chỉ lôgic để cung cấp cho CPU",
+      "distractor_2": "Là địa chỉ thực được lưu trữ trong RAM",
+      "distractor_3": "Thực hiện ánh xạ từ địa chỉ vật lý sang địa chỉ lôgic"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin trên, địa chỉ nào do CPU sinh ra?",
+      "correct_answer": "Địa chỉ lôgic",
+      "distractor_1": "Địa chỉ vật lý",
+      "distractor_2": "Địa chỉ MMU",
+      "distractor_3": "Địa chỉ RAM"
+    }
+  },
+  {
+    "context": "Kỹ thuật liên kết động và thư viện dùng chung (như file DLL trong Windows) giúp tiết kiệm bộ nhớ bằng cách chỉ nạp thư viện vào RAM khi cần thiết. Nhiều tiến trình khác nhau có thể sử dụng chung một bản sao duy nhất của thư viện trong bộ nhớ chính.",
+    "chosen": {
+      "question": "Kỹ thuật liên kết động và thư viện dùng chung (như file DLL trong Windows) giúp tiết kiệm bộ nhớ bằng cách nào?",
+      "correct_answer": "Chỉ nạp thư viện vào RAM khi cần thiết",
+      "distractor_1": "Nạp toàn bộ thư viện vào RAM ngay khi khởi động",
+      "distractor_2": "Tạo ra many bản sao thư viện riêng biệt cho mỗi tiến trình",
+      "distractor_3": "Loại bỏ hoàn toàn việc lưu trữ thư viện trong bộ nhớ chính"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn, ví dụ nào được đưa ra cho thư viện dùng chung trong Windows?",
+      "correct_answer": "File DLL",
+      "distractor_1": "File EXE",
+      "distractor_2": "File SYS",
+      "distractor_3": "File BIN"
+    }
+  },
+  {
+    "context": "Phân chương cố định chia bộ nhớ thành các phần có kích thước không đổi, dẫn đến hiện tượng phân mảnh trong khi các tiến trình nhỏ chiếm chương lớn. Phân chương động linh hoạt hơn khi cấp phát đúng lượng bộ nhớ cần thiết nhưng lại gây ra phân mảnh ngoài.",
+    "chosen": {
+      "question": "Phương pháp phân chương động có nhược điểm gì?",
+      "correct_answer": "Gây ra phân mảnh ngoài",
+      "distractor_1": "Chia bộ nhớ thành các phần có kích thước không đổi",
+      "distractor_2": "Khiến các tiến trình nhỏ chiếm chương lớn",
+      "distractor_3": "Không cấp phát đúng lượng bộ nhớ cần thiết"
+    },
+    "rejected": {
+      "question": "Dựa vào sự so sánh ở trên, nhược điểm của phân chương cố định là gì?",
+      "correct_answer": "Gây phân mảnh trong",
+      "distractor_1": "Gây phân mảnh ngoài",
+      "distractor_2": "Cấp phát không đủ bộ nhớ",
+      "distractor_3": "Tốc độ truy cập chậm"
+    }
+  },
+  {
+    "context": "Kỹ thuật phân trang (paging) chia bộ nhớ vật lý thành các khung trang (frames) và không gian lôgic thành các trang (pages) có kích thước bằng nhau. Phân trang cho phép cấp phát bộ nhớ không liên tục, giúp loại bỏ hoàn toàn hiện tượng phân mảnh ngoài.",
+    "chosen": {
+      "question": "Trong kỹ thuật phân trang (paging), bộ nhớ vật lý được chia thành các thành phần nào có kích thước bằng nhau?",
+      "correct_answer": "Khung trang (frames)",
+      "distractor_1": "Trang (pages)",
+      "distractor_2": "Không gian lôgic",
+      "distractor_3": "Phân mảnh ngoài"
+    },
+    "rejected": {
+      "question": "Theo văn bản, kỹ thuật phân trang giúp loại bỏ hiện tượng gì?",
+      "correct_answer": "Phân mảnh ngoài",
+      "distractor_1": "Phân mảnh trong",
+      "distractor_2": "Bế tắc",
+      "distractor_3": "Chạy đua dữ liệu"
+    }
+  },
+  {
+    "context": "Bảng trang (page table) lưu trữ ánh xạ giữa số thứ tự trang của tiến trình và địa chỉ khung trang tương ứng trong RAM. Mỗi khi truy cập bộ nhớ, hệ thống sẽ tra cứu bảng trang để xác định vị trí vật lý thực sự của dữ liệu cần tìm.",
+    "chosen": {
+      "question": "Bảng trang (page table) lưu trữ ánh xạ giữa những thành phần nào?",
+      "correct_answer": "Số thứ tự trang của tiến trình và địa chỉ khung trang tương ứng trong RAM",
+      "distractor_1": "Địa chỉ vật lý và địa chỉ logic của toàn bộ hệ điều hành",
+      "distractor_2": "Số thứ tự trang của tiến trình và địa chỉ của CPU",
+      "distractor_3": "Địa chỉ khung trang trong RAM và dung lượng của bộ nhớ"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, hệ thống tra cứu bảng trang khi nào?",
+      "correct_answer": "Mỗi khi truy cập bộ nhớ",
+      "distractor_1": "Khi khởi động máy tính",
+      "distractor_2": "Khi kết thúc tiến trình",
+      "distractor_3": "Khi xảy ra lỗi ổ cứng"
+    }
+  },
+  {
+    "context": "Bộ nhớ ảo (virtual memory) cho phép tiến trình thực hiện ngay cả khi chỉ một phần nội dung của nó nằm trong RAM. Kỹ thuật này giúp chạy được các chương trình có kích thước lớn hơn dung lượng bộ nhớ thực và tăng mức độ đa chương trình của hệ thống.",
+    "chosen": {
+      "question": "Đặc điểm nào sau đây là đúng về bộ nhớ ảo (virtual memory)?",
+      "correct_answer": "Cho phép tiến trình thực hiện ngay cả khi chỉ một phần nội dung của nó nằm trong RAM",
+      "distractor_1": "Yêu cầu toàn bộ nội dung của tiến trình phải nằm trong RAM mới có thể thực hiện",
+      "distractor_2": "Chỉ hỗ trợ chạy các chương trình có kích thước nhỏ hơn dung lượng bộ nhớ thực",
+      "distractor_3": "Làm giảm mức độ đa chương trình của hệ thống"
+    },
+    "rejected": {
+      "question": "Theo nội dung được cung cấp, bộ nhớ ảo giúp hệ thống giải quyết vấn đề gì?",
+      "correct_answer": "Chạy được các chương trình có kích thước lớn hơn dung lượng bộ nhớ thực",
+      "distractor_1": "Yêu cầu toàn bộ nội dung của tiến trình phải nằm trong RAM",
+      "distractor_2": "Giảm mức độ đa chương trình của hệ thống",
+      "distractor_3": "Hạn chế kích thước của các chương trình ứng dụng"
+    }
+  },
+  {
+    "context": "Nạp trang theo nhu cầu (demand paging) chỉ đưa một trang từ đĩa vào bộ nhớ chính khi tiến trình thực sự cần truy cập tới trang đó. Nếu trang yêu cầu chưa có trong RAM, sự kiện lỗi trang (page fault) sẽ xảy ra và hệ điều hành sẽ tiến hành nạp trang từ đĩa.",
+    "chosen": {
+      "question": "Trong cơ chế nạp trang theo nhu cầu (demand paging), điều gì sẽ xảy ra nếu trang được yêu cầu chưa có trong RAM?",
+      "correct_answer": "Sự kiện lỗi trang (page fault) xảy ra và hệ điều hành sẽ tiến hành nạp trang từ đĩa",
+      "distractor_1": "Hệ điều hành sẽ tự động xóa toàn bộ bộ nhớ chính để giải phóng không gian",
+      "distractor_2": "Tiến trình sẽ bỏ qua yêu cầu truy cập và tiếp tục thực hiện lệnh tiếp theo",
+      "distractor_3": "Tất cả các trang còn lại trên đĩa sẽ được nạp đồng thời vào bộ nhớ chính"
+    },
+    "rejected": {
+      "question": "Căn cứ vào đoạn trích, khi nào sự kiện lỗi trang (page fault) sẽ xảy ra?",
+      "correct_answer": "Khi trang yêu cầu chưa có trong RAM",
+      "distractor_1": "Khi bộ nhớ chính đã đầy dữ liệu",
+      "distractor_2": "Khi đĩa cứng không còn không gian lưu trữ",
+      "distractor_3": "Khi tiến trình kết thúc việc thực hiện lệnh"
+    }
+  },
+  {
+    "context": "Khi bộ nhớ chính bị đầy, hệ điều hành phải sử dụng chiến lược đổi trang để chọn một khung trang hiện có và giải phóng nó cho trang mới. Các chiến lược phổ biến bao gồm FIFO (vào trước ra trước), LRU (ít dùng nhất trong thời gian cuối) và thuật toán đồng hồ.",
+    "chosen": {
+      "question": "Khi bộ nhớ chính bị đầy, hệ điều hành sử dụng chiến lược đổi trang nhằm mục đích gì?",
+      "correct_answer": "Chọn một khung trang hiện có và giải phóng nó cho trang mới",
+      "distractor_1": "Tự động mở rộng dung lượng của bộ nhớ chính",
+      "distractor_2": "Xóa vĩnh viễn toàn bộ dữ liệu hiện có trong bộ nhớ",
+      "distractor_3": "Ngăn chặn việc nạp thêm bất kỳ trang mới nào vào bộ nhớ"
+    },
+    "rejected": {
+      "question": "Trong ngữ cảnh bộ nhớ chính bị đầy, hệ điều hành cần làm gì?",
+      "correct_answer": "Sử dụng chiến lược đổi trang để giải phóng khung trang",
+      "distractor_1": "Tự động mở rộng RAM",
+      "distractor_2": "Xóa toàn bộ dữ liệu",
+      "distractor_3": "Dừng mọi tiến trình"
+    }
+  },
+  {
+    "context": "Chiến lược đổi trang LRU (Least Recently Used) dựa trên nguyên lý cục bộ, chọn trang đã không được truy cập trong khoảng thời gian lâu nhất để đưa ra đĩa. Thực tế cho thấy LRU có hiệu quả cao, gần tương đương với chiến lược đổi trang tối ưu về mặt lý thuyết.",
+    "chosen": {
+      "question": "Chiến lược đổi trang LRU (Least Recently Used) chọn trang nào để đưa ra đĩa?",
+      "correct_answer": "Trang đã không được truy cập trong khoảng thời gian lâu nhất",
+      "distractor_1": "Trang được truy cập gần đây nhất",
+      "distractor_2": "Trang được truy cập nhiều nhất",
+      "distractor_3": "Trang được truy cập ít nhất trong suốt quá trình"
+    },
+    "rejected": {
+      "question": "Theo văn bản, chiến lược LRU dựa trên nguyên lý nào và chọn trang nào?",
+      "correct_answer": "Dựa trên nguyên lý cục bộ và chọn trang không được truy cập lâu nhất",
+      "distractor_1": "Dựa trên nguyên lý FIFO và chọn trang vào đầu tiên",
+      "distractor_2": "Dựa trên nguyên lý ngẫu nhiên và chọn trang bất kỳ",
+      "distractor_3": "Dựa trên nguyên lý tối ưu và chọn trang ít dùng nhất"
+    }
+  },
+  {
+    "context": "Tình trạng trì trệ (thrashing) xảy ra khi một tiến trình dành phần lớn thời gian để đổi trang thay vì thực hiện lệnh do không được cấp đủ khung trang. Thrashing làm giảm nghiêm trọng hiệu suất hệ thống và đòi hỏi hệ điều hành phải điều chỉnh lại cấp phát bộ nhớ.",
+    "chosen": {
+      "question": "Tình trạng trì trệ (thrashing) xảy ra khi nào?",
+      "correct_answer": "Khi một tiến trình dành phần lớn thời gian để đổi trang thay vì thực hiện lệnh do không được cấp đủ khung trang",
+      "distractor_1": "Khi một tiến trình được cấp quá nhiều khung trang dẫn đến lãng phí bộ nhớ",
+      "distractor_2": "Khi hệ điều hành tự động điều chỉnh lại việc cấp phát bộ nhớ để tối ưu hiệu suất",
+      "distractor_3": "Khi một tiến trình thực hiện các lệnh quá nhanh khiến hệ thống không kịp đáp ứng"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, hậu quả của tình trạng trì trệ (thrashing) là gì?",
+      "correct_answer": "Làm giảm nghiêm trọng hiệu suất hệ thống",
+      "distractor_1": "Làm tăng tốc độ thực hiện lệnh của tiến trình",
+      "distractor_2": "Giúp hệ điều hành tiết kiệm bộ nhớ",
+      "distractor_3": "Làm tăng số lượng khung trang khả dụng"
+    }
+  },
+  {
+    "context": "File là một khái niệm lôgic đại diện cho tập hợp thông tin liên quan được đặt tên và lưu trữ bền vững trên bộ nhớ ngoài. Hệ điều hành cung cấp các thuộc tính mô tả file như tên, kích thước, người sở hữu và quyền truy cập để quản lý hiệu quả.",
+    "chosen": {
+      "question": "Trong hệ điều hành, file được định nghĩa là gì?",
+      "correct_answer": "Một khái niệm lôgic đại diện cho tập hợp thông tin liên quan được đặt tên và lưu trữ bền vững trên bộ nhớ ngoài",
+      "distractor_1": "Một thiết bị vật lý dùng để lưu trữ tập hợp thông tin liên quan trên bộ nhớ ngoài",
+      "distractor_2": "Một tập hợp thông tin tạm thời được lưu trữ trên bộ nhớ trong để hệ điều hành quản lý",
+      "distractor_3": "Một tập hợp các thuộc tính như tên, kích thước, người sở hữu được lưu trữ trên bộ nhớ trong"
+    },
+    "rejected": {
+      "question": "Theo thông tin trong bài, thực thể nào đại diện cho tập hợp thông tin liên quan?",
+      "correct_answer": "File",
+      "distractor_1": "Bộ nhớ trong",
+      "distractor_2": "Thiết bị vật lý",
+      "distractor_3": "Hệ điều hành"
+    }
+  },
+  {
+    "context": "Có hai phương thức truy cập file chính là truy cập tuần tự (đọc từ đầu đến cuối) và truy cập trực tiếp (đọc khối bất kỳ). Truy cập trực tiếp rất quan trọng đối với các ứng dụng cơ sở dữ liệu lớn vì nó giúp định vị dữ liệu nhanh chóng mà không cần duyệt qua toàn bộ file.",
+    "chosen": {
+      "question": "Tại sao phương thức truy cập trực tiếp lại rất quan trọng đối với các ứng dụng cơ sở dữ liệu lớn?",
+      "correct_answer": "Giúp định vị dữ liệu nhanh chóng mà không cần duyệt qua toàn bộ file",
+      "distractor_1": "Cho phép đọc dữ liệu tuần tự từ đầu đến cuối file",
+      "distractor_2": "Yêu cầu phải duyệt qua toàn bộ file để tìm kiếm dữ liệu",
+      "distractor_3": "Hạn chế khả năng đọc các khối dữ liệu bất kỳ trong file"
+    },
+    "rejected": {
+      "question": "Căn cứ vào đoạn trích trên, sự khác biệt giữa truy cập tuần tự và trực tiếp là gì?",
+      "correct_answer": "Tuần tự đọc từ đầu đến cuối, trực tiếp đọc khối bất kỳ",
+      "distractor_1": "Tuần tự nhanh hơn trực tiếp",
+      "distractor_2": "Trực tiếp cần duyệt qua toàn bộ file",
+      "distractor_3": "Tuần tự dùng cho cơ sở dữ liệu lớn"
+    }
+  },
+  {
+    "context": "Thao tác mở file giúp tăng hiệu quả truy cập bằng cách đọc các thuộc tính và vị trí của file từ đĩa vào một bảng trong bộ nhớ chính. Khi file đã mở, các thao tác đọc ghi tiếp theo sẽ sử dụng thông tin từ bảng này thay vì phải tìm kiếm lại trong thư mục đĩa.",
+    "chosen": {
+      "question": "Tại sao thao tác mở file lại giúp tăng hiệu quả truy cập?",
+      "correct_answer": "Vì nó đọc các thuộc tính và vị trí của file từ đĩa vào một bảng trong bộ nhớ chính",
+      "distractor_1": "Vì nó sao chép toàn bộ nội dung của file từ đĩa vào bộ nhớ chính",
+      "distractor_2": "Vì nó xóa bỏ các thông tin cũ trong thư mục đĩa để giải phóng bộ nhớ",
+      "distractor_3": "Vì nó cho phép thực hiện các thao tác đọc ghi trực tiếp trên đĩa mà không cần bộ nhớ chính"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn, hệ điều hành lấy thông tin từ đâu cho các thao tác đọc ghi sau khi file đã mở?",
+      "correct_answer": "Từ một bảng trong bộ nhớ chính",
+      "distractor_1": "Từ thư mục đĩa",
+      "distractor_2": "Từ nội dung toàn bộ file",
+      "distractor_3": "Từ người dùng"
+    }
+  },
+  {
+    "context": "Hệ thống thư mục được tổ chức theo cấu trúc cây giúp người dùng nhóm các file một cách lôgic và dễ dàng tìm kiếm. Trong cấu trúc cây, đường dẫn tuyệt đối xác định vị trí file từ thư mục gốc, còn đường dẫn tương đối tính từ thư mục làm việc hiện thời.",
+    "chosen": {
+      "question": "Trong cấu trúc cây của hệ thống thư mục, đường dẫn tuyệt đối xác định vị trí file tính từ đâu?",
+      "correct_answer": "Thư mục gốc",
+      "distractor_1": "Thư mục làm việc hiện thời",
+      "distractor_2": "Thư mục con",
+      "distractor_3": "Thư mục tạm thời"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin trên, cấu trúc cây của hệ thống thư mục giúp ích gì cho người dùng?",
+      "correct_answer": "Nhóm các file lôgic và dễ dàng tìm kiếm",
+      "distractor_1": "Xác định đường dẫn tương đối",
+      "distractor_2": "Xác định đường dẫn tuyệt đối",
+      "distractor_3": "Tạo ra thư mục gốc"
+    }
+  },
+  {
+    "context": "Cấp phát khối liên tiếp cho file giúp tăng tốc độ đọc ghi vì đầu từ đĩa không phải di chuyển nhiều, nhưng dễ gây ra phân mảnh ngoài. Phương pháp này cũng gặp khó khăn khi file cần mở rộng kích thước mà các khối tiếp theo đã bị chiếm bởi file khác.",
+    "chosen": {
+      "question": "Ưu điểm của phương pháp cấp phát khối liên tiếp cho file là gì?",
+      "correct_answer": "Tăng tốc độ đọc ghi vì đầu từ đĩa không phải di chuyển nhiều",
+      "distractor_1": "Loại bỏ hoàn toàn hiện tượng phân mảnh ngoài",
+      "distractor_2": "Dễ dàng mở rộng kích thước file khi các khối tiếp theo đã bị chiếm bởi file khác",
+      "distractor_3": "Giảm thiểu số lượng khối cần thiết để lưu trữ file"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn, tại sao cấp phát khối liên tiếp lại gây khó khăn khi mở rộng file?",
+      "correct_answer": "Vì các khối tiếp theo có thể đã bị chiếm bởi file khác",
+      "distractor_1": "Vì đầu từ đĩa phải di chuyển nhiều",
+      "distractor_2": "Vì nó gây phân mảnh ngoài",
+      "distractor_3": "Vì nó làm giảm tốc độ đọc ghi"
+    }
+  },
+  {
+    "context": "Bảng chỉ số FAT (File Allocation Table) quản lý không gian đĩa bằng cách liên kết các khối của file thành một danh sách móc nối. FAT cho phép truy cập trực tiếp file và tránh phân mảnh ngoài, nhưng đòi hỏi phải lưu trữ bảng này trong bộ nhớ để đạt tốc độ cao.",
+    "chosen": {
+      "question": "Bảng chỉ số FAT (File Allocation Table) quản lý không gian đĩa bằng cách nào?",
+      "correct_answer": "Liên kết các khối của file thành một danh sách móc nối",
+      "distractor_1": "Lưu trữ toàn bộ nội dung file trong bộ nhớ",
+      "distractor_2": "Chia đĩa thành nhiều vùng phân mảnh ngoài",
+      "distractor_3": "Chỉ cho phép truy cập tuần tự các khối của file"
+    },
+    "rejected": {
+      "question": "Dựa trên bài đọc, nhược điểm của việc sử dụng bảng FAT là gì?",
+      "correct_answer": "Đòi hỏi phải lưu trữ bảng trong bộ nhớ để đạt tốc độ cao",
+      "distractor_1": "Gây ra hiện tượng phân mảnh ngoài",
+      "distractor_2": "Không cho phép truy cập trực tiếp file",
+      "distractor_3": "Làm file bị giới hạn kích thước"
+    }
+  },
+  {
+    "context": "Hệ thống file Linux sử dụng khối chỉ số (I-node) để chứa toàn bộ thuộc tính và địa chỉ các khối dữ liệu của một file. Cấu trúc I-node nhiều mức cho phép định vị hiệu quả các file có kích thước cực lớn bằng cách sử dụng các con trỏ gián tiếp.",
+    "chosen": {
+      "question": "Trong hệ thống file Linux, thành phần nào được sử dụng để chứa toàn bộ thuộc tính và địa chỉ các khối dữ liệu của một file?",
+      "correct_answer": "Khối chỉ số (I-node)",
+      "distractor_1": "Con trỏ gián tiếp",
+      "distractor_2": "Khối dữ liệu",
+      "distractor_3": "Cấu trúc nhiều mức"
+    },
+    "rejected": {
+      "question": "Theo ngữ cảnh trên, làm thế nào hệ thống Linux định vị hiệu quả các file cực lớn?",
+      "correct_answer": "Sử dụng cấu trúc I-node nhiều mức và các con trỏ gián tiếp",
+      "distractor_1": "Sử dụng khối dữ liệu trực tiếp",
+      "distractor_2": "Sử dụng bảng FAT",
+      "distractor_3": "Sử dụng cấp phát khối liên tiếp"
+    }
+  },
+  {
+    "context": "Đĩa cứng được tổ chức vật lý thành các rãnh (tracks) và cung (sectors), với đơn vị cấp phát lôgic thường dùng là cluster. Thời gian truy cập đĩa bao gồm thời gian định vị đầu từ tới rãnh và thời gian trễ chờ đĩa quay tới cung cần đọc.",
+    "chosen": {
+      "question": "Đơn vị cấp phát lôgic thường dùng của đĩa cứng là gì?",
+      "correct_answer": "Cluster",
+      "distractor_1": "Rãnh (tracks)",
+      "distractor_2": "Cung (sectors)",
+      "distractor_3": "Đầu từ"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, thời gian truy cập đĩa bao gồm những thành phần nào?",
+      "correct_answer": "Thời gian định vị đầu từ tới rãnh và thời gian trễ chờ đĩa quay",
+      "distractor_1": "Thời gian cấp phát cluster và thời gian đọc cung",
+      "distractor_2": "Thời gian di chuyển đĩa và thời gian xử lý của CPU",
+      "distractor_3": "Thời gian khởi động đĩa và thời gian ghi dữ liệu"
+    }
+  },
+  {
+    "context": "Điều độ đĩa nhằm tối ưu hóa thứ tự các yêu cầu đọc ghi để giảm thiểu thời gian di chuyển đầu từ. Các thuật toán phổ biến bao gồm FCFS, SSTF (ưu tiên vị trí gần nhất) và SCAN (di chuyển qua lại như thang máy) để tăng tốc độ vào/ra dữ liệu.",
+    "chosen": {
+      "question": "Trong điều độ đĩa, việc tối ưu hóa thứ tự các yêu cầu đọc ghi nhằm mục đích gì?",
+      "correct_answer": "Giảm thiểu thời gian di chuyển đầu từ",
+      "distractor_1": "Tăng dung lượng lưu trữ của đĩa",
+      "distractor_2": "Giảm số lượng yêu cầu đọc ghi",
+      "distractor_3": "Thay đổi cấu trúc vật lý của đĩa"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, thuật toán SCAN hoạt động như thế nào?",
+      "correct_answer": "Di chuyển qua lại như thang máy",
+      "distractor_1": "Ưu tiên vị trí gần nhất",
+      "distractor_2": "Thực hiện theo thứ tự đến trước phục vụ trước",
+      "distractor_3": "Giảm dung lượng đĩa"
+    }
+  },
+  {
+    "context": "Thẻ nhớ SSD (Solid-State Disk) có tốc độ truy cập vượt trội so với đĩa cứng truyền thống do không có bộ phận chuyển động cơ học. SSD không đòi hỏi thời gian định vị đầu từ, do đó các thuật toán điều độ đĩa phức tạp không mang lại nhiều lợi ích trên thiết bị này.",
+    "chosen": {
+      "question": "Đặc điểm nào của thẻ nhớ SSD (Solid-State Disk) khiến tốc độ truy cập của nó vượt trội so với đĩa cứng truyền thống?",
+      "correct_answer": "Không có bộ phận chuyển động cơ học",
+      "distractor_1": "Có bộ phận chuyển động cơ học",
+      "distractor_2": "Sử dụng các thuật toán điều độ đĩa phức tạp",
+      "distractor_3": "Đòi hỏi thời gian định vị đầu từ"
+    },
+    "rejected": {
+      "question": "Theo nội dung bài đọc, tại sao thuật toán điều độ phức tạp không mang lại lợi ích cho SSD?",
+      "correct_answer": "Vì SSD không đòi hỏi thời gian định vị đầu từ",
+      "distractor_1": "Vì SSD có tốc độ truy cập chậm",
+      "distractor_2": "Vì SSD có bộ phận chuyển động cơ học",
+      "distractor_3": "Vì SSD không thể lưu trữ dữ liệu"
+    }
+  },
+  {
+    "context": "Phân hệ quản lý vào/ra (I/O) của hệ điều hành sử dụng các chương trình điều khiển thiết bị (driver) để tạo giao diện chuẩn cho các ứng dụng. Driver giúp che giấu các chi tiết kỹ thuật phức tạp của từng loại phần cứng, giúp việc lập trình ứng dụng trở nên đơn giản hơn.",
+    "chosen": {
+      "question": "Trong hệ điều hành, phân hệ quản lý vào/ra (I/O) sử dụng thành phần nào để tạo giao diện chuẩn cho các ứng dụng?",
+      "correct_answer": "Các chương trình điều khiển thiết bị (driver)",
+      "distractor_1": "Các chi tiết kỹ thuật phức tạp của phần cứng",
+      "distractor_2": "Các ứng dụng lập trình",
+      "distractor_3": "Giao diện kỹ thuật của thiết bị"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, vai trò chính của Driver đối với lập trình viên ứng dụng là gì?",
+      "correct_answer": "Che giấu chi tiết kỹ thuật phức tạp của phần cứng",
+      "distractor_1": "Tạo ra các loại phần cứng mới",
+      "distractor_2": "Thay thế phân hệ quản lý I/O",
+      "distractor_3": "Tăng tốc độ xử lý của ứng dụng"
+    }
+  },
+  {
+    "context": "Kỹ thuật đệm nhớ (buffering) giúp giải quyết sự khác biệt về tốc độ giữa thiết bị truyền và nhận dữ liệu bằng cách lưu thông tin tạm thời trong RAM. Đệm nhớ cũng hỗ trợ việc gom các thao tác nhỏ thành một lần ghi lớn để tăng hiệu quả sử dụng thiết bị lưu trữ.",
+    "chosen": {
+      "question": "Kỹ thuật đệm nhớ (buffering) giải quyết sự khác biệt về tốc độ giữa thiết bị truyền và nhận dữ liệu bằng cách nào?",
+      "correct_answer": "Lưu thông tin tạm thời trong RAM",
+      "distractor_1": "Gom các thao tác nhỏ thành một lần ghi lớn",
+      "distractor_2": "Tăng dung lượng vật lý của RAM",
+      "distractor_3": "Loại bỏ hoàn toàn việc sử dụng thiết bị lưu trữ"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, buffering hỗ trợ gì cho việc ghi dữ liệu?",
+      "correct_answer": "Gom các thao tác nhỏ thành một lần ghi lớn",
+      "distractor_1": "Giải quyết chênh lệch tốc độ",
+      "distractor_2": "Tăng dung lượng RAM",
+      "distractor_3": "Thay đổi thiết bị nhận dữ liệu"
+    }
+  },
+  {
+    "context": "Spooling là kỹ thuật cho phép nhiều tiến trình cùng gửi yêu cầu in ấn đồng thời bằng cách lưu dữ liệu vào các file đệm trung gian. Hệ điều hành sau đó sẽ lần lượt chuyển nội dung các file này ra máy in, giúp tiến trình không bị phong tỏa trong lúc chờ đợi thiết bị.",
+    "chosen": {
+      "question": "Kỹ thuật Spooling cho phép nhiều tiến trình cùng gửi yêu cầu in ấn đồng thời bằng cách nào?",
+      "correct_answer": "Lưu dữ liệu vào các file đệm trung gian",
+      "distractor_1": "Phong tỏa các tiến trình cho đến khi máy in sẵn sàng",
+      "distractor_2": "Chuyển trực tiếp dữ liệu từ tiến trình sang máy in",
+      "distractor_3": "Xóa dữ liệu ngay lập tức sau khi gửi yêu cầu"
+    },
+    "rejected": {
+      "question": "Căn cứ vào văn bản, Spooling mang lại lợi ích gì cho các tiến trình?",
+      "correct_answer": "Giúp tiến trình không bị phong tỏa trong lúc chờ đợi thiết bị",
+      "distractor_1": "Giúp in dữ liệu nhanh hơn",
+      "distractor_2": "Cho phép tiến trình truy cập máy in trực tiếp",
+      "distractor_3": "Tự động xóa các file in lỗi"
+    }
+  },
+  {
+    "context": "Hệ điều hành hiện nay thường sử dụng danh sách quản lý truy cập (ACL) để kiểm soát quyền của người dùng đối với từng file hoặc thư mục. ACL ghi lại các quyền cụ thể như đọc, ghi hay thực thi, đảm bảo tính bảo mật và toàn vẹn cho dữ liệu trong hệ thống.",
+    "chosen": {
+      "question": "Trong hệ điều hành, danh sách quản lý truy cập (ACL) được sử dụng nhằm mục đích gì?",
+      "correct_answer": "Kiểm soát quyền của người dùng đối với từng file hoặc thư mục",
+      "distractor_1": "Tăng tốc độ truy xuất dữ liệu trong hệ thống",
+      "distractor_2": "Tự động sao lưu các file và thư mục quan trọng",
+      "distractor_3": "Quản lý dung lượng lưu trữ của toàn bộ hệ thống"
+    },
+    "rejected": {
+      "question": "Theo nội dung bài viết, ACL ghi lại những quyền cụ thể nào?",
+      "correct_answer": "Đọc, ghi hoặc thực thi",
+      "distractor_1": "Đăng nhập, đăng xuất",
+      "distractor_2": "Sao lưu, phục hồi",
+      "distractor_3": "Nén, giải nén"
+    }
+  },
+  {
+    "context": "Các tiến trình hệ thống được sinh ra từ các thành phần của hệ điều hành để thực hiện những công việc duy trì và quản trị toàn bộ hệ thống máy tính. Người dùng có thể kiểm tra danh sách các tiến trình này thông qua Task Manager trên Windows hoặc lệnh ps trên Linux.",
+    "chosen": {
+      "question": "Để kiểm tra danh sách các tiến trình hệ thống, người dùng có thể sử dụng công cụ nào trên Windows và lệnh nào trên Linux?",
+      "correct_answer": "Task Manager trên Windows và lệnh ps trên Linux",
+      "distractor_1": "Control Panel trên Windows và lệnh ls trên Linux",
+      "distractor_2": "Device Manager trên Windows và lệnh cd trên Linux",
+      "distractor_3": "Disk Management trên Windows và lệnh mkdir trên Linux"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, các tiến trình hệ thống được sinh ra từ đâu?",
+      "correct_answer": "Từ các thành phần của hệ điều hành",
+      "distractor_1": "Từ phần cứng máy tính",
+      "distractor_2": "Từ các ứng dụng văn phòng",
+      "distractor_3": "Từ người dùng cuối"
+    }
+  },
+  {
+    "context": "Trong mô hình năm trạng thái, tiến trình chuyển từ 'chạy' sang 'chờ đợi' khi nó thực hiện một yêu cầu vào/ra và phải đợi kết quả trả về. Sau khi sự kiện mong đợi xảy ra, tiến trình được đưa về trạng thái 'sẵn sàng' để chờ được cấp CPU thực hiện tiếp.",
+    "chosen": {
+      "question": "Trong mô hình năm trạng thái, một tiến trình sẽ chuyển từ trạng thái 'chạy' sang trạng thái 'chờ đợi' khi nào?",
+      "correct_answer": "Khi nó thực hiện một yêu cầu vào/ra và phải đợi kết quả trả về",
+      "distractor_1": "Khi sự kiện mong đợi xảy ra",
+      "distractor_2": "Khi tiến trình được đưa về trạng thái 'sẵn sàng'",
+      "distractor_3": "Khi tiến trình chờ được cấp CPU để thực hiện tiếp"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin trên, tiến trình làm gì sau khi sự kiện mong đợi xảy ra?",
+      "correct_answer": "Được đưa về trạng thái sẵn sàng để chờ cấp CPU",
+      "distractor_1": "Kết thúc ngay lập tức",
+      "distractor_2": "Tiếp tục ở trạng thái chờ đợi",
+      "distractor_3": "Quay lại trạng thái chạy ngay lập tức"
+    }
+  },
+  {
+    "context": "Bộ nhớ RAM cho phép truy cập ngẫu nhiên đến các ô nhớ, nghĩa là thời gian để đọc hoặc ghi một ô nhớ bất kỳ là giống nhau và không phụ thuộc vào vị trí của nó. Đây là đặc điểm quan trọng giúp tăng tốc độ xử lý các cấu trúc dữ liệu phức tạp trong bộ nhớ chính.",
+    "chosen": {
+      "question": "Đặc điểm truy cập ngẫu nhiên của bộ nhớ RAM có nghĩa là gì?",
+      "correct_answer": "Thời gian để đọc hoặc ghi một ô nhớ bất kỳ là giống nhau và không phụ thuộc vào vị trí của nó",
+      "distractor_1": "Thời gian để đọc hoặc ghi một ô nhớ phụ thuộc vào vị trí của ô nhớ đó trong bộ nhớ",
+      "distractor_2": "Thời gian truy cập ô nhớ thay đổi tùy thuộc vào độ phức tạp của cấu trúc dữ liệu",
+      "distractor_3": "Chỉ cho phép truy cập các ô nhớ theo thứ tự tuần tự từ đầu đến cuối"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, lợi ích của đặc điểm truy cập ngẫu nhiên của RAM là gì?",
+      "correct_answer": "Giúp tăng tốc độ xử lý các cấu trúc dữ liệu phức tạp",
+      "distractor_1": "Tiết kiệm dung lượng bộ nhớ",
+      "distractor_2": "Cho phép lưu trữ dữ liệu bền vững",
+      "distractor_3": "Giảm bớt gánh nặng cho CPU"
+    }
+  },
+  {
+    "context": "Các chương trình tiện ích đi kèm hệ điều hành như phần mềm nén tệp hay quét virus giúp người dùng quản lý hệ thống hiệu quả hơn. Mặc dù không phải là thành phần cốt lõi của nhân, chúng đóng vai trò quan trọng trong việc cải thiện trải nghiệm sử dụng máy tính.",
+    "chosen": {
+      "question": "Vai trò của các chương trình tiện ích đi kèm hệ điều hành như phần mềm nén tệp hay quét virus là gì?",
+      "correct_answer": "Giúp người dùng quản lý hệ thống hiệu quả hơn và cải thiện trải nghiệm sử dụng máy tính",
+      "distractor_1": "Là thành phần cốt lõi cấu tạo nên nhân của hệ điều hành",
+      "distractor_2": "Thay thế hoàn toàn chức năng của nhân hệ điều hành",
+      "distractor_3": "Điều khiển trực tiếp phần cứng mà không cần thông qua hệ điều hành"
+    },
+    "rejected": {
+      "question": "Căn cứ vào đoạn văn, các phần mềm nén tệp và quét virus có phải là thành phần cốt lõi của nhân không?",
+      "correct_answer": "Không phải",
+      "distractor_1": "Có",
+      "distractor_2": "Chỉ phần mềm quét virus là phải",
+      "distractor_3": "Tùy thuộc vào hệ điều hành"
+    }
+  },
+  {
+    "context": "Bộ vi xử lý trung tâm (CPU) thực hiện quy trình thực hiện lệnh gồm các bước: đọc lệnh từ bộ nhớ chính, giải mã lệnh và thực hiện lệnh. Quá trình này diễn ra liên tục cho đến khi chương trình kết thúc hoặc có sự gián đoạn từ hệ thống.",
+    "chosen": {
+      "question": "Quy trình thực hiện lệnh của Bộ vi xử lý trung tâm (CPU) bao gồm các bước nào?",
+      "correct_answer": "Đọc lệnh từ bộ nhớ chính, giải mã lệnh và thực hiện lệnh",
+      "distractor_1": "Đọc lệnh từ bộ nhớ chính, lưu trữ dữ liệu và thực hiện lệnh",
+      "distractor_2": "Nhận dữ liệu, giải mã lệnh và truyền lệnh",
+      "distractor_3": "Xử lý dữ liệu, kiểm tra lỗi và thực hiện lệnh"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, quy trình thực hiện lệnh kết thúc khi nào?",
+      "correct_answer": "Khi chương trình kết thúc hoặc có sự gián đoạn",
+      "distractor_1": "Khi lệnh đã được giải mã xong",
+      "distractor_2": "Khi dữ liệu được lưu vào RAM",
+      "distractor_3": "Khi máy tính bắt đầu khởi động"
+    }
+  },
+  {
+    "context": "Các thanh ghi trong CPU là loại bộ nhớ có tốc độ truy cập nhanh nhất nhưng dung lượng cực kỳ hạn chế, dùng để lưu trữ các toán hạng và kết quả của phép tính hiện tại. Việc sử dụng thanh ghi hiệu quả là yếu tố then chốt để tối ưu hóa hiệu năng của các chương trình máy tính.",
+    "chosen": {
+      "question": "Đặc điểm về tốc độ truy cập và dung lượng của các thanh ghi trong CPU là gì?",
+      "correct_answer": "Tốc độ truy cập nhanh nhất nhưng dung lượng cực kỳ hạn chế",
+      "distractor_1": "Tốc độ truy cập chậm nhưng dung lượng rất lớn",
+      "distractor_2": "Tốc độ truy cập nhanh và dung lượng không giới hạn",
+      "distractor_3": "Tốc độ truy cập trung bình và dung lượng hạn chế"
+    },
+    "rejected": {
+      "question": "Theo văn bản, các thanh ghi trong CPU được sử dụng để lưu trữ những gì?",
+      "correct_answer": "Các toán hạng và kết quả của phép tính hiện tại",
+      "distractor_1": "Toàn bộ hệ điều hành",
+      "distractor_2": "Các file dữ liệu của người dùng",
+      "distractor_3": "Địa chỉ IP và cấu hình mạng"
+    }
+  },
+  {
+    "context": "Ngắt phần cứng được kích hoạt khi một thiết bị ngoại vi như bàn phím hay chuột gửi tín hiệu thông báo một sự kiện cần xử lý ngay lập tức. Hệ điều hành sẽ tạm thời chuyển quyền điều khiển cho một chương trình con chuyên biệt gọi là trình xử lý ngắt để phục vụ yêu cầu này.",
+    "chosen": {
+      "question": "Khi một thiết bị ngoại vi gửi tín hiệu thông báo một sự kiện cần xử lý ngay lập tức gây ra ngắt phần cứng, hệ điều hành sẽ tạm thời chuyển quyền điều khiển cho chương trình con chuyên biệt nào?",
+      "correct_answer": "Trình xử lý ngắt",
+      "distractor_1": "Trình điều khiển thiết bị",
+      "distractor_2": "Trình quản lý ngoại vi",
+      "distractor_3": "Chương trình điều phối"
+    },
+    "rejected": {
+      "question": "Theo thông tin trên, khi nào ngắt phần cứng được kích hoạt?",
+      "correct_answer": "Khi thiết bị ngoại vi gửi tín hiệu thông báo sự kiện cần xử lý ngay",
+      "distractor_1": "Khi người dùng tắt máy tính",
+      "distractor_2": "Khi bộ nhớ RAM bị đầy",
+      "distractor_3": "Khi CPU thực hiện xong một chương trình"
+    }
+  },
+  {
+    "context": "Truy cập trực tiếp bộ nhớ (DMA) đặc biệt hiệu quả khi làm việc với các thiết bị lưu trữ tốc độ cao như đĩa cứng hay card mạng gigabit. Bằng cách giảm bớt gánh nặng cho CPU trong việc sao chép dữ liệu, DMA giúp hệ thống có thể thực hiện được nhiều công việc khác đồng thời.",
+    "chosen": {
+      "question": "Truy cập trực tiếp bộ nhớ (DMA) đặc biệt hiệu quả khi làm việc với những loại thiết bị nào?",
+      "correct_answer": "Các thiết bị lưu trữ tốc độ cao như đĩa cứng hay card mạng gigabit",
+      "distractor_1": "Các thiết bị lưu trữ tốc độ thấp",
+      "distractor_2": "Các thiết bị không yêu cầu sao chép dữ liệu",
+      "distractor_3": "Các thiết bị điều khiển CPU trực tiếp"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, DMA mang lại lợi ích gì cho hệ thống?",
+      "correct_answer": "Giảm gánh nặng cho CPU và giúp hệ thống thực hiện nhiều việc đồng thời",
+      "distractor_1": "Tăng dung lượng lưu trữ của đĩa cứng",
+      "distractor_2": "Thay thế hoàn toàn bộ nhớ chính",
+      "distractor_3": "Tự động kết nối mạng gigabit"
+    }
+  },
+  {
+    "context": "Mục đích chính của hệ điều hành là tạo ra một môi trường thuận tiện để người dùng chạy các chương trình ứng dụng của mình. Một hệ điều hành tốt phải cân bằng được giữa tính dễ sử dụng cho người dùng phổ thông và khả năng quản lý tài nguyên mạnh mẽ cho chuyên gia.",
+    "chosen": {
+      "question": "Mục đích chính của hệ điều hành là gì?",
+      "correct_answer": "Tạo ra một môi trường thuận tiện để người dùng chạy các chương trình ứng dụng",
+      "distractor_1": "Thay thế hoàn toàn các chương trình ứng dụng của người dùng",
+      "distractor_2": "Chỉ cung cấp khả năng quản lý tài nguyên mạnh mẽ cho chuyên gia",
+      "distractor_3": "Hạn chế sự tiếp cận của người dùng phổ thông để tăng tính bảo mật"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, một hệ điều hành tốt cần cân bằng giữa những yếu tố nào?",
+      "correct_answer": "Tính dễ sử dụng và khả năng quản lý tài nguyên mạnh mẽ",
+      "distractor_1": "Tốc độ xử lý và dung lượng bộ nhớ",
+      "distractor_2": "Giá thành và hiệu năng phần cứng",
+      "distractor_3": "Số lượng ứng dụng và mức độ bảo mật"
+    }
+  },
+  {
+    "context": "Tiến trình cha có thể tạo ra các tiến trình con bằng cách gọi lời gọi hệ thống thích hợp, hình thành nên một cấu trúc cây tiến trình. Trong hệ điều hành UNIX, lệnh fork() được sử dụng để tạo ra một bản sao hoàn chỉnh của tiến trình cha để bắt đầu một nhiệm vụ mới.",
+    "chosen": {
+      "question": "Trong hệ điều hành UNIX, lệnh nào được sử dụng để tạo ra một bản sao hoàn chỉnh của tiến trình cha để bắt đầu một nhiệm vụ mới?",
+      "correct_answer": "fork()",
+      "distractor_1": "clone()",
+      "distractor_2": "spawn()",
+      "distractor_3": "copy()"
+    },
+    "rejected": {
+      "question": "Dựa vào nội dung trên, làm thế nào tiến trình cha tạo ra tiến trình con?",
+      "correct_answer": "Bằng cách gọi lời gọi hệ thống thích hợp",
+      "distractor_1": "Bằng cách sao chép file thực thi",
+      "distractor_2": "Bằng cách khởi động lại hệ thống",
+      "distractor_3": "Bằng cách xóa các tiến trình cũ"
+    }
+  },
+  {
+    "context": "Kỹ thuật kết hợp phân đoạn và phân trang chia tiến trình thành nhiều đoạn, và mỗi đoạn lại được phân trang riêng biệt. Điều này giúp tận dụng ưu điểm của cả hai phương pháp, trong đó mỗi tiến trình có một bảng phân đoạn và các bảng phân trang tương ứng cho từng đoạn.",
+    "chosen": {
+      "question": "Trong kỹ thuật kết hợp phân đoạn và phân trang, tiến trình được chia và quản lý như thế nào?",
+      "correct_answer": "Chia tiến trình thành nhiều đoạn, mỗi đoạn được phân trang riêng biệt, với một bảng phân đoạn và các bảng phân trang tương ứng cho từng đoạn.",
+      "distractor_1": "Chia tiến trình thành nhiều trang, mỗi trang được phân đoạn riêng biệt, với một bảng phân trang và các bảng phân đoạn tương ứng cho từng trang.",
+      "distractor_2": "Chia tiến trình thành các đoạn bằng nhau và sử dụng một bảng phân trang duy nhất cho toàn bộ tiến trình.",
+      "distractor_3": "Chia tiến trình thành các trang cố định và sử dụng một bảng phân đoạn duy nhất cho tất cả các trang."
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, tiến trình được chia và quản lý như thế nào trong kỹ thuật kết hợp?",
+      "correct_answer": "Chia tiến trình thành nhiều đoạn, mỗi đoạn được phân trang riêng biệt",
+      "distractor_1": "Chia tiến trình thành nhiều trang, mỗi trang được phân đoạn riêng biệt",
+      "distractor_2": "Chia tiến trình thành các đoạn bằng nhau",
+      "distractor_3": "Chia tiến trình thành các trang cố định"
+    }
+  },
+  {
+    "context": "Truy cập dựa trên chỉ số (indexed access) cho phép định vị bản ghi trong file thông qua một khóa định danh thay vì duyệt tuần tự. Hệ thống sử dụng bảng chỉ số chứa các khóa và con trỏ tương ứng, giúp tăng tốc độ tìm kiếm dữ liệu trong các file có kích thước lớn.",
+    "chosen": {
+      "question": "Truy cập dựa trên chỉ số (indexed access) cho phép định vị bản ghi trong file thông qua phương thức nào?",
+      "correct_answer": "Thông qua một khóa định danh thay vì duyệt tuần tự",
+      "distractor_1": "Duyệt tuần tự toàn bộ các bản ghi trong file",
+      "distractor_2": "Sử dụng các con trỏ ngẫu nhiên không cần khóa định danh",
+      "distractor_3": "Truy cập trực tiếp vào nội dung file mà không cần thông qua bảng chỉ số"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn trích, indexed access định vị bản ghi thông qua thành phần nào?",
+      "correct_answer": "Thông qua một khóa định danh",
+      "distractor_1": "Thông qua duyệt tuần tự",
+      "distractor_2": "Thông qua con trỏ ngẫu nhiên",
+      "distractor_3": "Thông qua nội dung file trực tiếp"
+    }
+  },
+  {
+    "context": "Phương pháp quản lý khối trống bằng bảng bit (bit map) sử dụng một mảng bit để ghi lại trạng thái của từng khối trên đĩa. Mỗi bit tương ứng với một khối nhớ, giá trị bit cho biết khối đó đang được cấp phát hay còn trống, giúp hệ thống tìm kiếm vùng trống nhanh chóng.",
+    "chosen": {
+      "question": "Trong phương pháp quản lý khối trống bằng bảng bit (bit map), giá trị của mỗi bit được dùng để cho biết điều gì?",
+      "correct_answer": "Khối nhớ đó đang được cấp phát hay còn trống",
+      "distractor_1": "Kích thước của khối nhớ trên đĩa",
+      "distractor_2": "Vị trí vật lý chính xác của khối nhớ",
+      "distractor_3": "Số lượng tổng số khối nhớ có trên đĩa"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin được cung cấp, giá trị mỗi bit trong bảng bit biểu thị điều gì?",
+      "correct_answer": "Trạng thái cấp phát của khối nhớ",
+      "distractor_1": "Kích thước khối nhớ",
+      "distractor_2": "Vị trí vật lý",
+      "distractor_3": "Tổng số khối nhớ"
+    }
+  },
+  {
+    "context": "Giải thuật Peterson cho bài toán đoạn nguy hiểm yêu cầu hai tiến trình phải ở trạng thái chờ đợi tích cực (busy waiting). Trong tình trạng này, tiến trình liên tục sử dụng CPU để kiểm tra điều kiện trong vòng lặp while trước khi được phép vào đoạn nguy hiểm, gây lãng phí tài nguyên hệ thống.",
+    "chosen": {
+      "question": "Vì sao giải thuật Peterson cho bài toán đoạn nguy hiểm gây lãng phí tài nguyên hệ thống?",
+      "correct_answer": "Vì tiến trình liên tục sử dụng CPU để kiểm tra điều kiện trong vòng lặp while trước khi được phép vào đoạn nguy hiểm.",
+      "distractor_1": "Vì tiến trình bị tạm dừng hoàn toàn cho đến khi nhận được tín hiệu cho phép vào đoạn nguy hiểm.",
+      "distractor_2": "Vì giải thuật yêu cầu quá nhiều tiến trình cùng lúc thực hiện truy cập vào đoạn nguy hiểm.",
+      "distractor_3": "Vì tiến trình tự động giải phóng tài nguyên CPU ngay khi bắt đầu trạng thái chờ đợi tích cực."
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, tại sao giải thuật Peterson gây lãng phí tài nguyên?",
+      "correct_answer": "Vì tiến trình liên tục sử dụng CPU để kiểm tra điều kiện",
+      "distractor_1": "Vì tiến trình bị tạm dừng",
+      "distractor_2": "Vì có quá nhiều tiến trình",
+      "distractor_3": "Vì tiến trình tự động giải phóng CPU"
+    }
+  },
+  {
+    "context": "Trong cơ chế cờ hiệu (semaphore), nếu giá trị của cờ hiệu là một số âm sau thao tác Wait, thì giá trị tuyệt đối của số âm đó chính là số lượng tiến trình đang bị phong tỏa và nằm trong hàng đợi của cờ hiệu đó. Thao tác Signal sau đó sẽ giải phóng một tiến trình từ hàng đợi này.",
+    "chosen": {
+      "question": "Trong cơ chế cờ hiệu (semaphore), nếu giá trị của cờ hiệu là một số âm sau thao tác Wait, thì giá trị tuyệt đối của số âm đó cho biết điều gì?",
+      "correct_answer": "Số lượng tiến trình đang bị phong tỏa và nằm trong hàng đợi của cờ hiệu đó",
+      "distractor_1": "Số lượng tiến trình đang được thực thi đồng thời",
+      "distractor_2": "Số lần thao tác Signal đã được thực hiện trước đó",
+      "distractor_3": "Số lượng tài nguyên hiện còn trống trong hệ thống"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin cung cấp, giá trị tuyệt đối của số âm trong semaphore sau lệnh Wait cho biết gì?",
+      "correct_answer": "Số lượng tiến trình đang bị phong tỏa",
+      "distractor_1": "Số tiến trình đang chạy",
+      "distractor_2": "Số lệnh Signal",
+      "distractor_3": "Số tài nguyên trống"
+    }
+  },
+  {
+    "context": "Bài toán triết gia ăn cơm minh họa một tình huống bế tắc kinh điển khi cả năm triết gia đồng thời nhặt chiếc đũa bên trái của mình. Khi đó, không ai có thể lấy được chiếc đũa bên phải vì nó đã bị người bên cạnh giữ, dẫn đến việc tất cả đều phải chờ đợi vô hạn.",
+    "chosen": {
+      "question": "Trong bài toán triết gia ăn cơm, tại sao việc cả năm triết gia đồng thời nhặt chiếc đũa bên trái lại dẫn đến tình huống bế tắc và phải chờ đợi vô hạn?",
+      "correct_answer": "Vì không ai có thể lấy được chiếc đũa bên phải do nó đã bị người bên cạnh giữ",
+      "distractor_1": "Vì số lượng đũa không đủ cho cả năm triết gia cùng sử dụng",
+      "distractor_2": "Vì các triết gia đồng thời nhặt chiếc đũa bên phải của mình",
+      "distractor_3": "Vì một triết gia đã lấy cả hai chiếc đũa khiến những người còn lại không có"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, tại sao các triết gia bị bế tắc?",
+      "correct_answer": "Vì không ai lấy được đũa bên phải",
+      "distractor_1": "Vì thiếu đũa",
+      "distractor_2": "Vì nhặt đũa bên phải",
+      "distractor_3": "Vì một người lấy hết đũa"
+    }
+  },
+  {
+    "context": "Khác với thao tác Signal trong cờ hiệu, thao tác csignal của biến điều kiện trong monitor không có tác dụng gì nếu không có tiến trình nào đang bị phong tỏa trong hàng đợi. Cờ hiệu luôn tăng giá trị biến và có thể ảnh hưởng đến các thao tác Wait trong tương lai, còn csignal thì không.",
+    "chosen": {
+      "question": "Thao tác csignal của biến điều kiện trong monitor có đặc điểm gì khác so với thao tác Signal trong cờ hiệu?",
+      "correct_answer": "csignal không có tác dụng gì nếu không có tiến trình nào đang bị phong tỏa trong hàng đợi và không ảnh hưởng đến các thao tác Wait trong tương lai",
+      "distractor_1": "csignal luôn tăng giá trị biến và có thể ảnh hưởng đến các thao tác Wait trong tương lai",
+      "distractor_2": "csignal vẫn có tác dụng ngay cả khi không có tiến trình nào đang bị phong tỏa trong hàng đợi",
+      "distractor_3": "csignal và Signal đều không làm thay đổi giá trị biến và không ảnh hưởng đến các thao tác Wait trong tương lai"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, sự khác biệt giữa csignal và Signal là gì?",
+      "correct_answer": "csignal không có tác dụng nếu hàng đợi trống",
+      "distractor_1": "Signal không có tác dụng nếu hàng đợi trống",
+      "distractor_2": "csignal luôn tăng giá trị biến",
+      "distractor_3": "Cả hai đều giống nhau hoàn toàn"
+    }
+  },
+  {
+    "context": "Một phương pháp hiệu quả để ngăn ngừa bế tắc do chờ đợi vòng tròn là thiết lập một thứ tự ưu tiên cho toàn bộ các dạng tài nguyên trong hệ thống. Tiến trình chỉ được phép yêu cầu một tài nguyên mới nếu tài nguyên đó có số thứ tự cao hơn tất cả các tài nguyên mà tiến trình đang nắm giữ.",
+    "chosen": {
+      "question": "Để ngăn ngừa bế tắc do chờ đợi vòng tròn bằng cách thiết lập thứ tự ưu tiên cho toàn bộ các dạng tài nguyên trong hệ thống, một tiến trình chỉ được phép yêu cầu một tài nguyên mới trong trường hợp nào?",
+      "correct_answer": "Tài nguyên mới đó có số thứ tự cao hơn tất cả các tài nguyên mà tiến trình đang nắm giữ",
+      "distractor_1": "Tài nguyên mới đó có số thứ tự thấp hơn tất cả các tài nguyên mà tiến trình đang nắm giữ",
+      "distractor_2": "Tài nguyên mới đó có số thứ tự bằng với một trong các tài nguyên mà tiến trình đang nắm giữ",
+      "distractor_3": "Tài nguyên mới đó có số thứ tự bất kỳ, miễn là tài nguyên đó hiện đang rảnh"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, tiến trình được yêu cầu tài nguyên mới khi nào?",
+      "correct_answer": "Khi tài nguyên có số thứ tự cao hơn tài nguyên đang nắm giữ",
+      "distractor_1": "Khi tài nguyên có số thứ tự thấp hơn",
+      "distractor_2": "Khi tài nguyên có số thứ tự bằng",
+      "distractor_3": "Mọi lúc tài nguyên rảnh"
+    }
+  },
+  {
+    "context": "Phòng tránh bế tắc (deadlock avoidance) khác với ngăn ngừa bế tắc ở chỗ nó cho phép các điều kiện cần của bế tắc xảy ra nhưng đảm bảo hệ thống luôn ở trạng thái an toàn. Mỗi yêu cầu tài nguyên được kiểm tra kỹ lưỡng để chắc chắn rằng sau khi cấp phát, vẫn tồn tại ít nhất một lộ trình thực hiện cho tất cả tiến trình.",
+    "chosen": {
+      "question": "Điểm khác biệt của phòng tránh bế tắc (deadlock avoidance) so với ngăn ngừa bế tắc là gì?",
+      "correct_answer": "Cho phép các điều kiện cần của bế tắc xảy ra nhưng đảm bảo hệ thống luôn ở trạng thái an toàn.",
+      "distractor_1": "Ngăn chặn tuyệt đối không cho các điều kiện cần của bế tắc xảy ra.",
+      "distractor_2": "Loại bỏ tất cả các lộ trình thực hiện của các tiến trình trong hệ thống.",
+      "distractor_3": "Từ chối mọi yêu cầu tài nguyên để đảm bảo hệ thống không bao giờ bị bế tắc."
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn trích, deadlock avoidance khác prevention như thế nào?",
+      "correct_answer": "Nó cho phép điều kiện cần xảy ra nhưng giữ hệ thống an toàn",
+      "distractor_1": "Nó ngăn tuyệt đối điều kiện cần",
+      "distractor_2": "Nó loại bỏ lộ trình thực hiện",
+      "distractor_3": "Nó từ chối mọi tài nguyên"
+    }
+  },
+  {
+    "context": "Trong quá trình tạo và thực hiện chương trình, địa chỉ được biểu diễn khác nhau qua từng giai đoạn. Ban đầu là các tên biến trong mã nguồn, sau đó được chương trình dịch biến thành địa chỉ tương đối trong mô đun object, và cuối cùng được chương trình liên kết gán địa chỉ chính xác trong toàn chương trình.",
+    "chosen": {
+      "question": "Trong quá trình tạo và thực hiện chương trình, chương trình dịch chuyển đổi các tên biến trong mã nguồn thành thành phần nào?",
+      "correct_answer": "Địa chỉ tương đối trong mô đun object",
+      "distractor_1": "Địa chỉ chính xác trong toàn chương trình",
+      "distractor_2": "Tên biến trong mô đun object",
+      "distractor_3": "Địa chỉ tương đối trong mã nguồn"
+    },
+    "rejected": {
+      "question": "Theo nội dung bài viết, chương trình dịch làm gì với tên biến?",
+      "correct_answer": "Biến chúng thành địa chỉ tương đối",
+      "distractor_1": "Biến chúng thành địa chỉ chính xác",
+      "distractor_2": "Giữ nguyên tên biến",
+      "distractor_3": "Xóa sạch tên biến"
+    }
+  },
+  {
+    "context": "Chiến lược cấp phát vùng trống đầu tiên (first fit) thường có tốc độ thực hiện nhanh nhất vì nó dừng lại ngay khi tìm thấy vùng nhớ đủ lớn đầu tiên. Ngược lại, chiến lược vùng thích hợp nhất (best fit) buộc phải tìm kiếm trong toàn bộ danh sách các vùng trống để chọn ra vùng nhỏ nhất phù hợp.",
+    "chosen": {
+      "question": "Tại sao chiến lược cấp phát vùng trống đầu tiên (first fit) thường có tốc độ thực hiện nhanh nhất?",
+      "correct_answer": "Vì nó dừng lại ngay khi tìm thấy vùng nhớ đủ lớn đầu tiên",
+      "distractor_1": "Vì nó tìm kiếm trong toàn bộ danh sách các vùng trống",
+      "distractor_2": "Vì nó chọn ra vùng nhỏ nhất phù hợp từ danh sách",
+      "distractor_3": "Vì nó tự động bỏ qua những vùng nhớ không phù hợp"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, tại sao first fit nhanh hơn best fit?",
+      "correct_answer": "Vì nó dừng ngay khi thấy vùng đủ lớn",
+      "distractor_1": "Vì nó tìm kiếm toàn bộ danh sách",
+      "distractor_2": "Vì nó chọn vùng nhỏ nhất",
+      "distractor_3": "Vì nó bỏ qua vùng không phù hợp"
+    }
+  },
+  {
+    "context": "Bảng trang ngược (inverted page table) giúp tiết kiệm bộ nhớ quản lý nhưng lại làm tăng thời gian tìm kiếm địa chỉ vì các mục không được sắp xếp theo thứ tự trang lôgic. Để khắc phục, hệ thống thường sử dụng thêm một bảng băm (hash table) để ánh xạ nhanh từ cặp định danh tiến trình và số trang sang số khung vật lý.",
+    "chosen": {
+      "question": "Tại sao bảng trang ngược (inverted page table) lại làm tăng thời gian tìm kiếm địa chỉ?",
+      "correct_answer": "Vì các mục không được sắp xếp theo thứ tự trang lôgic",
+      "distractor_1": "Vì giúp tiết kiệm bộ nhớ quản lý",
+      "distractor_2": "Vì sử dụng thêm bảng băm (hash table)",
+      "distractor_3": "Vì thực hiện ánh xạ từ cặp định danh tiến trình và số trang sang số khung vật lý"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, bảng trang ngược giải quyết vấn đề tìm kiếm chậm bằng cách nào?",
+      "correct_answer": "Sử dụng thêm một bảng băm (hash table)",
+      "distractor_1": "Sắp xếp theo thứ tự trang lôgic",
+      "distractor_2": "Tăng dung lượng bộ nhớ quản lý",
+      "distractor_3": "Xóa bỏ định danh tiến trình"
+    }
+  },
+  {
+    "context": "Bộ định thời (timer) là một cơ chế phần cứng quan trọng cho phép hệ điều hành thu hồi quyền điều khiển CPU từ một chương trình đang chạy. Bằng cách sinh ra ngắt sau một khoảng thời gian quy định, timer đảm bảo hệ thống có thể chuyển đổi giữa các tiến trình để duy trì tính đa nhiệm.",
+    "chosen": {
+      "question": "Bộ định thời (timer) là cơ chế phần cứng cho phép hệ điều hành thực hiện công việc gì?",
+      "correct_answer": "Thu hồi quyền điều khiển CPU từ một chương trình đang chạy",
+      "distractor_1": "Tăng tốc độ thực thi của một chương trình đơn lẻ",
+      "distractor_2": "Xóa bỏ vĩnh viễn các tiến trình đang chạy trong hệ thống",
+      "distractor_3": "Điều khiển trực tiếp mọi hoạt động của phần cứng mà không cần hệ điều hành"
+    },
+    "rejected": {
+      "question": "Dựa vào context, bộ định thời (timer) có vai trò gì trong việc duy trì tính đa nhiệm?",
+      "correct_answer": "Thu hồi quyền điều khiển CPU bằng cách sinh ra ngắt",
+      "distractor_1": "Xóa bỏ các tiến trình đang chạy",
+      "distractor_2": "Tăng tốc độ xử lý phần cứng",
+      "distractor_3": "Thay thế hoàn toàn hệ điều hành"
+    }
+  },
+  {
+    "context": "Giao diện lập trình ứng dụng (API) giúp chương trình có tính di động cao và dễ dàng nâng cấp khi hệ điều hành thay đổi. Thay vì gọi trực tiếp lời gọi hệ thống, lập trình viên sử dụng các hàm API trong thư viện để hệ thống tự xử lý các chi tiết phức tạp của từng phiên bản nhân hệ điều hành.",
+    "chosen": {
+      "question": "Giao diện lập trình ứng dụng (API) mang lại lợi ích gì cho chương trình khi hệ điều hành thay đổi?",
+      "correct_answer": "Giúp chương trình có tính di động cao và dễ dàng nâng cấp",
+      "distractor_1": "Giúp chương trình tự động thay đổi phiên bản nhân hệ điều hành",
+      "distractor_2": "Giúp chương trình loại bỏ hoàn toàn nhu cầu sử dụng lời gọi hệ thống",
+      "distractor_3": "Giúp lập trình viên trực tiếp xử lý các chi tiết phức tạp của nhân hệ điều hành"
+    },
+    "rejected": {
+      "question": "Dựa trên ngữ cảnh, tại sao lập trình viên nên sử dụng API thay vì lời gọi hệ thống trực tiếp?",
+      "correct_answer": "Để hệ thống tự xử lý các chi tiết phức tạp của nhân hệ điều hành",
+      "distractor_1": "Để thay đổi trực tiếp mã nguồn của nhân",
+      "distractor_2": "Để tăng tốc độ phần cứng",
+      "distractor_3": "Để bỏ qua các lớp bảo mật"
+    }
+  },
+  {
+    "context": "Ảo hóa dạng 1 (Bare-metal) sử dụng hệ quản lý máy ảo chạy trực tiếp trên phần cứng máy tính để tạo ra các máy ảo độc lập. Trong cấu trúc này, không cần hệ điều hành chủ vì chính trình quản lý ảo hóa (hypervisor) sẽ đảm nhận vai trò điều phối tài nguyên cho các hệ điều hành khách.",
+    "chosen": {
+      "question": "Trong ảo hóa dạng 1 (Bare-metal), thành phần nào đảm nhận vai trò điều phối tài nguyên cho các hệ điều hành khách?",
+      "correct_answer": "Trình quản lý ảo hóa (hypervisor)",
+      "distractor_1": "Hệ điều hành chủ",
+      "distractor_2": "Phần cứng máy tính",
+      "distractor_3": "Hệ điều hành khách"
+    },
+    "rejected": {
+      "question": "Trong mô hình ảo hóa được nhắc tới ở trên, trình quản lý ảo hóa chạy trực tiếp ở đâu?",
+      "correct_answer": "Trên phần cứng máy tính",
+      "distractor_1": "Trên hệ điều hành chủ",
+      "distractor_2": "Trên trình duyệt web",
+      "distractor_3": "Trên hệ thống lưu trữ mạng"
+    }
+  },
+  {
+    "context": "Ảo hóa dạng 2 (Hosted) là kỹ thuật trong đó trình quản lý máy ảo chạy như một ứng dụng thông thường trên một hệ điều hành chủ có sẵn. Cách tiếp cận này giúp người dùng dễ dàng chạy thêm nhiều hệ điều hành khác nhau trên cùng một máy tính mà không cần cài đặt lại toàn bộ hệ thống.",
+    "chosen": {
+      "question": "Trong kỹ thuật ảo hóa dạng 2 (Hosted), trình quản lý máy ảo hoạt động như thế nào?",
+      "correct_answer": "Chạy như một ứng dụng thông thường trên một hệ điều hành chủ có sẵn",
+      "distractor_1": "Chạy trực tiếp trên phần cứng máy tính mà không cần hệ điều hành chủ",
+      "distractor_2": "Yêu cầu người dùng phải cài đặt lại toàn bộ hệ thống để chạy thêm hệ điều hành khác",
+      "distractor_3": "Chỉ cho phép chạy duy nhất một hệ điều hành trên cùng một máy tính"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, ưu điểm của ảo hóa Hosted đối với người dùng là gì?",
+      "correct_answer": "Dễ dàng chạy thêm nhiều hệ điều hành mà không cần cài đặt lại toàn bộ hệ thống",
+      "distractor_1": "Tăng tốc độ truy cập phần cứng tối đa",
+      "distractor_2": "Loại bỏ hoàn toàn hệ điều hành chủ",
+      "distractor_3": "Giảm thiểu nhu cầu sử dụng RAM"
+    }
+  },
+  {
+    "context": "Trong quản lý tiến trình, thao tác tạm dừng (suspend) cho phép dừng việc thực hiện một tiến trình và có thể chuyển nó từ RAM ra đĩa để giải phóng bộ nhớ. Khi được khôi phục, tiến trình sẽ tiếp tục thực hiện ngay từ điểm bị dừng thay vì phải bắt đầu lại từ đầu chương trình.",
+    "chosen": {
+      "question": "Trong quản lý tiến trình, thao tác tạm dừng (suspend) có đặc điểm nào sau đây?",
+      "correct_answer": "Dừng việc thực hiện một tiến trình và có thể chuyển nó từ RAM ra đĩa để giải phóng bộ nhớ.",
+      "distractor_1": "Kết thúc hoàn toàn một tiến trình và xóa toàn bộ dữ liệu của nó khỏi bộ nhớ RAM.",
+      "distractor_2": "Yêu cầu tiến trình phải thực hiện lại từ đầu chương trình sau khi được khôi phục.",
+      "distractor_3": "Chuyển tiến trình từ đĩa cứng vào RAM để bắt đầu thực hiện lần đầu tiên."
+    },
+    "rejected": {
+      "question": "Theo context trên, sau khi được khôi phục từ trạng thái suspend, tiến trình sẽ làm gì?",
+      "correct_answer": "Tiếp tục thực hiện ngay từ điểm bị dừng",
+      "distractor_1": "Bắt đầu lại từ đầu chương trình",
+      "distractor_2": "Tự động bị xóa khỏi đĩa",
+      "distractor_3": "Chờ đợi sự cho phép của người dùng"
+    }
+  },
+  {
+    "context": "Thành phần quản lý mạng trong hệ điều hành chịu trách nhiệm quản lý các thiết bị mạng, hỗ trợ các giao thức truyền thông và thực hiện cân bằng tải. Nhờ đó, hệ thống có thể xử lý phân tán, cho phép nhiều máy tính phối hợp để giải quyết các bài toán lớn đòi hỏi tốc độ tính toán cao.",
+    "chosen": {
+      "question": "Thành phần quản lý mạng trong hệ điều hành chịu trách nhiệm cho những công việc nào sau đây?",
+      "correct_answer": "Quản lý các thiết bị mạng, hỗ trợ các giao thức truyền thông và thực hiện cân bằng tải",
+      "distractor_1": "Quản lý bộ nhớ RAM, điều phối CPU và quản lý tiến trình",
+      "distractor_2": "Quản lý hệ thống tệp tin, quản lý đĩa cứng và phân quyền người dùng",
+      "distractor_3": "Thiết lập giao diện người dùng, cài đặt ứng dụng và quét virus hệ thống"
+    },
+    "rejected": {
+      "question": "Căn cứ vào đoạn văn, hệ thống xử lý phân tán giúp giải quyết vấn đề gì?",
+      "correct_answer": "Giải quyết các bài toán lớn đòi hỏi tốc độ tính toán cao",
+      "distractor_1": "Giảm dung lượng RAM sử dụng",
+      "distractor_2": "Xóa bỏ các giao thức truyền thông",
+      "distractor_3": "Thay thế các thiết bị ngoại vi"
+    }
+  },
+  {
+    "context": "Việc phân biệt chế độ nhân và chế độ người dùng được thực hiện dựa trên một bit đặc biệt trong thanh ghi của CPU. Nếu bit này bằng 0, máy tính hoạt động ở chế độ nhân với toàn quyền truy cập phần cứng; nếu bằng 1, máy tính ở chế độ người dùng với các quyền hạn bị hạn chế để bảo vệ hệ thống.",
+    "chosen": {
+      "question": "Trong CPU, khi bit đặc biệt dùng để phân biệt chế độ nhân và chế độ người dùng có giá trị bằng 1, máy tính sẽ hoạt động như thế nào?",
+      "correct_answer": "Hoạt động ở chế độ người dùng với các quyền hạn bị hạn chế để bảo vệ hệ thống",
+      "distractor_1": "Hoạt động ở chế độ nhân với toàn quyền truy cập phần cứng",
+      "distractor_2": "Hoạt động ở chế độ nhân với các quyền hạn bị hạn chế",
+      "distractor_3": "Hoạt động ở chế độ người dùng với toàn quyền truy cập phần cứng"
+    },
+    "rejected": {
+      "question": "Dựa trên đoạn văn, máy tính hoạt động ở chế độ nào nếu bit đặc biệt bằng 0?",
+      "correct_answer": "Chế độ nhân với toàn quyền truy cập phần cứng",
+      "distractor_1": "Chế độ người dùng",
+      "distractor_2": "Chế độ chờ",
+      "distractor_3": "Chế độ tiết kiệm điện"
+    }
+  },
+  {
+    "context": "Trong cấu trúc vi nhân (microkernel), phần nhân chỉ giữ lại các chức năng tối thiểu như quản lý bộ nhớ và điều phối tiến trình. Các dịch vụ khác như hệ thống file hay quản lý mạng được tách thành các mô đun riêng chạy trong chế độ người dùng, giúp tăng độ tin cậy vì lỗi ở một mô đun không làm hỏng toàn bộ hệ thống.",
+    "chosen": {
+      "question": "Trong cấu trúc vi nhân (microkernel), phần nhân chỉ giữ lại những chức năng tối thiểu nào?",
+      "correct_answer": "Quản lý bộ nhớ và điều phối tiến trình",
+      "distractor_1": "Hệ hệ thống file và quản lý mạng",
+      "distractor_2": "Các mô đun chạy trong chế độ người dùng",
+      "distractor_3": "Toàn bộ các dịch vụ của hệ thống"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn, cấu trúc vi nhân giúp tăng độ tin cậy bằng cách nào?",
+      "correct_answer": "Tách các dịch vụ thành mô đun riêng để lỗi một mô đun không hỏng toàn hệ thống",
+      "distractor_1": "Tích hợp mọi dịch vụ vào nhân",
+      "distractor_2": "Sử dụng chế độ nhân cho tất cả ứng dụng",
+      "distractor_3": "Loại bỏ hoàn toàn quản lý bộ nhớ"
+    }
+  },
+  {
+    "context": "Cơ chế liên lạc trong hệ điều hành vi nhân chủ yếu dựa trên việc chuyển thông điệp (message passing). Thay vì gọi hàm trực tiếp trong cùng một không gian nhớ như cấu trúc nguyên khối, các mô đun phải gửi yêu cầu thông qua nhân, điều này giúp hệ thống an toàn hơn nhưng có tốc độ xử lý chậm hơn.",
+    "chosen": {
+      "question": "Cơ chế liên lạc trong hệ điều hành vi nhân chủ yếu dựa trên phương thức nào?",
+      "correct_answer": "Chuyển thông điệp (message passing)",
+      "distractor_1": "Gọi hàm trực tiếp trong cùng một không gian nhớ",
+      "distractor_2": "Truy cập trực tiếp vào bộ nhớ của các mô đun",
+      "distractor_3": "Liên lạc giữa các mô đun mà không thông qua nhân"
+    },
+    "rejected": {
+      "question": "Dựa vào context, nhược điểm của cơ chế chuyển thông điệp trong hệ điều hành vi nhân là gì?",
+      "correct_answer": "Tốc độ xử lý chậm hơn",
+      "distractor_1": "Hệ thống kém an toàn hơn",
+      "distractor_2": "Dễ xảy ra lỗi bộ nhớ",
+      "distractor_3": "Tốn nhiều dung lượng đĩa"
+    }
+  },
+  {
+    "context": "Hệ điều hành Linux sử dụng cấu trúc nguyên khối nhưng có khả năng mở rộng linh hoạt nhờ các mô đun tải được. Người dùng có thể sử dụng các lệnh như insmod để nạp thêm driver vào nhân hoặc rmmod để gỡ bỏ chúng mà không cần phải khởi động lại toàn bộ hệ thống máy tính.",
+    "chosen": {
+      "question": "Trong hệ điều hành Linux, lệnh nào được sử dụng để nạp thêm driver vào nhân mà không cần phải khởi động lại toàn bộ hệ thống máy tính?",
+      "correct_answer": "insmod",
+      "distractor_1": "rmmod",
+      "distractor_2": "reboot",
+      "distractor_3": "shutdown"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, lệnh rmmod được dùng để làm gì?",
+      "correct_answer": "Gỡ bỏ driver khỏi nhân",
+      "distractor_1": "Nạp thêm driver",
+      "distractor_2": "Khởi động lại máy",
+      "distractor_3": "Kiểm tra lỗi nhân"
+    }
+  },
+  {
+    "context": "Trong cấu trúc của một tiến trình, vùng heap là phần bộ nhớ được dành riêng cho việc cấp phát động trong quá trình thực hiện. Khi lập trình viên sử dụng các lệnh như malloc trong ngôn ngữ C hoặc new trong C++, hệ điều hành sẽ trích xuất bộ nhớ từ vùng heap này để cung cấp cho ứng dụng.",
+    "chosen": {
+      "question": "Trong cấu trúc của một tiến trình, vùng heap là phần bộ nhớ được dành riêng cho mục đích nào?",
+      "correct_answer": "Cấp phát động trong quá trình thực hiện",
+      "distractor_1": "Lưu trữ mã lệnh của chương trình",
+      "distractor_2": "Quản lý các biến cục bộ",
+      "distractor_3": "Lưu trữ các hằng số toàn cục"
+    },
+    "rejected": {
+      "question": "Theo văn bản, lệnh malloc và new trích xuất bộ nhớ từ vùng nào?",
+      "correct_answer": "Vùng heap",
+      "distractor_1": "Vùng mã lệnh",
+      "distractor_2": "Vùng ngăn xếp",
+      "distractor_3": "Vùng hằng số"
+    }
+  },
+  {
+    "context": "Ngăn xếp (stack) của tiến trình đóng vai trò quan trọng trong việc quản lý lời gọi hàm và lưu trữ các biến cục bộ. Khi một hàm được gọi, các tham số truyền vào và địa chỉ khôi phục trạng thái sẽ được đẩy vào ngăn xếp để đảm bảo chương trình có thể quay lại đúng vị trí sau khi hàm kết thúc.",
+    "chosen": {
+      "question": "Khi một hàm được gọi, những thông tin nào được đẩy vào ngăn xếp (stack) của tiến trình để đảm bảo chương trình có thể quay lại đúng vị trí sau khi hàm kết thúc?",
+      "correct_answer": "Các tham số truyền vào và địa chỉ khôi phục trạng thái",
+      "distractor_1": "Các biến toàn cục và địa chỉ bắt đầu của chương trình",
+      "distractor_2": "Toàn bộ mã nguồn của hàm và các biến môi trường",
+      "distractor_3": "Các lệnh điều kiện và giá trị trả về của hàm"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin trên, vai trò của ngăn xếp (stack) là gì?",
+      "correct_answer": "Quản lý lời gọi hàm và lưu trữ biến cục bộ",
+      "distractor_1": "Lưu trữ các biến toàn cục",
+      "distractor_2": "Quản lý cấp phát bộ nhớ động",
+      "distractor_3": "Lưu trữ các tệp tin đang mở"
+    }
+  },
+  {
+    "context": "Một tiến trình có thể chứa nhiều luồng (thread) cùng thực hiện song song để tăng hiệu suất xử lý. Trong khi mỗi luồng có con trỏ lệnh và ngăn xếp riêng để quản lý chuỗi thực thi của mình, tất cả các luồng trong cùng một tiến trình đều chia sẻ chung không gian nhớ và các file đang mở.",
+    "chosen": {
+      "question": "Các luồng trong cùng một tiến trình chia sẻ chung những thành phần nào sau đây?",
+      "correct_answer": "Không gian nhớ và các file đang mở",
+      "distractor_1": "Con trỏ lệnh và ngăn xếp",
+      "distractor_2": "Chuỗi thực thi riêng của mỗi luồng",
+      "distractor_3": "Hiệu suất xử lý của tiến trình"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, mỗi luồng có thành phần riêng biệt nào?",
+      "correct_answer": "Con trỏ lệnh và ngăn xếp",
+      "distractor_1": "Không gian nhớ",
+      "distractor_2": "Các file đang mở",
+      "distractor_3": "Toàn bộ tài nguyên CPU"
+    }
+  },
+  {
+    "context": "Tốc độ tạo mới một luồng thường nhanh hơn gấp nhiều lần so với việc tạo mới một tiến trình hoàn chỉnh. Do luồng sử dụng chung tài nguyên đã có của tiến trình cha, hệ điều hành không cần tốn thời gian cấp phát lại vùng nhớ và các cấu trúc quản lý phức tạp như khi khởi tạo tiến trình mới.",
+    "chosen": {
+      "question": "Tại sao tốc độ tạo mới một luồng thường nhanh hơn nhiều so với việc tạo mới một tiến trình hoàn chỉnh?",
+      "correct_answer": "Vì luồng sử dụng chung tài nguyên của tiến trình cha nên hệ điều hành không cần tốn thời gian cấp phát lại vùng nhớ và các cấu trúc quản lý phức tạp.",
+      "distractor_1": "Vì luồng không yêu cầu sử dụng bất kỳ tài nguyên nào từ tiến trình cha khi khởi tạo.",
+      "distractor_2": "Vì tiến trình hoàn chỉnh chia sẻ chung vùng nhớ với các luồng được tạo ra từ nó.",
+      "distractor_3": "Vì việc khởi tạo tiến trình mới không đòi hỏi hệ điều hành phải cấp phát vùng nhớ hay cấu trúc quản lý."
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn trích, tại sao việc khởi tạo tiến trình mới lại tốn thời gian hơn tạo luồng?",
+      "correct_answer": "Đòi hỏi cấp phát lại vùng nhớ và cấu trúc quản lý phức tạp",
+      "distractor_1": "Vì tiến trình không thể sử dụng tài nguyên của CPU",
+      "distractor_2": "Vì tiến trình có tốc độ chậm hơn luồng",
+      "distractor_3": "Vì tiến trình không chia sẻ không gian nhớ"
+    }
+  },
+  {
+    "context": "Nhược điểm lớn nhất của luồng mức người dùng là khi một luồng thực hiện lời gọi hệ thống và bị phong tỏa (như chờ đọc file), toàn bộ tiến trình chứa luồng đó cũng bị dừng lại. Điều này xảy ra vì hệ điều hành không nhận biết được sự tồn tại của các luồng riêng lẻ bên trong tiến trình đó.",
+    "chosen": {
+      "question": "Tại sao khi một luồng mức người dùng thực hiện lời gọi hệ thống và bị phong tỏa, toàn bộ tiến trình chứa luồng đó cũng bị dừng lại?",
+      "correct_answer": "Vì hệ điều hành không nhận biết được sự tồn tại của các luồng riêng lẻ bên trong tiến trình đó",
+      "distractor_1": "Vì hệ điều hành ưu tiên xử lý lời gọi hệ thống hơn tất cả các luồng khác",
+      "distractor_2": "Vì tiến trình bị thiếu hụt tài nguyên bộ nhớ khi thực hiện lời gọi hệ thống",
+      "distractor_3": "Vì lời gọi hệ thống mặc định yêu cầu dừng tất cả các luồng trong cùng một tiến trình"
+    },
+    "rejected": {
+      "question": "Theo context, điều gì xảy ra nếu một luồng mức người dùng bị phong tỏa?",
+      "correct_answer": "Toàn bộ tiến trình bị dừng lại",
+      "distractor_1": "Chỉ luồng đó bị dừng, các luồng khác vẫn chạy",
+      "distractor_2": "Hệ điều hành tự động chuyển luồng đó sang mức nhân",
+      "distractor_3": "Tiến trình tự động khởi động lại"
+    }
+  },
+  {
+    "context": "Hệ điều hành Android được xây dựng dựa trên nhân Linux nhưng được tinh chỉnh để phù hợp với thiết bị di động. Android bổ sung các tính năng quản lý năng lượng để tiết kiệm pin và thay đổi cơ chế quản lý bộ nhớ để tự động giải phóng các ứng dụng không hoạt động theo thứ tự vào trước ra trước khi hệ thống thiếu RAM.",
+    "chosen": {
+      "question": "Khi hệ thống thiếu RAM, cơ chế quản lý bộ nhớ của hệ điều hành Android tự động giải phóng các ứng dụng không hoạt động theo thứ tự nào?",
+      "correct_answer": "Vào trước ra trước",
+      "distractor_1": "Vào sau ra trước",
+      "distractor_2": "Giải phóng ngẫu nhiên",
+      "distractor_3": "Giải phóng theo dung lượng bộ nhớ"
+    },
+    "rejected": {
+      "question": "Dựa vào thông tin trên, Android bổ sung tính năng quản lý năng lượng nhằm mục đích gì?",
+      "correct_answer": "Để tiết kiệm pin",
+      "distractor_1": "Để tăng tốc độ CPU",
+      "distractor_2": "Để giải phóng RAM",
+      "distractor_3": "Để quản lý các luồng song song"
+    }
+  },
+  {
+    "context": "Điều độ dài hạn (long-term scheduling) đóng vai trò kiểm soát mức độ đa chương trình của hệ thống bằng cách quyết định số lượng tiến trình tối đa được phép khởi tạo và hoạt động. Trong các hệ thống máy tính lớn dùng chung, điều độ dài hạn giúp cân bằng giữa số lượng người dùng và hiệu suất tổng thể để tránh quá tải.",
+    "chosen": {
+      "question": "Điều độ dài hạn (long-term scheduling) kiểm soát mức độ đa chương trình của hệ thống bằng cách nào?",
+      "correct_answer": "Quyết định số lượng tiến trình tối đa được phép khởi tạo và hoạt động",
+      "distractor_1": "Quyết định thứ tự ưu tiên thực thi của các tiến trình trong CPU",
+      "distractor_2": "Điều chỉnh tốc độ xử lý của bộ vi xử lý để tăng hiệu suất",
+      "distractor_3": "Quản lý việc phân bổ bộ nhớ chi tiết cho từng tiến trình"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, mục đích của điều độ dài hạn trong các hệ thống máy tính lớn là gì?",
+      "correct_answer": "Cân bằng giữa số lượng người dùng và hiệu suất tổng thể để tránh quá tải",
+      "distractor_1": "Tăng tối đa số lượng tiến trình bất kể tài nguyên",
+      "distractor_2": "Xử lý các lỗi phần cứng",
+      "distractor_3": "Điều phối bộ nhớ ảo"
+    }
+  },
+  {
+    "context": "Điều độ trung hạn (medium-term scheduling) thực hiện việc quản lý bộ nhớ bằng cách tạm thời chuyển các tiến trình từ RAM ra đĩa cứng (swapping) và ngược lại. Kỹ thuật này giúp giải phóng không gian bộ nhớ cho các tiến trình khác có ưu tiên cao hơn hoặc đang cần tài nguyên để thực hiện gấp.",
+    "chosen": {
+      "question": "Điều độ trung hạn (medium-term scheduling) thực hiện việc quản lý bộ nhớ bằng cách nào?",
+      "correct_answer": "Tạm thời chuyển các tiến trình từ RAM ra đĩa cứng (swapping) và ngược lại",
+      "distractor_1": "Xóa bỏ hoàn toàn các tiến trình có ưu tiên thấp để giải phóng RAM",
+      "distractor_2": "Chuyển trực tiếp các tiến trình từ đĩa cứng vào bộ vi xử lý",
+      "distractor_3": "Chia nhỏ bộ nhớ RAM thành các phân vùng cố định cho mỗi tiến trình"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, kỹ thuật 'swapping' trong điều độ trung hạn giúp ích gì?",
+      "correct_answer": "Giải phóng không gian bộ nhớ cho các tiến trình có ưu tiên cao hơn",
+      "distractor_1": "Tăng tốc độ đọc ghi của đĩa cứng",
+      "distractor_2": "Loại bỏ hiện tượng phân mảnh bộ nhớ",
+      "distractor_3": "Tự động kết thúc các tiến trình lỗi"
+    }
+  },
+  {
+    "context": "Kiểu điều độ không phân phối lại (nonpreemptive) tiềm ẩn rủi ro lớn khi một tiến trình gặp lỗi vòng lặp vô hạn mà không chứa lời gọi hệ thống. Trong tình huống này, tiến trình sẽ chiếm giữ CPU vĩnh viễn và khiến tất cả các tiến trình khác trong hệ thống không bao giờ được cấp quyền thực hiện.",
+    "chosen": {
+      "question": "Trong kiểu điều độ không phân phối lại (nonpreemptive), điều gì sẽ xảy ra nếu một tiến trình gặp lỗi vòng lặp vô hạn mà không chứa lời gọi hệ thống?",
+      "correct_answer": "Tiến trình sẽ chiếm giữ CPU vĩnh viễn và khiến tất cả các tiến trình khác trong hệ thống không bao giờ được cấp quyền thực hiện",
+      "distractor_1": "Hệ thống sẽ tự động phân phối lại CPU cho các tiến trình khác đang chờ",
+      "distractor_2": "Tiến trình sẽ tự động bị hủy bỏ để giải phóng CPU cho toàn hệ thống",
+      "distractor_3": "CPU sẽ tạm dừng tiến trình lỗi và chuyển sang thực hiện tiến trình tiếp theo"
+    },
+    "rejected": {
+      "question": "Theo context, rủi ro lớn nhất của điều độ nonpreemptive là gì?",
+      "correct_answer": "Một tiến trình lỗi có thể chiếm giữ CPU vĩnh viễn",
+      "distractor_1": "Tốn nhiều chi phí chuyển đổi ngữ cảnh",
+      "distractor_2": "Giảm dung lượng RAM khả dụng",
+      "distractor_3": "Xung đột giữa các thiết bị ngoại vi"
+    }
+  },
+  {
+    "context": "Thuật toán FCFS thường gây ra hiệu ứng đoàn tàu (convoy effect), trong đó các tiến trình ngắn phải chờ đợi rất lâu sau một tiến trình có chu kỳ CPU dài. Điều này không chỉ làm tăng thời gian chờ đợi trung bình mà còn làm giảm hiệu suất sử dụng các thiết bị vào/ra của toàn hệ thống.",
+    "chosen": {
+      "question": "Trong thuật toán FCFS, hiệu ứng đoàn tàu (convoy effect) gây ra những tác động nào sau đây cho hệ thống?",
+      "correct_answer": "Làm tăng thời gian chờ đợi trung bình và làm giảm hiệu suất sử dụng các thiết bị vào/ra của toàn hệ thống",
+      "distractor_1": "Làm giảm thời gian chờ đợi trung bình và tăng hiệu suất sử dụng các thiết bị vào/ra của toàn hệ thống",
+      "distractor_2": "Giúp các tiến trình ngắn không phải chờ đợi sau các tiến trình có chu kỳ CPU dài",
+      "distractor_3": "Làm giảm chu kỳ CPU của các tiến trình dài để tăng hiệu suất sử dụng thiết bị"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, hiệu ứng đoàn tàu xảy ra trong điều kiện nào?",
+      "correct_answer": "Các tiến trình ngắn chờ sau một tiến trình có chu kỳ CPU dài",
+      "distractor_1": "Các tiến trình dài chờ sau các tiến trình ngắn",
+      "distractor_2": "Khi có quá nhiều tiến trình cùng vào hàng đợi",
+      "distractor_3": "Khi CPU bị quá nhiệt"
+    }
+  },
+  {
+    "context": "Trong điều độ quay vòng (Round Robin), việc lựa chọn độ dài lượng tử thời gian là yếu tố then chốt ảnh hưởng đến hiệu năng. Nếu lượng tử quá ngắn, hệ thống sẽ tốn nhiều chi phí cho việc chuyển đổi ngữ cảnh; nếu quá dài, thuật toán sẽ trở nên giống FCFS và làm giảm tính đáp ứng đối với người dùng.",
+    "chosen": {
+      "question": "Trong điều độ quay vòng (Round Robin), nếu lượng tử thời gian được lựa chọn quá ngắn thì điều gì sẽ xảy ra?",
+      "correct_answer": "Hệ thống sẽ tốn nhiều chi phí cho việc chuyển đổi ngữ cảnh",
+      "distractor_1": "Thuật toán sẽ trở nên giống FCFS",
+      "distractor_2": "Làm giảm tính đáp ứng đối với người dùng",
+      "distractor_3": "Hiệu năng hệ thống sẽ không bị ảnh hưởng"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, điều gì xảy ra nếu lượng tử thời gian của Round Robin quá dài?",
+      "correct_answer": "Thuật toán trở nên giống FCFS và giảm tính đáp ứng",
+      "distractor_1": "Tốn nhiều chi phí chuyển đổi ngữ cảnh",
+      "distractor_2": "Tốc độ CPU tăng đột biến",
+      "distractor_3": "Bộ nhớ RAM bị quá tải"
+    }
+  },
+  {
+    "context": "Thuật toán điều độ ưu tiên tiến trình ngắn nhất (SJF) mang lại thời gian chờ đợi trung bình tối ưu nhưng lại khó triển khai vì đòi hỏi phải biết trước độ dài chu kỳ CPU tiếp theo. Một số hệ thống giải quyết vấn đề này bằng cách dự đoán dựa trên lịch sử hoạt động của các chu kỳ CPU trước đó.",
+    "chosen": {
+      "question": "Tại sao thuật toán điều độ ưu tiên tiến trình ngắn nhất (SJF) lại khó triển khai?",
+      "correct_answer": "Vì đòi hỏi phải biết trước độ dài chu kỳ CPU tiếp theo",
+      "distractor_1": "Vì mang lại thời gian chờ đợi trung bình tối ưu",
+      "distractor_2": "Vì không thể dự đoán dựa trên lịch sử hoạt động của CPU",
+      "distractor_3": "Vì không yêu cầu biết trước độ dài chu kỳ CPU tiếp theo"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, ưu điểm của SJF là gì?",
+      "correct_answer": "Mang lại thời gian chờ đợi trung bình tối ưu",
+      "distractor_1": "Dễ dàng triển khai thực tế",
+      "distractor_2": "Không cần thông tin lịch sử của CPU",
+      "distractor_3": "Tiết kiệm dung lượng đĩa cứng"
+    }
+  },
+  {
+    "context": "Vấn đề đói tài nguyên (starvation) là một nhược điểm của điều độ có mức ưu tiên, khi các tiến trình ưu tiên thấp có thể không bao giờ được chạy nếu có các tiến trình ưu tiên cao liên tục xuất hiện. Hệ điều hành thường khắc phục bằng cách tăng dần mức ưu tiên của tiến trình theo thời gian chờ đợi.",
+    "chosen": {
+      "question": "Hệ điều hành thường khắc phục vấn đề đói tài nguyên (starvation) trong điều độ có mức ưu tiên bằng cách nào?",
+      "correct_answer": "Tăng dần mức ưu tiên của tiến trình theo thời gian chờ đợi",
+      "distractor_1": "Giảm dần mức ưu tiên của các tiến trình ưu tiên cao",
+      "distractor_2": "Chạy các tiến trình theo thứ tự ngẫu nhiên",
+      "distractor_3": "Xóa bỏ các tiến trình có mức ưu tiên thấp"
+    },
+    "rejected": {
+      "question": "Theo thông tin trên, tình trạng 'đói tài nguyên' (starvation) xảy ra khi nào?",
+      "correct_answer": "Khi tiến trình ưu tiên thấp không được chạy do tiến trình ưu tiên cao liên tục xuất hiện",
+      "distractor_1": "Khi CPU bị hỏng",
+      "distractor_2": "Khi bộ nhớ RAM bị đầy",
+      "distractor_3": "Khi người dùng không tương tác với máy tính"
+    }
+  },
+  {
+    "context": "Trong hệ điều hành Windows, mức ưu tiên 0 là mức thấp nhất và chỉ dành riêng cho một luồng hệ thống duy nhất gọi là 'zero-page thread'. Luồng này có nhiệm vụ xóa sạch nội dung của các trang nhớ trống về giá trị không và chỉ được thực hiện khi không có bất kỳ luồng nào khác cần sử dụng CPU.",
+    "chosen": {
+      "question": "Trong hệ điều hành Windows, luồng hệ thống 'zero-page thread' có nhiệm vụ gì?",
+      "correct_answer": "Xóa sạch nội dung của các trang nhớ trống về giá trị không",
+      "distractor_1": "Quản lý việc phân phối mức ưu tiên cho tất cả các luồng hệ thống",
+      "distractor_2": "Điều phối CPU để tăng tốc độ truy cập các trang nhớ trống",
+      "distractor_3": "Theo dõi và khởi động các luồng có mức ưu tiên thấp nhất"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, khi nào 'zero-page thread' được thực hiện?",
+      "correct_answer": "Khi không có bất kỳ luồng nào khác cần sử dụng CPU",
+      "distractor_1": "Khi máy tính vừa khởi động",
+      "distractor_2": "Khi bộ nhớ RAM bị lỗi",
+      "distractor_3": "Mỗi khi có luồng mức ưu tiên cao xuất hiện"
+    }
+  },
+  {
+    "context": "Windows áp dụng cơ chế tăng cường (boost) cho tiến trình đang được người dùng tương tác trực tiếp (foreground process). Các luồng thuộc tiến trình này thường được cấp lượng tử thời gian dài gấp ba lần so với các tiến trình chạy nền, giúp tăng tính mượt mà và tốc độ phản hồi cho giao diện đồ họa.",
+    "chosen": {
+      "question": "Trong hệ điều hành Windows, các luồng thuộc tiến trình đang được người dùng tương tác trực tiếp (foreground process) thường được cấp lượng tử thời gian dài gấp bao nhiêu lần so với các tiến trình chạy nền?",
+      "correct_answer": "Gấp ba lần",
+      "distractor_1": "Gấp hai lần",
+      "distractor_2": "Gấp bốn lần",
+      "distractor_3": "Bằng nhau"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, cơ chế 'boost' của Windows giúp ích gì cho giao diện đồ họa?",
+      "correct_answer": "Tăng tính mượt mà và tốc độ phản hồi",
+      "distractor_1": "Tăng độ phân giải màn hình",
+      "distractor_2": "Giảm dung lượng file đồ họa",
+      "distractor_3": "Tự động sửa lỗi hiển thị"
+    }
+  },
+  {
+    "context": "Phương pháp điều độ với nhiều hàng đợi cho phép áp dụng các thuật toán khác nhau cho từng loại tiến trình cụ thể. Thông thường, các tiến trình tương tác trực tiếp sẽ được xếp vào hàng đợi sử dụng thuật toán Round Robin để đảm bảo phản hồi nhanh, trong khi các tiến trình nền được điều độ theo FCFS để tiết kiệm chi phí chuyển đổi.",
+    "chosen": {
+      "question": "Trong phương pháp điều độ với nhiều hàng đợi, thuật toán Round Robin thường được áp dụng cho loại tiến trình nào để đảm bảo phản hồi nhanh?",
+      "correct_answer": "Các tiến trình tương tác trực tiếp",
+      "distractor_1": "Các tiến trình nền",
+      "distractor_2": "Các tiến trình tiết kiệm chi phí chuyển đổi",
+      "distractor_3": "Các tiến trình điều độ theo FCFS"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, tại sao các tiến trình nền lại được điều độ theo FCFS?",
+      "correct_answer": "Để tiết kiệm chi phí chuyển đổi",
+      "distractor_1": "Để đảm bảo phản hồi nhanh nhất",
+      "distractor_2": "Để ưu tiên CPU cho người dùng",
+      "distractor_3": "Để tránh lỗi vòng lặp vô hạn"
+    }
+  },
+  {
+    "context": "Trong hệ thống file FAT12 và FAT16, thư mục gốc (root directory) được đặt tại một vị trí cố định trên đĩa và bị giới hạn nghiêm ngặt về số lượng khoản mục tối đa, thường không quá 512. Ngược lại, FAT32 đã cải tiến bằng cách lưu trữ thư mục gốc như một file thông thường, cho phép nó mở rộng kích thước linh hoạt theo nhu cầu sử dụng.",
+    "chosen": {
+      "question": "Trong hệ thống file FAT32, thư mục gốc (root directory) được lưu trữ như thế nào?",
+      "correct_answer": "Được lưu trữ như một file thông thường, cho phép mở rộng kích thước linh hoạt theo nhu cầu sử dụng",
+      "distractor_1": "Được đặt tại một vị trí cố định trên đĩa và bị giới hạn nghiêm ngặt về số lượng khoản mục",
+      "distractor_2": "Được đặt tại một vị trí cố định trên đĩa và cho phép mở rộng kích thước linh hoạt",
+      "distractor_3": "Được lưu trữ như một file thông thường nhưng bị giới hạn số lượng khoản mục không quá 512"
+    },
+    "rejected": {
+      "question": "Theo thông tin trong bài, thư mục gốc của FAT32 có đặc điểm gì khác so với FAT16?",
+      "correct_answer": "Được lưu trữ như một file thông thường, cho phép mở rộng kích thước linh hoạt",
+      "distractor_1": "Bị giới hạn nghiêm ngặt về số lượng khoản mục",
+      "distractor_2": "Được đặt tại vị trí cố định trên đĩa",
+      "distractor_3": "Không thể mở rộng kích thước"
+    }
+  },
+  {
+    "context": "Khi sử dụng bảng băm (hash table) để tổ chức thư mục, hệ thống có thể tìm kiếm file cực nhanh bằng cách tính toán vị trí khoản mục từ tên file. Tuy nhiên, nhược điểm của phương pháp này là kích thước bảng băm thường cố định, dẫn đến việc phải tính toán lại toàn bộ hàm băm nếu số lượng file vượt quá dung lượng bảng ban đầu.",
+    "chosen": {
+      "question": "Khi sử dụng bảng băm (hash table) để tổ chức thư mục, điều gì xảy ra nếu số lượng file vượt quá dung lượng bảng ban đầu?",
+      "correct_answer": "Phải tính toán lại toàn bộ hàm băm",
+      "distractor_1": "Hệ thống tự động mở rộng kích thước bảng băm",
+      "distractor_2": "Tốc độ tìm kiếm file sẽ trở nên nhanh hơn",
+      "distractor_3": "Hệ thống sẽ tự động xóa các file cũ nhất"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, nhược điểm của việc dùng bảng băm cho thư mục là gì?",
+      "correct_answer": "Kích thước cố định dẫn đến việc phải tính toán lại hàm băm khi quá tải",
+      "distractor_1": "Tốc độ tìm kiếm file bị chậm đi đáng kể",
+      "distractor_2": "Không thể định vị file dựa trên tên file",
+      "distractor_3": "Chiếm dụng quá nhiều bộ nhớ RAM"
+    }
+  },
+  {
+    "context": "Hệ điều hành quản lý các khối hỏng trên đĩa bằng cách tập hợp chúng vào một file đặc biệt hoặc thay thế chúng bằng các khối dự trữ (spare sectors) ở mức phần cứng. Việc đánh dấu các khối này đảm bảo dữ liệu quan trọng không bao giờ được ghi vào vùng bị lỗi, giúp bảo vệ tính toàn vẹn của thông tin lưu trữ.",
+    "chosen": {
+      "question": "Hệ điều hành quản lý các khối hỏng trên đĩa bằng những cách nào?",
+      "correct_answer": "Tập hợp các khối hỏng vào một file đặc biệt hoặc thay thế chúng bằng các khối dự trữ ở mức phần cứng",
+      "distractor_1": "Tự động sửa chữa các lỗi vật lý trên các khối hỏng bằng phần mềm",
+      "distractor_2": "Xóa bỏ hoàn toàn các khối hỏng ra khỏi cấu trúc lưu trữ của đĩa",
+      "distractor_3": "Ghi đè dữ liệu quan trọng lên các vùng bị lỗi để kiểm tra tính toàn vẹn"
+    },
+    "rejected": {
+      "question": "Dựa theo thông tin trên, mục đích của việc đánh dấu các khối hỏng là gì?",
+      "correct_answer": "Đảm bảo dữ liệu không ghi vào vùng lỗi để bảo vệ tính toàn vẹn thông tin",
+      "distractor_1": "Để hệ thống tự động sửa chữa lỗi vật lý",
+      "distractor_2": "Để tăng dung lượng trống cho đĩa cứng",
+      "distractor_3": "Để xóa bỏ file đặc biệt chứa khối hỏng"
+    }
+  },
+  {
+    "context": "Kỹ thuật sao lưu tăng dần (incremental backup) dựa trên một bit đặc biệt gọi là 'archive bit' gắn với mỗi file để xác định những tệp đã thay đổi kể từ lần sao lưu cuối cùng. Sau mỗi lần sao lưu thành công, hệ điều hành sẽ xóa bit này về 0 và chỉ đặt lại thành 1 khi nội dung file có sự chỉnh sửa mới.",
+    "chosen": {
+      "question": "Trong kỹ thuật sao lưu tăng dần (incremental backup), 'archive bit' sẽ được đặt lại thành 1 trong trường hợp nào?",
+      "correct_answer": "Khi nội dung file có sự chỉnh sửa mới",
+      "distractor_1": "Sau mỗi lần sao lưu thành công",
+      "distractor_2": "Khi hệ điều hành xóa bit về 0",
+      "distractor_3": "Khi file không có sự thay đổi kể từ lần sao lưu cuối cùng"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn, hệ điều hành làm gì với archive bit sau khi sao lưu thành công?",
+      "correct_answer": "Xóa bit này về 0",
+      "distractor_1": "Đặt bit này thành 1",
+      "distractor_2": "Gắn thêm một bit mới vào file",
+      "distractor_3": "Xóa bỏ file đã sao lưu"
+    }
+  },
+  {
+    "context": "Các chương trình kiểm tra tính toàn vẹn như SCANDISK phát hiện lỗi bằng cách đếm số lần một khối xuất hiện trong danh sách trống và trong các file. Một hệ thống file khỏe mạnh phải đảm bảo mỗi khối chỉ xuất hiện đúng một lần ở một trong hai danh sách; nếu một khối không xuất hiện ở đâu hoặc xuất hiện nhiều lần, đó là dấu hiệu của sự cố mất dữ liệu.",
+    "chosen": {
+      "question": "Trong một hệ thống file khỏe mạnh, mỗi khối phải xuất hiện như thế nào trong danh sách trống và trong các file?",
+      "correct_answer": "Chỉ xuất hiện đúng một lần ở một trong hai danh sách",
+      "distractor_1": "Xuất hiện nhiều lần trong một trong hai danh sách",
+      "distractor_2": "Không xuất hiện ở bất kỳ danh sách nào",
+      "distractor_3": "Xuất hiện đồng thời ở cả hai danh sách"
+    },
+    "rejected": {
+      "question": "Dựa vào nội dung trên, dấu hiệu của sự cố mất dữ liệu là gì?",
+      "correct_answer": "Một khối không xuất hiện ở đâu hoặc xuất hiện nhiều lần",
+      "distractor_1": "Một khối xuất hiện đúng một lần",
+      "distractor_2": "Mọi khối đều nằm trong danh sách trống",
+      "distractor_3": "Mọi khối đều nằm trong danh sách file"
+    }
+  },
+  {
+    "context": "Kỹ thuật ghi nhật ký giao tác (journaling) giúp hệ thống file NTFS khôi phục nhanh chóng sau sự cố mất điện đột ngột. Bằng cách ghi lại mọi thay đổi về cấu trúc liên kết vào một file log trước khi thực hiện thực tế trên đĩa, hệ điều hành có thể dựa vào nhật ký này để đưa hệ thống về trạng thái ổn định mà không cần kiểm tra toàn bộ đĩa.",
+    "chosen": {
+      "question": "Kỹ thuật ghi nhật ký giao tác (journaling) trong hệ thống file NTFS giúp hệ thống khôi phục nhanh chóng sau sự cố mất điện đột ngột bằng cách nào?",
+      "correct_answer": "Ghi lại mọi thay đổi về cấu trúc liên kết vào một file log trước khi thực hiện thực tế trên đĩa",
+      "distractor_1": "Kiểm tra toàn bộ đĩa để tìm lỗi cấu trúc liên kết ngay sau khi mất điện",
+      "distractor_2": "Sao lưu toàn bộ dữ liệu trên đĩa vào một phân vùng dự phòng",
+      "distractor_3": "Ngăn chặn hoàn toàn sự cố mất điện đột ngột xảy ra với hệ thống"
+    },
+    "rejected": {
+      "question": "Theo văn bản, ưu điểm của kỹ thuật journaling đối với hệ thống NTFS là gì?",
+      "correct_answer": "Đưa hệ thống về trạng thái ổn định mà không cần kiểm tra toàn bộ đĩa",
+      "distractor_1": "Tăng dung lượng lưu trữ thực tế",
+      "distractor_2": "Ngăn chặn việc mất điện đột ngột",
+      "distractor_3": "Tăng tốc độ ghi dữ liệu lên đĩa"
+    }
+  },
+  {
+    "context": "Trong cấu trúc vật lý của đĩa cứng, tập hợp các rãnh (tracks) có cùng bán kính trên tất cả các mặt đĩa được gọi là một hình trụ (cylinder). Khi đọc dữ liệu trên cùng một hình trụ, các đầu từ không cần phải di chuyển vào hay ra, giúp tăng tốc độ truy cập thông tin so với việc phải chuyển đổi giữa các rãnh có bán kính khác nhau.",
+    "chosen": {
+      "question": "Trong cấu trúc vật lý của đĩa cứng, tập hợp các rãnh (tracks) có cùng bán kính trên tất cả các mặt đĩa được gọi là gì?",
+      "correct_answer": "Hình trụ (cylinder)",
+      "distractor_1": "Đầu từ",
+      "distractor_2": "Mặt đĩa",
+      "distractor_3": "Rãnh (track)"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, tại sao việc đọc dữ liệu trên cùng một hình trụ lại nhanh hơn?",
+      "correct_answer": "Vì đầu từ không cần phải di chuyển vào hay ra",
+      "distractor_1": "Vì đĩa quay với tốc độ cao hơn",
+      "distractor_2": "Vì dung lượng rãnh lớn hơn",
+      "distractor_3": "Vì có nhiều mặt đĩa hơn"
+    }
+  },
+  {
+    "context": "Thời gian truy cập dữ liệu trên đĩa cứng phụ thuộc vào hai yếu tố chính: thời gian định vị (seek time) để đầu từ di chuyển đến đúng rãnh và thời gian trễ (rotational latency) để đĩa quay đến đúng cung cần đọc. Tổng hai khoảng thời gian này quyết định tốc độ phản hồi của hệ thống lưu trữ đối với các yêu cầu từ người dùng.",
+    "chosen": {
+      "question": "Thời gian truy cập dữ liệu trên đĩa cứng phụ thuộc vào hai yếu tố chính nào?",
+      "correct_answer": "Thời gian định vị (seek time) và thời gian trễ (rotational latency)",
+      "distractor_1": "Thời gian đọc dữ liệu và thời gian ghi dữ liệu",
+      "distractor_2": "Tốc độ quay của đĩa và dung lượng bộ nhớ đệm",
+      "distractor_3": "Thời gian truyền tải và thời gian xử lý của CPU"
+    },
+    "rejected": {
+      "question": "Theo thông tin được cung cấp, yếu tố nào quyết định tốc độ phản hồi của hệ thống lưu trữ?",
+      "correct_answer": "Tổng thời gian định vị và thời gian trễ",
+      "distractor_1": "Tốc độ của CPU",
+      "distractor_2": "Dung lượng đĩa cứng",
+      "distractor_3": "Số lượng mặt đĩa"
+    }
+  },
+  {
+    "context": "Quá trình format đĩa ở mức thấp (vật lý) tạo ra các sector bao gồm phần dữ liệu và các mã sửa sai (ECC). Bộ điều khiển đĩa sử dụng mã ECC để kiểm tra tính toàn vẹn của dữ liệu và có khả năng tự động khôi phục các lỗi hư hỏng nhẹ khi đọc thông tin, giúp tăng độ tin cậy cho hệ thống lưu trữ.",
+    "chosen": {
+      "question": "Trong quá trình format đĩa ở mức thấp, bộ điều khiển đĩa sử dụng mã sửa sai (ECC) với mục đích gì?",
+      "correct_answer": "Kiểm tra tính toàn vẹn của dữ liệu và tự động khôi phục các lỗi hư hỏng nhẹ khi đọc thông tin",
+      "distractor_1": "Tạo ra các sector bao gồm phần dữ liệu và mã sửa sai",
+      "distractor_2": "Thay thế hoàn toàn bộ điều khiển đĩa khi hệ thống lưu trữ bị lỗi",
+      "distractor_3": "Loại bỏ hoàn toàn các lỗi hư hỏng nặng trên đĩa vật lý"
+    },
+    "rejected": {
+      "question": "Dựa vào context, mã ECC giúp ích gì cho bộ điều khiển đĩa?",
+      "correct_answer": "Kiểm tra tính toàn vẹn và khôi phục lỗi nhẹ",
+      "distractor_1": "Tạo ra dữ liệu mới",
+      "distractor_2": "Tăng tốc độ quay của đĩa",
+      "distractor_3": "Sửa các lỗi hư hỏng vật lý nặng"
+    }
+  },
+  {
+    "context": "Bảng chia đĩa (partition table) lưu trữ các thông tin quan trọng về vị trí bắt đầu, kích thước và tính chất của từng phân vùng trên đĩa cứng. Cấu trúc này nằm trong sector đầu tiên của đĩa, được gọi là MBR (Master Boot Record), và là cơ sở để hệ điều hành nhận diện và quản lý các ổ đĩa lôgic riêng biệt.",
+    "chosen": {
+      "question": "Bảng chia đĩa (partition table) nằm ở vị trí nào trên đĩa cứng?",
+      "correct_answer": "Sector đầu tiên của đĩa, được gọi là MBR (Master Boot Record)",
+      "distractor_1": "Sector cuối cùng của đĩa cứng",
+      "distractor_2": "Ngẫu nhiên tại các sector trên đĩa",
+      "distractor_3": "Nằm trong mỗi phân vùng của các ổ đĩa lôgic"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, MBR chứa thông tin gì?",
+      "correct_answer": "Vị trí bắt đầu, kích thước và tính chất của phân vùng",
+      "distractor_1": "Tên của các file trên đĩa",
+      "distractor_2": "Mã nguồn của hệ điều hành",
+      "distractor_3": "Lịch sử truy cập đĩa của người dùng"
+    }
+  },
+  {
+    "context": "Thẻ nhớ SSD được cấu tạo hoàn toàn từ các mạch điện tử như Flash hoặc DRAM mà không có bất kỳ bộ phận chuyển động cơ học nào. Nhờ đặc điểm này, SSD có tốc độ truy cập dữ liệu vượt trội và khả năng chống sốc tốt hơn so với đĩa cứng truyền thống, đồng thời tiêu thụ ít điện năng hơn trong quá trình vận hành.",
+    "chosen": {
+      "question": "Tại sao thẻ nhớ SSD có tốc độ truy cập dữ liệu vượt trội, khả năng chống sốc tốt hơn và tiêu thụ ít điện năng hơn so với đĩa cứng truyền thống?",
+      "correct_answer": "Vì được cấu tạo hoàn toàn từ các mạch điện tử như Flash hoặc DRAM mà không có bất kỳ bộ phận chuyển động cơ học nào",
+      "distractor_1": "Vì sử dụng các bộ phận chuyển động cơ học với tốc độ quay cao",
+      "distractor_2": "Vì được cấu tạo từ các đĩa từ truyền thống",
+      "distractor_3": "Vì tiêu thụ nhiều điện năng hơn để tăng tốc độ truy cập dữ liệu"
+    },
+    "rejected": {
+      "question": "Dựa vào bài viết, ưu điểm của SSD so với HDD là gì?",
+      "correct_answer": "Tốc độ nhanh, chống sốc tốt, ít tốn điện",
+      "distractor_1": "Dung lượng lưu trữ lớn hơn",
+      "distractor_2": "Giá thành rẻ hơn nhiều",
+      "distractor_3": "Dễ dàng sửa chữa phần cứng hơn"
+    }
+  },
+  {
+    "context": "Thuật toán điều độ đĩa SSTF (Shortest Seek Time First) ưu tiên xử lý các yêu cầu nằm gần vị trí hiện tại của đầu từ nhất để giảm thiểu thời gian định vị. Tuy nhiên, nhược điểm của nó là có thể gây ra tình trạng 'đói tài nguyên', khiến các yêu cầu ở xa đầu từ phải chờ đợi vô hạn nếu có các yêu cầu mới liên tục xuất hiện ở gần.",
+    "chosen": {
+      "question": "Nhược điểm của thuật toán điều độ đĩa SSTF (Shortest Seek Time First) là gì?",
+      "correct_answer": "Có thể gây ra tình trạng 'đói tài nguyên', khiến các yêu cầu ở xa đầu từ phải chờ đợi vô hạn nếu có các yêu cầu mới liên tục xuất hiện ở gần",
+      "distractor_1": "Làm tăng thời gian định vị của đầu từ",
+      "distractor_2": "Ưu tiên xử lý các yêu cầu nằm xa vị trí hiện tại của đầu từ nhất",
+      "distractor_3": "Xử lý các yêu cầu theo đúng thứ tự thời gian yêu cầu xuất hiện"
+    },
+    "rejected": {
+      "question": "Theo đoạn văn trên, thuật toán SSTF ưu tiên xử lý yêu cầu nào?",
+      "correct_answer": "Các yêu cầu nằm gần vị trí đầu từ nhất",
+      "distractor_1": "Các yêu cầu lâu đời nhất",
+      "distractor_2": "Các yêu cầu có kích thước lớn nhất",
+      "distractor_3": "Các yêu cầu từ hệ điều hành"
+    }
+  },
+  {
+    "context": "Giải thuật điều độ C-SCAN (Circular SCAN) chỉ xử lý các yêu cầu khi đầu từ di chuyển theo một chiều duy nhất từ tâm ra mép đĩa (hoặc ngược lại). Khi đến mép đĩa, đầu từ sẽ quay ngay lập tức về vị trí bắt đầu mà không xử lý bất kỳ yêu cầu nào trên đường đi, giúp tạo ra thời gian chờ đợi đồng đều hơn cho mọi vị trí trên đĩa.",
+    "chosen": {
+      "question": "Trong giải thuật điều độ C-SCAN, khi đầu từ di chuyển từ mép đĩa quay trở về vị trí bắt đầu, đặc điểm của quá trình này là gì?",
+      "correct_answer": "Không xử lý bất kỳ yêu cầu nào trên đường đi",
+      "distractor_1": "Tiếp tục xử lý các yêu cầu theo chiều ngược lại",
+      "distractor_2": "Chỉ xử lý các yêu cầu nằm ở tâm đĩa",
+      "distractor_3": "Xử lý các yêu cầu theo thứ tự ngẫu nhiên"
+    },
+    "rejected": {
+      "question": "Dựa vào văn bản, lợi ích của thuật toán C-SCAN là gì?",
+      "correct_answer": "Tạo ra thời gian chờ đợi đồng đều hơn cho mọi vị trí",
+      "distractor_1": "Giảm thiểu quãng đường di chuyển của đầu từ",
+      "distractor_2": "Tăng dung lượng hữu dụng của đĩa",
+      "distractor_3": "Loại bỏ hoàn toàn lỗi đọc ghi"
+    }
+  },
+  {
+    "context": "Hệ điều hành phân biệt thiết bị vào/ra thành hai loại chính: thiết bị dạng khối và thiết bị dạng ký tự. Thiết bị dạng khối như đĩa cứng truyền dữ liệu theo từng cụm lớn và cho phép truy cập trực tiếp, trong khi thiết bị dạng ký tự như chuột hay bàn phím truyền dữ liệu theo từng luồng byte nối tiếp và không có khả năng định vị.",
+    "chosen": {
+      "question": "Trong hệ điều hành, thiết bị dạng ký tự (ví dụ như chuột hay bàn phím) có đặc điểm nào sau đây?",
+      "correct_answer": "Truyền dữ liệu theo từng luồng byte nối tiếp và không có khả năng định vị",
+      "distractor_1": "Truyền dữ liệu theo từng cụm lớn và cho phép truy cập trực tiếp",
+      "distractor_2": "Truyền dữ liệu theo từng cụm lớn và không có khả năng định vị",
+      "distractor_3": "Truyền dữ liệu theo từng luồng byte nối tiếp và cho phép truy cập trực tiếp"
+    },
+    "rejected": {
+      "question": "Theo thông tin trên, thiết bị dạng khối khác thiết bị dạng ký tự ở điểm nào?",
+      "correct_answer": "Truyền theo cụm lớn và cho phép truy cập trực tiếp",
+      "distractor_1": "Truyền theo luồng byte",
+      "distractor_2": "Không có khả năng định vị",
+      "distractor_3": "Chỉ dùng cho chuột và bàn phím"
+    }
+  },
+  {
+    "context": "Trong cơ chế vào/ra đồng bộ (blocking I/O), tiến trình gửi yêu cầu sẽ bị tạm dừng và chuyển sang trạng thái chờ đợi cho đến khi thiết bị ngoại vi hoàn thành việc truyền dữ liệu. Ngược lại, vào/ra dị bộ (non-blocking) cho phép tiến trình tiếp tục thực hiện các công việc khác ngay sau khi gửi yêu cầu mà không cần đợi thiết bị phản hồi.",
+    "chosen": {
+      "question": "Trong cơ chế vào/ra đồng bộ (blocking I/O), điều gì xảy ra với tiến trình gửi yêu cầu cho đến khi thiết bị ngoại vi hoàn thành việc truyền dữ liệu?",
+      "correct_answer": "Tiến trình bị tạm dừng và chuyển sang trạng thái chờ đợi",
+      "distractor_1": "Tiến trình tiếp tục thực hiện các công việc khác ngay sau khi gửi yêu cầu",
+      "distractor_2": "Tiến trình tự động hủy yêu cầu nếu thiết bị ngoại vi không phản hồi ngay",
+      "distractor_3": "Tiến trình gửi lại yêu cầu liên tục cho đến khi nhận được dữ liệu"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, ưu điểm của non-blocking I/O so với blocking I/O là gì?",
+      "correct_answer": "Cho phép tiến trình tiếp tục làm việc khác mà không cần đợi",
+      "distractor_1": "Tiết kiệm năng lượng cho thiết bị ngoại vi",
+      "distractor_2": "Đảm bảo dữ liệu luôn được truyền chính xác",
+      "distractor_3": "Tự động tạm dừng tiến trình khi gửi yêu cầu"
+    }
+  },
+  {
+    "context": "Kỹ thuật đệm kép (double buffering) sử dụng hai vùng nhớ đệm để tăng tốc độ trao đổi dữ liệu giữa các thiết bị có tốc độ khác nhau. Trong khi hệ thống đang xử lý dữ liệu từ vùng đệm thứ nhất, thiết bị ngoại vi có thể đồng thời nạp dữ liệu mới vào vùng đệm thứ hai, giúp quá trình vào/ra diễn ra liên tục và không bị gián đoạn.",
+    "chosen": {
+      "question": "Kỹ thuật đệm kép (double buffering) sử dụng hai vùng nhớ đệm nhằm mục đích gì?",
+      "correct_answer": "Tăng tốc độ trao đổi dữ liệu giữa các thiết bị có tốc độ khác nhau",
+      "distractor_1": "Giảm thiểu số lượng thiết bị ngoại vi cần thiết trong hệ thống",
+      "distractor_2": "Loại bỏ hoàn toàn nhu cầu sử dụng bộ nhớ đệm trong quá trình vào/ra",
+      "distractor_3": "Ngăn chặn việc nạp dữ liệu mới cho đến khi hệ thống xử lý xong vùng đệm hiện tại"
+    },
+    "rejected": {
+      "question": "Theo văn bản trên, double buffering giúp quá trình vào/ra diễn ra như thế nào?",
+      "correct_answer": "Liên tục và không bị gián đoạn",
+      "distractor_1": "Từng bước một theo lệnh người dùng",
+      "distractor_2": "Chỉ thực hiện khi RAM rảnh rỗi",
+      "distractor_3": "Dừng lại mỗi khi nạp xong một vùng đệm"
+    }
+  },
+  {
+    "context": "Bộ đệm cache hoạt động hiệu quả nhờ vào nguyên lý cục bộ, trong đó các dữ liệu vừa được truy cập hoặc nằm gần vùng dữ liệu vừa truy cập thường có xác suất được sử dụng lại rất cao trong tương lai gần. Việc lưu trữ tạm các dữ liệu này trong RAM tốc độ cao giúp giảm thiểu số lần phải truy cập trực tiếp vào đĩa cứng chậm chạp.",
+    "chosen": {
+      "question": "Việc lưu trữ tạm các dữ liệu trong RAM tốc độ cao của bộ đệm cache nhằm mục đích gì?",
+      "correct_answer": "Giảm thiểu số lần phải truy cập trực tiếp vào đĩa cứng chậm chạp",
+      "distractor_1": "Tăng dung lượng lưu trữ tổng thể của hệ thống",
+      "distractor_2": "Loại bỏ hoàn toàn nhu cầu sử dụng đĩa cứng",
+      "distractor_3": "Thay thế RAM bằng đĩa cứng tốc độ cao"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, nguyên lý cục bộ của cache có đặc điểm gì?",
+      "correct_answer": "Dữ liệu vừa truy cập có xác suất dùng lại rất cao",
+      "distractor_1": "Dữ liệu được lưu vĩnh viễn trong RAM",
+      "distractor_2": "Mọi dữ liệu trên đĩa đều được đưa vào cache",
+      "distractor_3": "Dữ liệu trong cache không bao giờ thay đổi"
+    }
+  },
+  {
+    "context": "Hệ điều hành thường có cơ chế tự xử lý các lỗi vào/ra đơn giản bằng cách lặp lại thao tác đọc hoặc ghi một số lần nhất định trước khi báo lỗi chính thức. Những lỗi tạm thời này (soft errors) có thể xảy ra do đĩa chưa quay đủ tốc độ hoặc nhiễu tín hiệu, và việc thử lại giúp chương trình ứng dụng hoạt động ổn định mà không bị ngắt quãng vô lý.",
+    "chosen": {
+      "question": "Trong hệ điều hành, các lỗi vào/ra tạm thời (soft errors) do nhiễu tín hiệu hoặc đĩa chưa quay đủ tốc độ thường được xử lý như thế nào trước khi báo lỗi chính thức?",
+      "correct_answer": "Lặp lại thao tác đọc hoặc ghi một số lần nhất định",
+      "distractor_1": "Báo lỗi chính thức ngay khi phát hiện sự cố lần đầu tiên",
+      "distractor_2": "Ngắt lập tức chương trình ứng dụng để tránh treo máy",
+      "distractor_3": "Yêu cầu hệ thống khởi động lại để xóa nhiễu tín hiệu"
+    },
+    "rejected": {
+      "question": "Theo văn bản, 'soft errors' là lỗi như thế nào?",
+      "correct_answer": "Lỗi tạm thời do nhiễu hoặc đĩa chưa đủ tốc độ",
+      "distractor_1": "Lỗi phần mềm nghiêm trọng",
+      "distractor_2": "Lỗi hỏng mặt đĩa vật lý",
+      "distractor_3": "Lỗi do người dùng nhập sai lệnh"
+    }
+  },
+  {
+    "context": "Hệ điều hành chịu trách nhiệm phát hiện và xử lý các lỗi phát sinh từ cả phần cứng và phần mềm để đảm bảo hệ thống hoạt động ổn định. Các lỗi phần cứng bao gồm lỗi bộ nhớ hoặc mất điện đột ngột, trong khi các lỗi phần mềm thường gặp là phép chia cho không hoặc truy cập vào vùng bộ nhớ không được phép.",
+    "chosen": {
+      "question": "Hệ điều hành chịu trách nhiệm phát hiện và xử lý các loại lỗi nào để đảm bảo hệ thống hoạt động ổn định?",
+      "correct_answer": "Các lỗi phát sinh từ cả phần cứng và phần mềm",
+      "distractor_1": "Chỉ các lỗi phát sinh từ phần cứng",
+      "distractor_2": "Chỉ các lỗi phát sinh từ phần mềm",
+      "distractor_3": "Chỉ các lỗi liên quan đến bộ nhớ"
+    },
+    "rejected": {
+      "question": "Theo bài viết, ví dụ nào sau đây là lỗi phần mềm?",
+      "correct_answer": "Phép chia cho không hoặc truy cập vùng nhớ trái phép",
+      "distractor_1": "Mất điện đột ngột",
+      "distractor_2": "Lỗi bộ nhớ vật lý",
+      "distractor_3": "Đĩa cứng không quay"
+    }
+  },
+  {
+    "context": "Dịch vụ truyền thông của hệ điều hành cho phép các chương trình trao đổi thông tin thông qua hai cơ chế chính: vùng bộ nhớ dùng chung (shared memory) hoặc chuyển thông điệp (message passing). Trong cơ chế chuyển thông điệp, hệ điều hành đóng vai trò trung gian để chuyển các gói tin theo các giao thức truyền thông xác định.",
+    "chosen": {
+      "question": "Hai cơ chế chính mà dịch vụ truyền thông của hệ điều hành cho phép các chương trình trao đổi thông tin là gì?",
+      "correct_answer": "Vùng bộ nhớ dùng chung (shared memory) và chuyển thông điệp (message passing)",
+      "distractor_1": "Truy cập tệp tin và quản lý tiến trình",
+      "distractor_2": "Bộ nhớ ảo và phân trang",
+      "distractor_3": "Truyền tín hiệu và ngắt hệ thống"
+    },
+    "rejected": {
+      "question": "Trong cơ chế chuyển thông điệp được mô tả, hệ điều hành đóng vai trò gì?",
+      "correct_answer": "Trung gian để chuyển các gói tin",
+      "distractor_1": "Người nhận thông điệp cuối cùng",
+      "distractor_2": "Người tạo ra các thông điệp",
+      "distractor_3": "Lưu trữ vĩnh viễn các gói tin"
+    }
+  },
+  {
+    "context": "Trước khi các ngôn ngữ bậc cao trở nên phổ biến, lời gọi hệ thống thường được thực hiện trực tiếp bằng hợp ngữ dưới dạng các lệnh ngắt đặc biệt. Ví dụ, trong hệ điều hành DOS, các chương trình ứng dụng sử dụng hàm ngắt 21h để yêu cầu các dịch vụ như đọc ghi file hoặc quản lý bộ nhớ.",
+    "chosen": {
+      "question": "Trong hệ điều hành DOS, các chương trình ứng dụng sử dụng hàm ngắt nào để yêu cầu các dịch vụ như đọc ghi file hoặc quản lý bộ nhớ?",
+      "correct_answer": "Hàm ngắt 21h",
+      "distractor_1": "Hàm ngắt 10h",
+      "distractor_2": "Hàm ngắt 15h",
+      "distractor_3": "Hàm ngắt 20h"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn trên, lời gọi hệ thống từng được thực hiện bằng ngôn ngữ nào?",
+      "correct_answer": "Hợp ngữ",
+      "distractor_1": "Java",
+      "distractor_2": "Python",
+      "distractor_3": "C++"
+    }
+  },
+  {
+    "context": "Giao diện lập trình ứng dụng POSIX là tiêu chuẩn chung dành cho các hệ điều hành họ UNIX và Linux, giúp các chương trình có tính tương thích cao khi chuyển đổi giữa các hệ thống khác nhau. Việc tuân thủ chuẩn POSIX đảm bảo rằng mã nguồn có thể chạy được trên nhiều nền tảng mà không cần chỉnh sửa lớn.",
+    "chosen": {
+      "question": "Giao diện lập trình ứng dụng POSIX là tiêu chuẩn chung dành cho các hệ điều hành nào?",
+      "correct_answer": "Các hệ điều hành họ UNIX và Linux",
+      "distractor_1": "Các hệ điều hành họ Windows và DOS",
+      "distractor_2": "Chỉ dành riêng cho hệ điều hành Linux",
+      "distractor_3": "Các hệ điều hành dành cho thiết bị di động"
+    },
+    "rejected": {
+      "question": "Theo văn bản, chuẩn POSIX mang lại lợi ích gì cho mã nguồn?",
+      "correct_answer": "Có thể chạy trên nhiều nền tảng mà không cần chỉnh sửa lớn",
+      "distractor_1": "Tự động dịch mã nguồn sang ngôn ngữ máy",
+      "distractor_2": "Tăng tốc độ xử lý của CPU lên gấp đôi",
+      "distractor_3": "Loại bỏ nhu cầu sử dụng hệ điều hành"
+    }
+  },
+  {
+    "context": "Trong các hệ thống xử lý theo mẻ (batch processing) ở thập niên 1950, một chương trình giám sát (monitor) luôn được giữ thường trực trong bộ nhớ để tự động hóa việc nạp chương trình. Monitor giúp giảm đáng kể thời gian chờ giữa các công việc bằng cách tự động tải chương trình tiếp theo ngay khi chương trình trước đó kết thúc.",
+    "chosen": {
+      "question": "Trong các hệ thống xử lý theo mẻ (batch processing) ở thập niên 1950, chương trình giám sát (monitor) giúp giảm thời gian chờ giữa các công việc bằng cách nào?",
+      "correct_answer": "Tự động tải chương trình tiếp theo ngay khi chương trình trước đó kết thúc",
+      "distractor_1": "Tự động tối ưu hóa mã nguồn của các chương trình để chạy nhanh hơn",
+      "distractor_2": "Cho phép nhiều chương trình cùng chạy song song trong bộ nhớ",
+      "distractor_3": "Yêu cầu người dùng nạp chương trình bằng tay để đảm bảo tính chính xác"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, chương trình monitor trong batch processing nằm ở đâu?",
+      "correct_answer": "Thường trực trong bộ nhớ",
+      "distractor_1": "Trên đĩa cứng vật lý",
+      "distractor_2": "Trong CPU",
+      "distractor_3": "Trên terminal của người dùng"
+    }
+  },
+  {
+    "context": "Kỹ thuật chia sẻ thời gian (time-sharing) là một bước tiến của đa chương trình, tập trung vào việc giảm thiểu thời gian đáp ứng cho người dùng tương tác trực tiếp qua các terminal. Bằng cách phân chia CPU thành các lượng tử thời gian cực ngắn, hệ thống tạo ra cảm giác máy tính đang phục vụ riêng duy nhất một người dùng.",
+    "chosen": {
+      "question": "Kỹ thuật chia sẻ thời gian (time-sharing) tạo ra cảm giác máy tính đang phục vụ riêng duy nhất một người dùng bằng cách nào?",
+      "correct_answer": "Phân chia CPU thành các lượng tử thời gian cực ngắn",
+      "distractor_1": "Tăng cường sức mạnh xử lý của CPU",
+      "distractor_2": "Sử dụng nhiều terminal cho mỗi người dùng",
+      "distractor_3": "Chạy hoàn toàn một chương trình trước khi chuyển sang người dùng khác"
+    },
+    "rejected": {
+      "question": "Theo thông tin trên, mục tiêu chính của kỹ thuật time-sharing là gì?",
+      "correct_answer": "Giảm thiểu thời gian đáp ứng cho người dùng tương tác trực tiếp",
+      "distractor_1": "Tăng dung lượng lưu trữ của máy tính",
+      "distractor_2": "Chạy các chương trình theo mẻ lớn",
+      "distractor_3": "Loại bỏ hoàn toàn các terminal"
+    }
+  },
+  {
+    "context": "Mô hình dịch vụ 'Nền tảng như một dịch vụ' (PaaS) cung cấp một tập hợp các phần mềm đã cài đặt sẵn qua mạng, bao gồm hệ điều hành mạng và hệ quản trị cơ sở dữ liệu. Điều này cho phép các nhà phát triển tập trung vào việc xây dựng ứng dụng mà không cần quan tâm đến việc quản lý hạ tầng phần cứng hay cài đặt phần mềm hệ thống.",
+    "chosen": {
+      "question": "Việc sử dụng mô hình dịch vụ 'Nền tảng như một dịch vụ' (PaaS) cho phép các nhà phát triển tập trung vào xây dựng ứng dụng mà không cần quan tâm đến điều gì?",
+      "correct_answer": "Quản lý hạ tầng phần cứng hay cài đặt phần mềm hệ thống",
+      "distractor_1": "Viết mã nguồn và lập trình cho ứng dụng",
+      "distractor_2": "Thiết kế giao diện người dùng của ứng dụng",
+      "distractor_3": "Xác định các tính năng cần thiết của ứng dụng"
+    },
+    "rejected": {
+      "question": "Dựa vào bài viết, PaaS cung cấp những thành phần nào qua mạng?",
+      "correct_answer": "Hệ điều hành mạng và hệ quản trị cơ sở dữ liệu",
+      "distractor_1": "Máy tính vật lý và màn hình",
+      "distractor_2": "Chuột và bàn phím",
+      "distractor_3": "Mạng Internet tốc độ cao"
+    }
+  },
+  {
+    "context": "Dịch vụ 'Hạ tầng như một dịch vụ' (IaaS) trong điện toán đám mây cho phép người dùng thuê các tài nguyên phần cứng cơ bản như năng lượng xử lý của CPU và không gian lưu trữ của bộ nhớ ngoài. Người dùng có toàn quyền kiểm soát hệ điều hành và các ứng dụng chạy trên hạ tầng ảo hóa được cung cấp.",
+    "chosen": {
+      "question": "Trong dịch vụ 'Hạ tầng như một dịch vụ' (IaaS) của điện toán đám mây, người dùng có toàn quyền kiểm soát những thành phần nào?",
+      "correct_answer": "Hệ điều hành và các ứng dụng chạy trên hạ tầng ảo hóa được cung cấp",
+      "distractor_1": "Năng lượng xử lý của CPU và không gian lưu trữ của bộ nhớ ngoài",
+      "distractor_2": "Toàn bộ phần cứng vật lý của nhà cung cấp dịch vụ",
+      "distractor_3": "Chỉ các tài nguyên phần cứng cơ bản"
+    },
+    "rejected": {
+      "question": "Theo context, IaaS cho phép người dùng thuê những tài nguyên gì?",
+      "correct_answer": "Năng lượng xử lý CPU và không gian lưu trữ bộ nhớ ngoài",
+      "distractor_1": "Hệ quản trị cơ sở dữ liệu",
+      "distractor_2": "Phần mềm kế toán",
+      "distractor_3": "Thiết bị ngoại vi vật lý"
+    }
+  },
+  {
+    "context": "Trình điều khiển thiết bị (driver) đóng vai trò là lớp đệm giúp che giấu sự khác biệt về kỹ thuật của các loại phần cứng khác nhau đối với hệ điều hành. Nhờ có driver, các lớp trên của hệ điều hành có thể sử dụng các giao diện chuẩn hóa để điều khiển thiết bị mà không cần biết chi tiết về các thanh ghi hay lệnh bậc thấp của phần cứng.",
+    "chosen": {
+      "question": "Vai trò của trình điều khiển thiết bị (driver) đối với hệ điều hành là gì?",
+      "correct_answer": "Là lớp đệm giúp che giấu sự khác biệt về kỹ thuật của các loại phần cứng khác nhau",
+      "distractor_1": "Là công cụ thay thế hệ điều hành để điều khiển trực tiếp phần cứng",
+      "distractor_2": "Là giao diện buộc các lớp trên của hệ điều hành phải biết chi tiết về các thanh ghi",
+      "distractor_3": "Là lớp phần mềm loại bỏ hoàn toàn việc sử dụng các giao diện chuẩn hóa"
+    },
+    "rejected": {
+      "question": "Dựa vào đoạn văn, driver giúp các lớp trên của hệ điều hành điều khiển thiết bị thông qua cái gì?",
+      "correct_answer": "Các giao diện chuẩn hóa",
+      "distractor_1": "Các thanh ghi bậc thấp",
+      "distractor_2": "Lệnh trực tiếp từ người dùng",
+      "distractor_3": "Tên thiết bị vật lý"
+    }
+  },
+  {
+    "context": "Trong các hệ thống tính toán di động, hệ điều hành Android sử dụng máy ảo Java để thực hiện việc ánh xạ các luồng mức người dùng vào các luồng mức nhân của Linux. Cơ chế này giúp các ứng dụng viết bằng Java có thể chạy mượt mà trên nhiều cấu hình phần cứng khác nhau mà vẫn tận dụng được khả năng đa nhiệm của hệ thống.",
+    "chosen": {
+      "question": "Trong hệ điều hành Android, máy ảo Java được sử dụng để thực hiện việc gì đối với các luồng?",
+      "correct_answer": "Ánh xạ các luồng mức người dùng vào các luồng mức nhân của Linux",
+      "distractor_1": "Thay thế hoàn toàn các luồng mức nhân của Linux",
+      "distractor_2": "Loại bỏ các luồng mức người dùng để tăng tốc độ xử lý",
+      "distractor_3": "Chuyển đổi các luồng mức nhân thành luồng mức người dùng"
+    },
+    "rejected": {
+      "question": "Theo văn bản, ưu điểm của việc dùng máy ảo Java trên Android là gì?",
+      "correct_answer": "Chạy mượt mà trên nhiều cấu hình phần cứng và tận dụng đa nhiệm",
+      "distractor_1": "Loại bỏ hoàn toàn nhân Linux",
+      "distractor_2": "Giảm dung lượng pin tiêu thụ",
+      "distractor_3": "Chỉ chạy được ứng dụng Java"
+    }
+  }
+]
